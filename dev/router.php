@@ -16,6 +16,8 @@ if ($ruta === '/index.php' || preg_match('#/\.#', $ruta)) {
 $carpeta = __DIR__ . '/../public' . $ruta;
 if (is_dir($carpeta) && is_file("$carpeta/index.html")) {
   header('Content-Type: text/html; charset=UTF-8');
+  // Sin Content-Length, php -S cierra la conexión para marcar el fin y algunos proxys (el túnel de VS Code) se quedan esperando.
+  header('Content-Length: ' . filesize("$carpeta/index.html"));
   readfile("$carpeta/index.html");
   return true;
 }

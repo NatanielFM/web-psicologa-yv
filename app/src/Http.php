@@ -56,6 +56,9 @@ final class Http
     header('Cache-Control: no-store');
     header('X-Content-Type-Options: nosniff');
     header('X-Robots-Tag: noindex');
-    echo json_encode($datos, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR);
+    $cuerpo = json_encode($datos, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR);
+    // Con largo declarado, los proxys saben dónde termina la respuesta (sin él, el túnel de VS Code quedaba esperando).
+    header('Content-Length: ' . strlen($cuerpo));
+    echo $cuerpo;
   }
 }

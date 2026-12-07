@@ -6,3 +6,4 @@ tools/phpunit.phar
 test-results/
 playwright-report/
 /dist/
+/dev/clave-demo.txt
