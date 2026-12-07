@@ -1,6 +1,9 @@
 <?php
 declare(strict_types=1);
 
+/** Contraseña del panel en los tests (su hash está en config.php → admin_password_hash_test, lo pone dev/preparar.php). */
+const CLAVE_PANEL_TEST = 'panel-test-2026';
+
 /**
  * Deja la base de tests (yv_test) en un estado conocido: sin turnos ni bloqueos, configuración fija
  * y todos los días de 08:00 a 20:00 en las dos modalidades. Lo usan los tests de integración y los e2e.

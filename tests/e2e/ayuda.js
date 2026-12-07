@@ -46,4 +46,47 @@ async function completarDatos(dialogo, { nombre = 'Lucía Pérez', telefono = '3
   await dialogo.getByLabel(/Leí y acepto/).check();
 }
 
-module.exports = { resetear, sql, abrirDesdeAgendar, elegirPrimerHorario, completarDatos };
+const CLAVE_PANEL = 'panel-test-2026'; // la de tests/datos-test.php (CLAVE_PANEL_TEST)
+
+async function entrarAlPanel(page) {
+  await page.goto('/admin');
+  await page.getByLabel('Contraseña').fill(CLAVE_PANEL);
+  await page.getByRole('button', { name: 'Entrar' }).click();
+  await expect(page.locator('.tablero')).toBeVisible();
+}
+
+/** Fechas argentinas (AAAA-MM-DD) y conversión a ISO UTC. Argentina: UTC−3 fijo. */
+const hoyAr = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+const masDias = (fecha, n) => { const [y, m, d] = fecha.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); };
+const iso = (fecha, hora) => { const [y, m, d] = fecha.split('-').map(Number); const [h, mi] = hora.split(':').map(Number); return new Date(Date.UTC(y, m - 1, d, h + 3, mi)).toISOString().replace('.000Z', 'Z'); };
+const aDb = (isoUtc) => isoUtc.replace('T', ' ').replace('Z', '');
+
+/** Carga un turno directo en la base de tests. */
+function cargarTurno({ codigo, nombre, fecha, hora, modalidad = 'PRESENCIAL', estado = 'CONFIRMADO', telefono = '5493764000111', venceEn = null }) {
+  const inicio = iso(fecha, hora);
+  const fin = new Date(new Date(inicio).getTime() + 50 * 60e3).toISOString().replace('.000Z', 'Z');
+  sql(`INSERT INTO turnos (codigo, modalidad, inicio, fin, estado, nombre, telefono, email, monto, vence_en, origen, visto_en)
+       VALUES ('${codigo}', '${modalidad}', '${aDb(inicio)}', '${aDb(fin)}', '${estado}', '${nombre}', '${telefono}', '', 50000,
+       ${venceEn ? `'${aDb(venceEn)}'` : 'NULL'}, 'PANEL', UTC_TIMESTAMP())`);
+  return inicio;
+}
+
+/** ¿La web le ofrece ese horario a un paciente nuevo? */
+async function seOfrece(page, modalidad, fecha, hora) {
+  const r = await (await page.request.get(`/api/disponibilidad?modalidad=${modalidad}&desde=${fecha}&hasta=${fecha}`)).json();
+  return (r.dias[fecha] || []).some((h) => h.hora === hora);
+}
+
+/** Avanza el tablero hasta la semana que contiene la fecha. */
+async function irASemanaDe(page, fecha) {
+  for (let i = 0; i < 4 && !(await page.locator(`.dia__cab[data-fecha="${fecha}"]`).count()); i++) {
+    await page.getByRole('button', { name: 'Semana siguiente' }).click();
+    await page.waitForTimeout(150);
+  }
+  await expect(page.locator(`.dia__cab[data-fecha="${fecha}"]`)).toBeVisible();
+}
+
+module.exports = {
+  resetear, sql, abrirDesdeAgendar, elegirPrimerHorario, completarDatos,
+  entrarAlPanel, hoyAr, masDias, iso, cargarTurno, seOfrece, irASemanaDe,
+};

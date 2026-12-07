@@ -16,12 +16,15 @@ final class WhatsAppEnlace implements Notificador
         $config['whatsapp'],
         Plantillas::texto(Plantillas::WHATSAPP['reservado_' . strtolower($turno['modalidad'])], $turno, $config),
       ),
+      // La profesional le escribe al paciente.
+      'reprogramado', 'pago_confirmado', 'cancelado' => self::enlace($turno['telefono'], Plantillas::texto(Plantillas::WHATSAPP[$evento], $turno, $config)),
       default => null,
     };
   }
 
   public static function enlace(string $numero, string $texto): ?string
   {
-    return $numero === '' ? null : 'https://wa.me/' . $numero . '?text=' . rawurlencode($texto);
+    if ($numero === '') return null;
+    return 'https://wa.me/' . $numero . ($texto === '' ? '' : '?text=' . rawurlencode($texto));
   }
 }

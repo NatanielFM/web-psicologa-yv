@@ -21,7 +21,10 @@ return [
   ],
 
   // Hash de la contraseña del panel. Generalo con:  php app/scripts/hash-password.php
+  // En local, dev/preparar.php la deja en "panel-local-2026" (solo para tu computadora; en Hostinger poné otra).
   'admin_password_hash' => '',
+  // Solo local: contraseña que usan los tests ("panel-test-2026", ver tests/datos-test.php).
+  'admin_password_hash_test' => '',
 
   // Texto aleatorio largo (64+ caracteres). Se usa para hashear IPs. Generalo con:
   //   php -r "echo bin2hex(random_bytes(32));"

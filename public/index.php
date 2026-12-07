@@ -27,4 +27,5 @@ if ($pendientes && $ruta !== '/api/salud') {
 $http = new Http();
 $http->ruta('GET', '/api/salud', static fn (): array => ['ok' => $pendientes === [], 'migraciones_pendientes' => $pendientes]);
 require __DIR__ . '/../app/api/publica.php';
+require __DIR__ . '/../app/api/admin.php';
 $http->despachar($_SERVER['REQUEST_METHOD'], $ruta);

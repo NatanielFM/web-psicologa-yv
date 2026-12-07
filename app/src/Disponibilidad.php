@@ -106,6 +106,20 @@ final class Disponibilidad
     return false;
   }
 
+  /**
+   * ¿El horario coincide con la semana tipo para esa modalidad y no cae en un bloqueo?
+   * Sin mirar ocupación ni anticipación: es la advertencia del panel al mover o crear un turno a mano.
+   */
+  public function dentroDeDisponibilidad(DateTimeImmutable $inicio, DateTimeImmutable $fin, string $modalidad): bool
+  {
+    $enGrilla = in_array($inicio->getTimestamp(), array_map(
+      fn (DateTimeImmutable $t) => $t->getTimestamp(),
+      $this->grillaDelDia(Tiempo::enArgentina($inicio, 'Y-m-d'), $modalidad),
+    ), true);
+    $bloqueos = array_map(fn ($b) => [Tiempo::desdeDb($b['inicio']), Tiempo::desdeDb($b['fin'])], $this->bloqueos);
+    return $enGrilla && !self::seSuperpone($inicio, $fin, $bloqueos, 0);
+  }
+
   /** @return list<array{0: DateTimeImmutable, 1: DateTimeImmutable}> */
   private function intervalosOcupados(DateTimeImmutable $ahora): array
   {

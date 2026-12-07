@@ -7,7 +7,7 @@ namespace Yv\Notificar;
 interface Notificador
 {
   /**
-   * @param string $evento 'reservado' (por ahora; reprogramado, pago_confirmado y cancelado llegan con el panel)
+   * @param string $evento 'reservado' (paciente → profesional), 'reprogramado', 'pago_confirmado' o 'cancelado' (profesional → paciente)
    * @return string|null enlace si el aviso lo termina de mandar una persona (WhatsApp), null si ya se envió o no aplica
    */
   public function avisar(string $evento, array $turno, array $config): ?string;

@@ -62,6 +62,18 @@ npm run e2e
 
 La ventana la arma [public/js/reserva.js](public/js/reserva.js) en la home, con los botones `data-booking="presencial|virtual"` y `data-action="agendar"`: modalidad → día → horario → datos → "Turno reservado". **Todos los textos están al principio de ese archivo** (objeto `T`), para editarlos sin tocar la lógica; los de WhatsApp están en [app/src/Plantillas.php](app/src/Plantillas.php). Como no hay emails, la confirmación queda guardada en el navegador del paciente hasta que pasa el turno ("Ya reservaste un turno…").
 
+## Panel de administración (`/admin`)
+
+Se entra escribiendo `/admin` en la dirección del sitio, con la contraseña del panel. En local: `panel-local-2026` (la pone `dev/preparar.php`; en Hostinger se genera otra con `php app/scripts/hash-password.php` y su hash va en `config.php`).
+
+- **Semana**: una columna por día con los horarios de la semana tipo. Los turnos son tarjetas (lila presencial, celeste virtual; ámbar si esperan el pago, con lo que falta para que venza). Se mueven arrastrándolos a un horario libre o al encabezado de otro día (misma hora si está libre; si no, pide elegir), o con «Mover a…» en el detalle. Los movimientos quedan **pendientes** hasta «Guardar cambios»: el servidor los aplica todos juntos en una transacción o ninguno. Después ofrece «Avisar por WhatsApp» a cada paciente.
+- **Detalle de un turno**: datos de contacto, estado y acciones: marcar pago recibido (con el aviso de confirmación y el enlace de la videollamada), extender el plazo, mover, marcar realizado o ausente, cancelar (baja lógica, recuerda la devolución si estaba pagado) y eliminar definitivamente (solo sin pago).
+- **Lista**: próximos turnos, reservas nuevas sin ver, pagos por verificar y búsqueda por nombre en todo el historial.
+- **Nuevo turno**: para cargar a mano un turno pedido por WhatsApp. Se puede salir de la disponibilidad (pide confirmación); nunca pisar otro turno.
+- La semana se actualiza sola cada minuto si no hay cambios a medio guardar.
+
+Seguridad: sesión nativa de PHP guardada fuera de `public_html` (cookie `HttpOnly`, `SameSite=Strict`, `Secure` en producción, 12 h), 5 intentos fallidos por conexión cada 15 minutos (y un tope global por hora), token CSRF en todo lo que modifica datos, `noindex` (meta, `robots.txt` y cabecera en `public/admin/.htaccess`, que además manda CSP y prohíbe incrustarlo).
+
 ## API pública (reserva)
 
 | Método y ruta | Qué hace |

@@ -2,38 +2,24 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/BaseIntegracion.php';
+require_once __DIR__ . '/ServidorHttp.php';
 
 /** La API por HTTP, con el servidor de PHP apuntando a la base de tests. Usa la hora real. */
 final class ApiTest extends BaseIntegracion
 {
+  use ServidorHttp;
+
   private const PUERTO = 8098;
-  /** @var resource|null */
-  private static $servidor = null;
 
   public static function setUpBeforeClass(): void
   {
     parent::setUpBeforeClass();
-    $raiz = dirname(__DIR__, 2);
-    self::$servidor = proc_open(
-      [PHP_BINARY, '-S', '127.0.0.1:' . self::PUERTO, '-t', "$raiz/public", "$raiz/dev/router.php"],
-      [1 => ['file', 'NUL', 'w'], 2 => ['file', 'NUL', 'w']], $tubos, $raiz, ['YV_ENTORNO' => 'test'] + getenv(),
-    );
-    for ($i = 0; $i < 50 && !@fsockopen('127.0.0.1', self::PUERTO); $i++) usleep(100_000);
+    self::levantarServidor();
   }
 
   public static function tearDownAfterClass(): void
   {
-    if (self::$servidor) proc_terminate(self::$servidor);
-  }
-
-  /** @return array{0: int, 1: array} estado y JSON */
-  private static function pedir(string $metodo, string $ruta, ?array $json = null, string $tipo = 'application/json'): array
-  {
-    $c = curl_init('http://127.0.0.1:' . self::PUERTO . $ruta);
-    curl_setopt_array($c, [CURLOPT_CUSTOMREQUEST => $metodo, CURLOPT_RETURNTRANSFER => true, CURLOPT_HTTPHEADER => ["Content-Type: $tipo"]]);
-    if ($json !== null) curl_setopt($c, CURLOPT_POSTFIELDS, json_encode($json));
-    $cuerpo = curl_exec($c);
-    return [curl_getinfo($c, CURLINFO_RESPONSE_CODE), json_decode((string) $cuerpo, true) ?? ['crudo' => $cuerpo]];
+    self::bajarServidor();
   }
 
   /** Primer horario libre que ofrece la API (como lo elegiría el paciente). */

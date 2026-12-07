@@ -21,6 +21,15 @@ if (is_file($rutaConfig)) {
   echo "Creado config.php\n";
 }
 
+// Contraseñas del panel para local y tests (valores de prueba, nunca los de producción).
+$texto = file_get_contents($rutaConfig);
+if (!str_contains($texto, "'admin_password_hash_test'")) {
+  $texto = str_replace("  'admin_password_hash' => '',\n", "  'admin_password_hash' => '',\n  'admin_password_hash_test' => '',\n", $texto);
+}
+$texto = str_replace("'admin_password_hash' => '',", "'admin_password_hash' => '" . password_hash('panel-local-2026', PASSWORD_DEFAULT) . "',", $texto);
+$texto = str_replace("'admin_password_hash_test' => '',", "'admin_password_hash_test' => '" . password_hash('panel-test-2026', PASSWORD_DEFAULT) . "',", $texto);
+file_put_contents($rutaConfig, $texto);
+
 // root sin contraseña solo existe en la instancia local de dev/mysql.ps1
 $root = new PDO('mysql:host=127.0.0.1;port=3307', 'root', '', [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]);
 $root->exec("CREATE USER IF NOT EXISTS 'yv'@'127.0.0.1' IDENTIFIED BY " . $root->quote($clave));

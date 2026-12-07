@@ -20,6 +20,7 @@ final class Config
         if (($c['entorno'] ?? '') === 'produccion') throw new \RuntimeException('YV_ENTORNO=test no se usa en producción');
         $c['entorno'] = 'test';
         $c['db']['nombre'] = $c['db']['nombre_test'] ?? 'yv_test';
+        $c['admin_password_hash'] = $c['admin_password_hash_test'] ?? '';
       }
       if ($c['entorno'] === 'produccion') {
         ini_set('display_errors', '0');
