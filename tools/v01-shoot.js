@@ -33,6 +33,13 @@ const SECTIONS = { home: { porque: '.porque', trabajo: '.trabajo', testimonios: 
       for (const [sec, sel] of Object.entries(SECTIONS[name] || {})) {
         await page.locator(sel).screenshot({ path: path.join(OUT, `${sec}-${w}.png`), animations: 'disabled' });
       }
+      // Every block of the page, for the regression check (tools/v01-regresion.js)
+      fs.mkdirSync(path.join(OUT, 'secciones'), { recursive: true });
+      const blocks = page.locator('body > .page > header, main > section, body > .page > footer');
+      for (let i = 0, n = await blocks.count(); i < n; i++) {
+        const cls = ((await blocks.nth(i).getAttribute('class')) || 'x').split(' ').filter((c) => c !== 'section')[0];
+        await blocks.nth(i).screenshot({ path: path.join(OUT, 'secciones', `${name}-${i}-${cls}-${w}.png`), animations: 'disabled' });
+      }
       if (name !== 'home') continue;
       const n = await page.locator('.slideshow__slide').count();
       for (let i = 0; i < n; i++) {

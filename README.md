@@ -82,6 +82,7 @@ npm run check
 
 - `compare`: capturas de página completa del original y del clon en 1440/1280/1024/768/390/360 px y diff de píxeles por sección (`reference/diff/`).
 - `states`: compara estados interactivos (menú mobile, hovers, acordeones, lightbox, modal, errores del formulario).
+- `v01-*.js` (v0.1): `v01-shoot.js antes|despues` (capturas en `reference/v0.1/`), `v01-regresion.js` (diff sección por sección), `v01-pasos.js` (medidas de "Cómo trabajo"), `v01-testimonios.js` (testimonios HTML vs. las imágenes originales del commit inicial), `v01-notas.js` (geometría de las notas).
 - `check`: pruebas funcionales del clon (navegación, anclas, menú, carrusel, botones sin acción, formulario sin envío, consola sin errores, sin 404 y sin pedidos a otros dominios).
 
 Los scripts abren Chrome visible en el segundo monitor (`tools/lib.js`, `--window-position=-1920,0`). Si cambia la disposición de monitores, ajustá esa línea. Contra el original solo leen: los pedidos que no son GET se bloquean.
