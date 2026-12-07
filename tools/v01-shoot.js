@@ -26,6 +26,7 @@ const SECTIONS = { home: { porque: '.porque', trabajo: '.trabajo', testimonios: 
     page.on('pageerror', (e) => errors.push(`${w} ${page.url()} ${e.message}`));
     for (const [name, p] of Object.entries(PAGES)) {
       await page.goto(BASE + p, { waitUntil: 'domcontentloaded' });
+      await page.addStyleTag({ content: 'html{scrollbar-width:none}' }); // same width in every capture
       await page.mouse.move(0, 0);
       await settle(page);
       await page.screenshot({ path: path.join(OUT, `${name}-${w}.png`), fullPage: true, animations: 'disabled' });
