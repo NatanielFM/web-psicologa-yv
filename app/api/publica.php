@@ -8,6 +8,7 @@ use Yv\Db;
 use Yv\Disponibilidad;
 use Yv\ErrorHttp;
 use Yv\Http;
+use Yv\Notificar\EmailNotificador;
 use Yv\Notificar\WhatsAppEnlace;
 use Yv\Pago\TransferenciaManual;
 use Yv\Tiempo;
@@ -55,7 +56,9 @@ $http->ruta('POST', '/api/turnos', static function (): array {
   $pdo = Db::pdo();
   $ip = $_SERVER['REMOTE_ADDR'] ?? '';
   $turno = Turnos::reservar($pdo, Http::cuerpo(), Tiempo::ahora(), hash_hmac('sha256', $ip, Config::get()['app_secret']));
-  return confirmacion($turno, Turnos::config($pdo));
+  $config = Turnos::config($pdo);
+  EmailNotificador::desdeConfig()->avisar('reservado', $turno, $config);
+  return confirmacion($turno, $config);
 });
 
 /** Lo que muestra la ventana "Turno reservado". */

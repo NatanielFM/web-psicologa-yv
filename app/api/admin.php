@@ -3,12 +3,14 @@ declare(strict_types=1);
 
 // Endpoints del panel /admin. Todos exigen sesión; los que modifican datos, además el token CSRF (cabecera X-CSRF).
 
+use Yv\Ajustes;
 use Yv\Auth;
 use Yv\Config;
 use Yv\Db;
 use Yv\Disponibilidad;
 use Yv\ErrorHttp;
 use Yv\Http;
+use Yv\Notificar\EmailNotificador;
 use Yv\Notificar\WhatsAppEnlace;
 use Yv\Tiempo;
 use Yv\Turnos;
@@ -124,6 +126,7 @@ $http->ruta('POST', '/api/admin/turnos/mover', static function (): array {
   $e = Http::cuerpo();
   $movidos = Turnos::mover($pdo, (array) ($e['movimientos'] ?? []), Tiempo::ahora(), ($e['aceptar_fuera'] ?? false) === true);
   $config = Turnos::config($pdo);
+  foreach ($movidos as $t) EmailNotificador::desdeConfig()->avisar('reprogramado', $t, $config);
   return ['turnos' => array_map(fn ($t) => turnoJson($t, $config) + ['aviso_whatsapp' => (new WhatsAppEnlace())->avisar('reprogramado', $t, $config)], $movidos)];
 });
 
@@ -153,6 +156,7 @@ $http->ruta('POST', '/api/admin/turnos/(?<id>\d+)/(?<accion>[a-z-]+)', static fu
       throw new ErrorHttp(404, ['error' => 'no_encontrado']);
   }
   $config = Turnos::config($pdo);
+  if ($aviso) EmailNotificador::desdeConfig()->avisar($aviso, $t, $config);
   return ['turno' => turnoJson($t, $config), 'aviso_whatsapp' => $aviso ? (new WhatsAppEnlace())->avisar($aviso, $t, $config) : null];
 });
 
@@ -161,6 +165,90 @@ $http->ruta('DELETE', '/api/admin/turnos/(?<id>\d+)', static function (string $i
   Turnos::eliminar(Db::pdo(), (int) $id);
   return ['ok' => true];
 });
+
+/* ---------- Disponibilidad y configuración ---------- */
+
+$http->ruta('GET', '/api/admin/disponibilidad', static function (): array {
+  Auth::requerir(false);
+  return datosDisponibilidad(Db::pdo());
+});
+
+$http->ruta('PUT', '/api/admin/franjas', static function (): array {
+  Auth::requerir(true);
+  $pdo = Db::pdo();
+  Ajustes::guardarFranjas($pdo, (array) (Http::cuerpo()['franjas'] ?? []));
+  return datosDisponibilidad($pdo);
+});
+
+$http->ruta('POST', '/api/admin/bloqueos', static function (): array {
+  Auth::requerir(true);
+  $pdo = Db::pdo();
+  Ajustes::crearBloqueo($pdo, Http::cuerpo(), Tiempo::ahora());
+  return datosDisponibilidad($pdo);
+});
+
+$http->ruta('DELETE', '/api/admin/bloqueos/(?<id>\d+)', static function (string $id): array {
+  Auth::requerir(true);
+  $pdo = Db::pdo();
+  Ajustes::borrarBloqueo($pdo, (int) $id);
+  return datosDisponibilidad($pdo);
+});
+
+$http->ruta('GET', '/api/admin/configuracion', static function (): array {
+  Auth::requerir(false);
+  return ['config' => configEditable(Turnos::config(Db::pdo()))];
+});
+
+$http->ruta('PUT', '/api/admin/configuracion', static function (): array {
+  Auth::requerir(true);
+  $pdo = Db::pdo();
+  $config = Ajustes::guardarConfig($pdo, Http::cuerpo());
+  return ['config' => configEditable($config), 'fuera' => fueraJson($pdo)] + datosDelPanel();
+});
+
+function datosDisponibilidad(PDO $pdo): array
+{
+  $ahora = Tiempo::ahora();
+  return [
+    'franjas' => array_map(fn ($f) => [
+      'dia_semana' => (int) $f['dia_semana'], 'desde' => $f['desde'], 'hasta' => $f['hasta'],
+      'acepta_presencial' => (bool) $f['acepta_presencial'], 'acepta_virtual' => (bool) $f['acepta_virtual'],
+    ], Ajustes::franjas($pdo)),
+    'bloqueos' => array_map(fn ($b) => bloqueoJson($b), Ajustes::bloqueos($pdo, $ahora)),
+    'fuera' => fueraJson($pdo),
+  ];
+}
+
+/** Turnos activos por venir que quedaron fuera de la disponibilidad (se avisan, no se tocan). */
+function fueraJson(PDO $pdo): array
+{
+  $config = Turnos::config($pdo);
+  return array_map(fn ($t) => turnoJson($t, $config), Ajustes::turnosFueraDeDisponibilidad($pdo, Tiempo::ahora()));
+}
+
+function bloqueoJson(array $b): array
+{
+  $inicio = Tiempo::desdeDb($b['inicio']);
+  $fin = Tiempo::desdeDb($b['fin']);
+  $diasCompletos = Tiempo::enArgentina($inicio, 'H:i') === '00:00' && Tiempo::enArgentina($fin, 'H:i') === '00:00';
+  $ultimo = $fin->modify('-1 minute');
+  $dia = fn (DateTimeImmutable $t) => Tiempo::DIAS[(int) Tiempo::enArgentina($t, 'N')] . ' ' . Tiempo::enArgentina($t, 'd/m');
+  $texto = match (true) {
+    !$diasCompletos => ucfirst($dia($inicio)) . ' de ' . Tiempo::enArgentina($inicio, 'H:i') . ' a ' . Tiempo::enArgentina($fin, 'H:i'),
+    Tiempo::enArgentina($inicio, 'Y-m-d') === Tiempo::enArgentina($ultimo, 'Y-m-d') => ucfirst($dia($inicio)),
+    default => 'Del ' . $dia($inicio) . ' al ' . $dia($ultimo),
+  };
+  return ['id' => (int) $b['id'], 'inicio' => Tiempo::iso($inicio), 'fin' => Tiempo::iso($fin), 'motivo' => $b['motivo'], 'texto' => $texto];
+}
+
+function configEditable(array $c): array
+{
+  $claves = ['duracion_min', 'pausa_min', 'anticipacion_min_h', 'ventana_dias', 'precio_virtual', 'precio_presencial', 'plazo_pago_h',
+    'transf_alias', 'transf_cvu', 'transf_titular', 'direccion', 'link_videollamada', 'whatsapp'];
+  $out = array_intersect_key($c, array_flip($claves));
+  foreach (['duracion_min', 'pausa_min', 'anticipacion_min_h', 'ventana_dias', 'precio_virtual', 'precio_presencial', 'plazo_pago_h'] as $n) $out[$n] = (int) $out[$n];
+  return $out;
+}
 
 /** Lo que el panel necesita saber de la configuración (precios, duración, plazo). */
 function datosDelPanel(): array

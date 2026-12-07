@@ -52,11 +52,13 @@ final class Tiempo
     return $t->setTimezone(self::zona())->format($formato);
   }
 
+  /** Nombres de los días según ISO-8601 (1 = lunes … 7 = domingo), como `franjas.dia_semana`. */
+  public const DIAS = [1 => 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'];
+
   /** Instante → "jueves 17/12 a las 18:00" en hora argentina. */
   public static function cuando(DateTimeImmutable $t): string
   {
-    $dias = [1 => 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'];
-    return $dias[(int) self::enArgentina($t, 'N')] . ' ' . self::enArgentina($t, 'd/m \a \l\a\s H:i');
+    return self::DIAS[(int) self::enArgentina($t, 'N')] . ' ' . self::enArgentina($t, 'd/m \a \l\a\s H:i');
   }
 
   /** ISO 8601 en UTC estricto ('2026-12-12T21:00:00Z') → instante, o null si no tiene ese formato. */

@@ -70,9 +70,34 @@ Se entra escribiendo `/admin` en la dirección del sitio, con la contraseña del
 - **Detalle de un turno**: datos de contacto, estado y acciones: marcar pago recibido (con el aviso de confirmación y el enlace de la videollamada), extender el plazo, mover, marcar realizado o ausente, cancelar (baja lógica, recuerda la devolución si estaba pagado) y eliminar definitivamente (solo sin pago).
 - **Lista**: próximos turnos, reservas nuevas sin ver, pagos por verificar y búsqueda por nombre en todo el historial.
 - **Nuevo turno**: para cargar a mano un turno pedido por WhatsApp. Se puede salir de la disponibilidad (pide confirmación); nunca pisar otro turno.
+- **Horarios**: la semana tipo (franjas por día, cada una con las modalidades que acepta) y los días bloqueados (vacaciones, feriados o unas horas de un día). Cambiarlos no borra turnos: el panel lista los que quedan fuera de la nueva disponibilidad.
+- **Ajustes**: duración y pausa, anticipación mínima, días hacia adelante, precios, datos de transferencia (alias, CVU, titular), plazo para pagar, dirección, enlace de la videollamada y WhatsApp.
+
 - La semana se actualiza sola cada minuto si no hay cambios a medio guardar.
 
 Seguridad: sesión nativa de PHP guardada fuera de `public_html` (cookie `HttpOnly`, `SameSite=Strict`, `Secure` en producción, 12 h), 5 intentos fallidos por conexión cada 15 minutos (y un tope global por hora), token CSRF en todo lo que modifica datos, `noindex` (meta, `robots.txt` y cabecera en `public/admin/.htaccess`, que además manda CSP y prohíbe incrustarlo).
+
+## Cron de vencimientos
+
+`app/scripts/vencer.php` pasa a `VENCIDO` los turnos virtuales cuyo plazo para pagar terminó y limpia intentos de login viejos. Es solo orden: la disponibilidad ya ignora los pendientes vencidos aunque el cron no corra, y la reserva los vence dentro de su transacción. En hPanel → Avanzado → Cron Jobs, cada 15 minutos:
+
+```
+/usr/bin/php /home/<usuario>/domains/<dominio>/app/scripts/vencer.php
+```
+
+(La ruta exacta de PHP y de la carpeta se ve en hPanel; si no hay cron, el sistema funciona igual.)
+
+## Emails (preparados, desactivados)
+
+Los avisos por email están implementados en [app/src/Notificar/EmailNotificador.php](app/src/Notificar/EmailNotificador.php), con sus plantillas HTML en [PlantillasEmail.php](app/src/Notificar/PlantillasEmail.php): confirmación al paciente (o "falta el pago" con los datos de transferencia), aviso de turno nuevo a la profesional, pago confirmado (con el enlace de la videollamada), reprogramación y cancelación. Con `'enabled' => false` (como está) **no se envía nada**, no aparece ninguna opción de email en la interfaz y solo queda una línea en el log de PHP (`[email desactivado] reservado YV-4821 → paciente: no se envió`, sin datos personales).
+
+Para activarlos, en `config.php` (sección `email`):
+
+1. **Con una cuenta de email de Hostinger** (el plan incluye email gratis; hPanel → Emails → crear, por ejemplo, `turnos@yamilavolpepsico.com`): `smtp_host` = `smtp.hostinger.com`, `smtp_puerto` = `465`, `smtp_usuario` = la dirección completa, `smtp_clave` = su contraseña, `remitente` = la misma dirección.
+2. **Con Resend** (mejor entrega a Gmail/Outlook): verificá el dominio en resend.com (registros DNS en hPanel), creá una API key y usá `smtp_host` = `smtp.resend.com`, `smtp_puerto` = `465`, `smtp_usuario` = `resend`, `smtp_clave` = la API key, `remitente` = una dirección del dominio verificado.
+3. Completá `profesional` (a dónde llegan los avisos de turnos nuevos) y poné `'enabled' => true`.
+
+El envío usa PHPMailer (incluido en `app/vendor/PHPMailer`, sin Composer). Si el servidor de email falla, la reserva no se corta: el error queda en el log.
 
 ## API pública (reserva)
 
@@ -97,7 +122,9 @@ Los textos de los mensajes de WhatsApp están en [app/src/Plantillas.php](app/sr
   bootstrap.php             Autoload y zona horaria (todo en UTC)
   src/                      Config, Db (PDO), Tiempo (UTC ↔ Argentina), Disponibilidad (cálculo de horarios), Http
   migrations/               SQL numerado (MySQL 8 y MariaDB)
-  scripts/                  migrar, seed, hash-password (solo línea de comandos)
+  scripts/                  migrar, seed, hash-password, vencer (cron) — solo línea de comandos
+  api/                      Endpoints: publica.php (reserva) y admin.php (panel)
+  vendor/PHPMailer/         Envío de emails por SMTP (incluido, sin Composer)
 /config.example.php         Plantilla de config.php (secretos; nunca va al repo ni dentro de public_html)
 /dev/                       Solo local: MySQL en el puerto 3307, preparar.php, router para php -S
 /tests/                     PHPUnit (unit/); más adelante integración y e2e con Playwright

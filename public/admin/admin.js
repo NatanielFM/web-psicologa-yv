@@ -177,6 +177,8 @@
           '<nav class="pestanas" aria-label="Vistas">' +
             '<button type="button" class="pestana" data-accion="vista" data-vista="semana">' + T.semana + '</button>' +
             '<button type="button" class="pestana" data-accion="vista" data-vista="lista">' + T.lista + '</button>' +
+            '<button type="button" class="pestana" data-accion="vista" data-vista="horarios">Horarios</button>' +
+            '<button type="button" class="pestana" data-accion="vista" data-vista="ajustes">Ajustes</button>' +
           '</nav>' +
           '<div class="contadores" data-contadores></div>' +
           '<button type="button" class="boton boton--primario boton--nuevo" data-accion="nuevo">' + ico('mas') + '<span>' + T.nuevoTurno + '</span></button>' +
@@ -190,13 +192,20 @@
   }
 
   function irA(vista, filtro) {
+    if (s.franjasSucias && vista !== 'horarios' && !confirm('Tenés cambios en tus horarios sin guardar. ¿Salir igual?')) return;
+    s.franjasSucias = false;
     s.vista = vista;
     if (filtro) { s.filtro = filtro; s.q = ''; }
     app.querySelectorAll('.pestana').forEach(function (b) {
       b.setAttribute('aria-current', b.dataset.vista === vista ? 'page' : 'false');
     });
-    if (vista === 'semana') cargarSemana(s.desde || hoyLocal());
-    else cargarLista();
+    var contenido = app.querySelector('#contenido');
+    if (vista !== 'lista') contenido.innerHTML = '';
+    if (vista !== 'semana') { var barra = app.querySelector('[data-pendientes]'); barra.hidden = true; document.body.classList.remove('con-pendientes'); }
+    if (vista === 'semana') { s.semana = null; cargarSemana(s.desde || hoyLocal()); }
+    else if (vista === 'lista') cargarLista();
+    else if (vista === 'horarios') cargarHorarios();
+    else cargarAjustes();
   }
 
   function pintarContadores() {
@@ -397,7 +406,7 @@
         fecha: l.fecha, hora: l.hora, cuando: cuando(l.fecha, l.hora), antes: original
       });
     }
-    pintarSemana();
+    if (s.semana && s.vista === 'semana') pintarSemana(); // si la semana se está cargando, la pinta al llegar
     var n = Object.keys(s.pendientes).length;
     if (n) avisar(turno.nombre + ' → ' + cuando(localDesdeIso(inicio).fecha, localDesdeIso(inicio).hora) + '. Falta guardar.');
   }
@@ -727,6 +736,202 @@
     }).join('');
   }
 
+  /* ---------- Horarios: semana tipo y bloqueos ---------- */
+  var DIAS_SEMANA = [null, 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
+
+  function cargarHorarios() {
+    var contenido = app.querySelector('#contenido');
+    contenido.innerHTML = '<p class="cargando">Cargando tus horarios…</p>';
+    api('GET', '/admin/disponibilidad').then(function (r) {
+      s.disp = r;
+      s.franjas = r.franjas.map(function (f) { return Object.assign({}, f); });
+      s.franjasSucias = false;
+      pintarHorarios();
+    }, function (e) { contenido.innerHTML = '<p class="alerta">' + esc(e.message) + '</p>'; });
+  }
+
+  function avisoFuera(fuera, intro) {
+    if (!fuera || !fuera.length) return '';
+    return '<div class="alerta alerta--info" role="status"><p><strong>' + esc(intro || 'Hay turnos fuera de tu disponibilidad.') + '</strong> No se borró ni se movió ninguno: si hace falta, movelos o cancelalos desde la semana.</p>' +
+      '<ul class="lista-avisos">' + fuera.map(function (x) {
+        return '<li><button type="button" class="enlace" data-accion="detalle" data-id="' + x.id + '">' + esc(x.nombre) + '</button> · ' + esc(x.cuando) + ' (' + (x.modalidad === 'VIRTUAL' ? 'virtual' : 'presencial') + ')</li>';
+      }).join('') + '</ul></div>';
+  }
+
+  function pintarHorarios(error) {
+    var dias = [1, 2, 3, 4, 5, 6, 7].map(function (dia) {
+      var filas = s.franjas.map(function (f, i) { return { f: f, i: i }; }).filter(function (x) { return x.f.dia_semana === dia; });
+      return '<section class="dia-tipo" aria-labelledby="dia-tipo-' + dia + '">' +
+        '<h3 class="dia-tipo__nombre" id="dia-tipo-' + dia + '">' + DIAS_SEMANA[dia] + '</h3>' +
+        '<div class="dia-tipo__franjas">' + (filas.length ? filas.map(function (x) {
+          var f = x.f, i = x.i, nombre = DIAS_SEMANA[dia].toLowerCase();
+          return '<div class="franja' + (error && error.indice === i ? ' is-invalida' : '') + '" data-i="' + i + '">' +
+            '<label class="franja__hora"><span>Desde</span><input type="time" step="300" value="' + f.desde + '" data-campo="desde"></label>' +
+            '<label class="franja__hora"><span>Hasta</span><input type="time" step="300" value="' + (f.hasta === '24:00' ? '23:59' : f.hasta) + '" data-campo="hasta"></label>' +
+            '<label class="check"><input type="checkbox" data-campo="acepta_presencial"' + (f.acepta_presencial ? ' checked' : '') + '> Presencial</label>' +
+            '<label class="check"><input type="checkbox" data-campo="acepta_virtual"' + (f.acepta_virtual ? ' checked' : '') + '> Virtual</label>' +
+            '<button type="button" class="boton boton--icono" data-accion="quitar-franja" data-i="' + i + '" aria-label="Quitar el horario de ' + f.desde + ' a ' + f.hasta + ' del ' + nombre + '">' + ico('cerrar') + '</button>' +
+          '</div>';
+        }).join('') : '<p class="dia-tipo__vacio">Sin atención</p>') + '</div>' +
+        '<button type="button" class="enlace" data-accion="agregar-franja" data-dia="' + dia + '">+ Agregar horario<span class="visually-hidden"> el ' + DIAS_SEMANA[dia].toLowerCase() + '</span></button>' +
+      '</section>';
+    }).join('');
+    var hoy = hoyLocal();
+    app.querySelector('#contenido').innerHTML =
+      '<section class="seccion" aria-labelledby="titulo-semana-tipo">' +
+        '<h2 class="seccion__titulo" id="titulo-semana-tipo">Tu semana tipo</h2>' +
+        '<p class="ayuda">Los horarios en los que los pacientes pueden reservar, para cada modalidad. Cambiarlos no borra ningún turno.</p>' +
+        avisoFuera(s.disp.fuera, 'Estos turnos quedan fuera de tu disponibilidad actual.') +
+        '<div class="semana-tipo">' + dias + '</div>' +
+        '<div class="seccion__pie">' +
+          (error ? '<p class="alerta" role="alert">' + esc(error.mensaje) + '</p>' : '<p class="seccion__estado" data-estado-franjas>' + (s.franjasSucias ? 'Tenés cambios sin guardar.' : '') + '</p>') +
+          '<button type="button" class="boton boton--primario" data-accion="guardar-franjas">Guardar horarios</button>' +
+        '</div>' +
+      '</section>' +
+      '<section class="seccion" aria-labelledby="titulo-bloqueos">' +
+        '<h2 class="seccion__titulo" id="titulo-bloqueos">Días bloqueados</h2>' +
+        '<p class="ayuda">Vacaciones, feriados o una tarde libre: en esos días no se ofrecen horarios para reservar.</p>' +
+        '<form class="bloqueo-form" novalidate>' +
+          '<div class="campo"><label for="b-desde">Desde</label><input id="b-desde" name="desde" type="date" min="' + hoy + '" value="' + hoy + '" required></div>' +
+          '<div class="campo"><label for="b-hasta">Hasta (inclusive)</label><input id="b-hasta" name="hasta" type="date" min="' + hoy + '" value="' + hoy + '" required></div>' +
+          '<label class="check bloqueo-form__horas-toggle"><input type="checkbox" name="con_horas"> Solo algunas horas de ese día</label>' +
+          '<div class="bloqueo-form__horas" hidden>' +
+            '<div class="campo"><label for="b-hora-desde">De</label><input id="b-hora-desde" name="hora_desde" type="time" step="300" value="14:00"></div>' +
+            '<div class="campo"><label for="b-hora-hasta">A</label><input id="b-hora-hasta" name="hora_hasta" type="time" step="300" value="20:00"></div>' +
+          '</div>' +
+          '<div class="campo bloqueo-form__motivo"><label for="b-motivo">Motivo <span class="opcional">(opcional, solo lo ves vos)</span></label><input id="b-motivo" name="motivo" maxlength="200" placeholder="Vacaciones, feriado…"></div>' +
+          '<p class="alerta" role="alert" hidden data-error-bloqueo></p>' +
+          '<button type="submit" class="boton boton--primario">Bloquear</button>' +
+        '</form>' +
+        (s.disp.bloqueos.length ? '<ul class="bloqueos">' + s.disp.bloqueos.map(function (b) {
+          return '<li class="bloqueo"><span><strong>' + esc(b.texto) + '</strong>' + (b.motivo ? ' · ' + esc(b.motivo) : '') + '</span>' +
+            '<button type="button" class="boton boton--borde" data-accion="quitar-bloqueo" data-id="' + b.id + '">Quitar<span class="visually-hidden"> el bloqueo ' + esc(b.texto) + '</span></button></li>';
+        }).join('') + '</ul>' : '<p class="vacio vacio--chico">No hay días bloqueados.</p>') +
+      '</section>';
+    var form = app.querySelector('.bloqueo-form');
+    form.addEventListener('submit', function (e) { e.preventDefault(); crearBloqueo(form); });
+  }
+
+  function cambiarFranja(input) {
+    var fila = input.closest('.franja');
+    var f = s.franjas[+fila.dataset.i];
+    var campo = input.dataset.campo;
+    f[campo] = input.type === 'checkbox' ? input.checked : input.value;
+    s.franjasSucias = true;
+    var estado = app.querySelector('[data-estado-franjas]');
+    if (estado) estado.textContent = 'Tenés cambios sin guardar.';
+  }
+
+  function guardarFranjas() {
+    var boton = app.querySelector('[data-accion="guardar-franjas"]');
+    boton.disabled = true;
+    api('PUT', '/admin/franjas', { franjas: s.franjas }).then(function (r) {
+      s.disp = r;
+      s.franjas = r.franjas.map(function (f) { return Object.assign({}, f); });
+      s.franjasSucias = false;
+      pintarHorarios();
+      avisar('Horarios guardados.');
+    }, function (e) {
+      boton.disabled = false;
+      pintarHorarios(e.datos && e.datos.errores ? e.datos.errores[0] : { mensaje: e.message });
+    });
+  }
+
+  function crearBloqueo(form) {
+    var error = form.querySelector('[data-error-bloqueo]');
+    var cuerpo = { desde: form.desde.value, hasta: form.hasta.value, motivo: form.motivo.value };
+    if (form.con_horas.checked) { cuerpo.hasta = cuerpo.desde; cuerpo.hora_desde = form.hora_desde.value; cuerpo.hora_hasta = form.hora_hasta.value; }
+    api('POST', '/admin/bloqueos', cuerpo).then(function (r) {
+      s.disp = r;
+      pintarHorarios();
+      avisar('Bloqueo guardado: esos horarios ya no se ofrecen.');
+    }, function (e) { error.textContent = e.message; error.hidden = false; });
+  }
+
+  /* ---------- Ajustes ---------- */
+  var CAMPOS_AJUSTES = [
+    ['Sesiones', [
+      ['duracion_min', 'Duración de la sesión', 'number', 'minutos'],
+      ['pausa_min', 'Pausa entre sesiones', 'number', 'minutos'],
+    ]],
+    ['Reservas', [
+      ['anticipacion_min_h', 'Anticipación mínima para reservar', 'number', 'horas', 'Por ejemplo, con 24 nadie puede reservar para dentro de menos de un día.'],
+      ['ventana_dias', 'Se puede reservar hasta', 'number', 'días hacia adelante'],
+    ]],
+    ['Precios', [
+      ['precio_virtual', 'Sesión virtual', 'number', 'pesos', 'Es lo que se pide transferir para confirmar.'],
+      ['precio_presencial', 'Sesión presencial', 'number', 'pesos', 'Solo se informa al reservar: se abona en el consultorio.'],
+    ]],
+    ['Cobro de las sesiones virtuales', [
+      ['transf_alias', 'Alias', 'text'],
+      ['transf_cvu', 'CVU', 'text', null, '22 números.'],
+      ['transf_titular', 'Titular de la cuenta', 'text'],
+      ['plazo_pago_h', 'Plazo para pagar', 'number', 'horas', 'El horario queda reservado este tiempo; nunca más allá del inicio de la sesión.'],
+    ]],
+    ['Contacto y lugar', [
+      ['direccion', 'Dirección del consultorio', 'text', null, 'Se muestra al reservar una sesión presencial.'],
+      ['link_videollamada', 'Enlace de la videollamada', 'url', null, 'Se manda cuando confirmás el pago de una sesión virtual.'],
+      ['whatsapp', 'Tu WhatsApp', 'tel', null, 'Al que te escriben los pacientes después de reservar.'],
+    ]]
+  ];
+
+  function cargarAjustes() {
+    var contenido = app.querySelector('#contenido');
+    contenido.innerHTML = '<p class="cargando">Cargando…</p>';
+    api('GET', '/admin/configuracion').then(function (r) { pintarAjustes(r.config); }, function (e) { contenido.innerHTML = '<p class="alerta">' + esc(e.message) + '</p>'; });
+  }
+
+  function pintarAjustes(c, fuera) {
+    app.querySelector('#contenido').innerHTML =
+      '<form class="ajustes" novalidate>' +
+        avisoFuera(fuera, 'Con estos valores, algunos turnos quedan fuera de tu disponibilidad.') +
+        CAMPOS_AJUSTES.map(function (grupo) {
+          return '<fieldset class="seccion"><legend class="seccion__titulo">' + grupo[0] + '</legend><div class="ajustes__campos">' + grupo[1].map(function (k) {
+            var id = 'a-' + k[0];
+            var ayuda = k[4] ? '<p class="ayuda" id="' + id + '-ayuda">' + k[4] + '</p>' : '';
+            var valor = k[0] === 'whatsapp' && c.whatsapp ? '+' + c.whatsapp : c[k[0]];
+            return '<div class="campo"><label for="' + id + '">' + k[1] + '</label>' +
+              '<div class="campo__control"><input id="' + id + '" name="' + k[0] + '" type="' + k[2] + '"' + (k[2] === 'number' ? ' inputmode="numeric" min="0" step="1"' : '') +
+                ' value="' + esc(valor) + '"' + (k[4] ? ' aria-describedby="' + id + '-ayuda"' : '') + '>' + (k[3] ? '<span class="campo__unidad">' + k[3] + '</span>' : '') + '</div>' +
+              ayuda + '</div>';
+          }).join('') + '</div></fieldset>';
+        }).join('') +
+        '<div class="seccion__pie"><p class="alerta" role="alert" hidden data-error-ajustes></p><button type="submit" class="boton boton--primario">Guardar ajustes</button></div>' +
+      '</form>';
+    var form = app.querySelector('.ajustes');
+    form.addEventListener('submit', function (e) { e.preventDefault(); guardarAjustes(form); });
+  }
+
+  function guardarAjustes(form) {
+    var cuerpo = {};
+    CAMPOS_AJUSTES.forEach(function (g) { g[1].forEach(function (k) { cuerpo[k[0]] = k[2] === 'number' ? (form[k[0]].value === '' ? null : +form[k[0]].value) : form[k[0]].value; }); });
+    form.querySelectorAll('.campo').forEach(function (c) { c.classList.remove('is-invalido'); var e = c.querySelector('.campo__error'); if (e) e.remove(); });
+    var error = form.querySelector('[data-error-ajustes]');
+    error.hidden = true;
+    api('PUT', '/admin/configuracion', cuerpo).then(function (r) {
+      s.config = r.config ? Object.assign(s.config, { duracion_min: r.config.duracion_min, precio_presencial: r.config.precio_presencial, precio_virtual: r.config.precio_virtual, plazo_pago_h: r.config.plazo_pago_h }) : s.config;
+      pintarAjustes(r.config, r.fuera);
+      avisar('Ajustes guardados.');
+    }, function (e) {
+      var campos = (e.datos && e.datos.campos) || {};
+      var primero = null;
+      Object.keys(campos).forEach(function (k) {
+        var input = form[k];
+        if (!input) return;
+        var caja = input.closest('.campo');
+        caja.classList.add('is-invalido');
+        var p = document.createElement('p');
+        p.className = 'campo__error';
+        p.textContent = campos[k];
+        caja.appendChild(p);
+        primero = primero || input;
+      });
+      error.textContent = e.message;
+      error.hidden = false;
+      if (primero) primero.focus();
+    });
+  }
+
   /* ---------- Clics ---------- */
   var ACCIONES = {
     vista: function (el) { irA(el.dataset.vista); },
@@ -809,6 +1014,22 @@
       if (s.vista !== 'semana') irA('semana');
       moverPendiente(x, inicio);
     },
+    'agregar-franja': function (el) {
+      var dia = +el.dataset.dia;
+      var delDia = s.franjas.filter(function (f) { return f.dia_semana === dia; });
+      var ultima = delDia[delDia.length - 1];
+      s.franjas.push(ultima ? { dia_semana: dia, desde: ultima.hasta, hasta: ultima.hasta < '20:00' ? '20:00' : '23:59', acepta_presencial: true, acepta_virtual: true }
+        : { dia_semana: dia, desde: '09:00', hasta: '13:00', acepta_presencial: true, acepta_virtual: true });
+      s.franjasSucias = true;
+      pintarHorarios();
+      var filas = app.querySelectorAll('.franja[data-i="' + (s.franjas.length - 1) + '"] input');
+      if (filas[0]) filas[0].focus();
+    },
+    'quitar-franja': function (el) { s.franjas.splice(+el.dataset.i, 1); s.franjasSucias = true; pintarHorarios(); },
+    'guardar-franjas': guardarFranjas,
+    'quitar-bloqueo': function (el) {
+      api('DELETE', '/admin/bloqueos/' + el.dataset.id).then(function (r) { s.disp = r; pintarHorarios(); avisar('Bloqueo quitado.'); }, function (e) { avisar(e.message); });
+    },
     crear: function () { crearTurno(false); },
     'crear-igual': function () { crearTurno(true); },
     'hora-nueva': function (el) { abierto.querySelector('#n-hora').value = el.dataset.hora; abierto.querySelectorAll('.hora').forEach(function (b) { b.setAttribute('aria-pressed', String(b === el)); }); }
@@ -821,9 +1042,17 @@
     ACCIONES[el.dataset.accion](el);
   }
   app.addEventListener('click', manejarClick);
+  app.addEventListener('change', function (e) {
+    if (e.target.closest('.franja')) cambiarFranja(e.target);
+    if (e.target.name === 'con_horas') {
+      e.target.form.querySelector('.bloqueo-form__horas').hidden = !e.target.checked;
+      e.target.form.querySelector('#b-hasta').closest('.campo').hidden = e.target.checked;
+    }
+  });
+  app.addEventListener('input', function (e) { if (e.target.closest('.franja')) cambiarFranja(e.target); });
 
   window.addEventListener('beforeunload', function (e) {
-    if (Object.keys(s.pendientes).length) { e.preventDefault(); e.returnValue = ''; }
+    if (Object.keys(s.pendientes).length || s.franjasSucias) { e.preventDefault(); e.returnValue = ''; }
   });
 
   // Las reservas nuevas aparecen solas: se refresca la semana cada minuto si no hay nada a medio hacer.
