@@ -340,10 +340,11 @@ button { font: inherit; border: 0; background: none; cursor: pointer; }
 /* v0.1: notas 22 % más grandes. El escalado no mueve la grilla, así que se compensa con translate
    (y en mobile, con más alto de sección) para conservar la separación proporcional. */
 .porque { overflow-x: clip; } /* el PNG tiene márgenes transparentes que al escalar pasan el borde */
-.porque .frame { scale: 1.22; translate: 0 min(30px, 2.45vw); }
-.porque__nota--1 { --dy-m: 20px; }
+.porque .frame { scale: 1.22; translate: var(--dx, 0px) min(30px, 2.45vw); }
+/* desktop: las notas de los costados se abren para mantener la separación original (~85px) */
+.porque__nota--1 { --dy-m: 20px; --dx: calc(-1 * min(60px, 4.9vw)); }
 .porque__nota--2 { --dy-m: 80px; }
-.porque__nota--3 { --dy-m: 149px; }
+.porque__nota--3 { --dy-m: 149px; --dx: min(60px, 4.9vw); }
 .porque__nota--3 { --r: 4/8; --c: 6/9; --r-m: 7/9; --c-m: 2/6; --z: 4; --fl: 4.36%; --ft: 3.38%; --fw: 91.27%; --fh: 93.23%; --rot: 5deg; --fl-m: 3.64%; --ft-m: 2.72%; --fw-m: 92.72%; --fh-m: 94.55%; --rot-m: 4deg; --h: 381px; --h-m: 353px; --w-sd: 27.29vw; --h-sd: 31.13vw; --w-xs: 84.44vw; --h-xs: 98.06vw; }
 
 /* .sobre (original #sobre-mi) */
