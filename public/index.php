@@ -9,11 +9,22 @@ use Yv\Db;
 use Yv\Http;
 use Yv\Migraciones;
 
-$http = new Http();
+$ruta = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?: '/';
 
-$http->ruta('GET', '/api/salud', static function (): array {
+// Si el código es más nuevo que la base, mejor no atender que guardar mal.
+try {
   $pendientes = Migraciones::pendientes(Db::pdo());
-  return ['ok' => $pendientes === [], 'migraciones_pendientes' => $pendientes];
-});
+} catch (\Throwable $e) {
+  error_log((string) $e);
+  Http::json(503, ['error' => 'sin_base', 'mensaje' => 'El sistema de turnos no está disponible en este momento. Probá de nuevo en unos minutos o escribime por WhatsApp.']);
+  exit;
+}
+if ($pendientes && $ruta !== '/api/salud') {
+  Http::json(503, ['error' => 'mantenimiento', 'mensaje' => 'Estamos actualizando el sistema de turnos. Probá de nuevo en unos minutos.']);
+  exit;
+}
 
-$http->despachar($_SERVER['REQUEST_METHOD'], parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?: '/');
+$http = new Http();
+$http->ruta('GET', '/api/salud', static fn (): array => ['ok' => $pendientes === [], 'migraciones_pendientes' => $pendientes]);
+require __DIR__ . '/../app/api/publica.php';
+$http->despachar($_SERVER['REQUEST_METHOD'], $ruta);

@@ -20,17 +20,22 @@ final class Migraciones
   /** @return list<string> versiones sin aplicar */
   public static function pendientes(PDO $pdo): array
   {
-    $pdo->exec('CREATE TABLE IF NOT EXISTS schema_migraciones (
-      version VARCHAR(100) NOT NULL PRIMARY KEY,
-      aplicada_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
-    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci');
-    $aplicadas = $pdo->query('SELECT version FROM schema_migraciones')->fetchAll(PDO::FETCH_COLUMN);
+    try {
+      $aplicadas = $pdo->query('SELECT version FROM schema_migraciones')->fetchAll(PDO::FETCH_COLUMN);
+    } catch (\PDOException $e) {
+      if ($e->getCode() !== '42S02') throw $e; // la tabla todavía no existe: base vacía
+      $aplicadas = [];
+    }
     return array_values(array_diff(array_keys(self::archivos()), $aplicadas));
   }
 
   /** @return list<string> versiones aplicadas en esta corrida */
   public static function aplicar(PDO $pdo): array
   {
+    $pdo->exec('CREATE TABLE IF NOT EXISTS schema_migraciones (
+      version VARCHAR(100) NOT NULL PRIMARY KEY,
+      aplicada_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci');
     $hechas = [];
     foreach (self::pendientes($pdo) as $version) {
       foreach (self::sentencias(file_get_contents(self::archivos()[$version])) as $sql) $pdo->exec($sql);

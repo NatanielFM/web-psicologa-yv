@@ -52,6 +52,21 @@ final class Tiempo
     return $t->setTimezone(self::zona())->format($formato);
   }
 
+  /** Instante → "jueves 17/12 a las 18:00" en hora argentina. */
+  public static function cuando(DateTimeImmutable $t): string
+  {
+    $dias = [1 => 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'];
+    return $dias[(int) self::enArgentina($t, 'N')] . ' ' . self::enArgentina($t, 'd/m \a \l\a\s H:i');
+  }
+
+  /** ISO 8601 en UTC estricto ('2026-12-12T21:00:00Z') → instante, o null si no tiene ese formato. */
+  public static function desdeIso(mixed $valor): ?DateTimeImmutable
+  {
+    if (!is_string($valor) || !preg_match('/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/', $valor)) return null;
+    $t = DateTimeImmutable::createFromFormat('Y-m-d\TH:i:s\Z', $valor, self::utc());
+    return $t && self::iso($t) === $valor ? $t : null;
+  }
+
   /** Instante → ISO 8601 en UTC ('2026-12-12T21:00:00Z'), para la API. */
   public static function iso(DateTimeImmutable $t): string
   {

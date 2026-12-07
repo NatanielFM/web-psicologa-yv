@@ -44,7 +44,17 @@ curl.exe -sSfL -o tools/phpunit.phar https://phar.phpunit.de/phpunit-12.phar
 php tools/phpunit.phar --testdox
 ```
 
-Para la base de tests: `$env:YV_ENTORNO='test'; php app/scripts/migrar.php`.
+Corre los tests unitarios (sin base) y los de integración (`tests/integracion`, contra `yv_test`: necesitan `.\dev\mysql.ps1` corriendo). Los de integración migran la base solos, levantan su propio servidor en el puerto 8098 e incluyen la prueba de concurrencia: seis procesos reservan el mismo horario al mismo tiempo y solo uno lo consigue. Solo los rápidos: `php tools/phpunit.phar --testsuite unit`.
+
+## API pública (reserva)
+
+| Método y ruta | Qué hace |
+|---|---|
+| `GET /api/reserva` | Modalidades disponibles, precios, duración, ventana de días, plazo de pago y WhatsApp de la profesional |
+| `GET /api/disponibilidad?modalidad=VIRTUAL&desde=AAAA-MM-DD&hasta=AAAA-MM-DD` | Horarios libres por fecha argentina: `{"dias": {"2026-12-12": [{"hora": "18:00", "inicio": "2026-12-12T21:00:00Z"}]}}` |
+| `POST /api/turnos` (JSON) | Reserva. `200` con los datos de la ventana "Turno reservado"; `409 horario_ocupado` con los horarios del día; `422` errores por campo; `429` límite por teléfono (3 activos) o por conexión (5 por día) |
+
+Los textos de los mensajes de WhatsApp están en [app/src/Plantillas.php](app/src/Plantillas.php).
 
 ## Estructura
 

@@ -9,5 +9,9 @@
     <testsuite name="unit">
       <directory>tests/unit</directory>
     </testsuite>
+    <!-- Necesita la base local (dev/mysql.ps1). Solo esta suite: phpunit.phar con la opción testsuite integracion -->
+    <testsuite name="integracion">
+      <directory>tests/integracion</directory>
+    </testsuite>
   </testsuites>
 </phpunit>
