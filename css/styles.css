@@ -860,6 +860,103 @@ textarea.form__input { height: auto; min-height: 96px; resize: none; overflow: a
 .form__error { display: block; }
 
 /* ==========================================================================
+   Botón flotante "Consultas" (v0.1): lo inserta js/main.js en las 3 páginas.
+   Debajo del lightbox (22) y del modal de la repisa (99), encima del header (18).
+   ========================================================================== */
+.consultas {
+  --consultas-m: 24px;
+  position: fixed;
+  right: max(var(--consultas-m), env(safe-area-inset-right));
+  bottom: max(var(--consultas-m), env(safe-area-inset-bottom));
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--f-texto);
+  transition: opacity 0.25s ease, translate 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s;
+}
+.consultas__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 24px 0 20px;
+  border-radius: 999px;
+  background: var(--c-texto);
+  color: var(--c-blanco);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: var(--body-ls);
+  /* anillo claro: mantiene la forma sobre el footer, que es del mismo color */
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28), 0 10px 24px -8px rgba(48, 39, 39, 0.5), 0 2px 6px rgba(48, 39, 39, 0.18);
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.2s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@media (hover: hover) { .consultas__btn:hover { background: var(--c-violeta); } }
+.consultas__btn:active { transform: scale(0.96); }
+.consultas__btn:focus-visible, .consultas__op:focus-visible { outline: 2px solid var(--c-violeta); outline-offset: 3px; }
+.consultas__ico { width: 22px; height: 22px; flex: none; }
+.consultas__ico--cerrar, .is-open .consultas__ico--chat { display: none; }
+.is-open .consultas__ico--cerrar { display: block; }
+
+.consultas__panel {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 12px);
+  width: max-content;
+  max-width: calc(100vw - 2 * var(--consultas-m));
+  padding: 8px;
+  border: 1px solid var(--c-texto);
+  border-radius: 16px;
+  background: var(--c-blanco);
+  box-shadow: 0 18px 40px -16px rgba(48, 39, 39, 0.35), 0 2px 8px rgba(48, 39, 39, 0.08);
+  transform-origin: bottom right;
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 8px;
+  scale: 0.97;
+  transition: opacity 0.18s ease, translate 0.25s cubic-bezier(0.16, 1, 0.3, 1), scale 0.25s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s 0.25s;
+}
+.is-open .consultas__panel { opacity: 1; visibility: visible; translate: 0 0; scale: 1; transition-delay: 0s; }
+.consultas__lista { display: grid; gap: 2px; }
+.consultas__op {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 8px 16px 8px 8px;
+  border-radius: 10px;
+  color: var(--c-texto);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.3;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.15s ease;
+}
+@media (hover: hover) { .consultas__op:hover { background: var(--c-lila); } }
+.consultas__op:active { background: var(--c-lila); }
+.consultas__op-ico {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #f1e9fe; /* mismo acento lila que las flechas de "Agendá tu sesión" */
+}
+.consultas__op-ico svg { width: 18px; height: 18px; }
+.consultas__op-sub { display: block; margin-top: 2px; font-size: 12px; color: #5f5555; }
+
+/* Pantallas chicas: solo el ícono; se corre mientras los botones del hero están a la vista */
+@media screen and (max-width: 920px) {
+  .consultas { --consultas-m: 16px; }
+  .consultas__btn { justify-content: center; width: 56px; min-height: 56px; padding: 0; }
+  .consultas__txt { display: none; }
+  .consultas.is-tucked:not(.is-open) { opacity: 0; visibility: hidden; translate: 0 16px; transition: opacity 0.2s ease, translate 0.3s ease, visibility 0s 0.3s; }
+}
+
+/* ==========================================================================
    Lightbox de fotos
    ========================================================================== */
 .lightbox {
@@ -1023,4 +1120,7 @@ textarea.form__input { height: auto; min-height: 96px; resize: none; overflow: a
   .img--zoom img, .img--zoom:hover img { transition: none; transform: none; }
   .repisa__libro, .repisa__modal, .repisa__fondo, .repisa__enlace { transition: none; }
   .cta, .cta:active { transition: none; transform: none; }
+  .consultas, .consultas__panel, .consultas.is-tucked:not(.is-open) { translate: none; scale: none; transition: opacity 0.15s ease, visibility 0s 0.15s; }
+  .is-open .consultas__panel { transition-delay: 0s; }
+  .consultas__btn, .consultas__btn:active { transition: none; transform: none; }
 }
