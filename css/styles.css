@@ -303,6 +303,36 @@ button { font: inherit; border: 0; background: none; cursor: pointer; }
 }
 .btn:hover { background: var(--bg-btn-h, #1d1e20); color: var(--fc-h, var(--c-blanco)); border-color: var(--bc-h, var(--bc)); }
 
+/* --- Botones de contacto del hero (v0.1): misma familia que "Agendar sesión" del header --- */
+.hero__cta { display: flex; flex-wrap: wrap; align-self: start; align-content: start; gap: 12px; margin-top: 4px; }
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 28px;
+  border: 1px solid var(--c-texto);
+  border-radius: 999px;
+  font-family: var(--f-texto);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: var(--body-ls);
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.cta__icon { flex: none; }
+.cta--primary { background: var(--c-texto); color: var(--c-blanco); }
+.cta--secondary { background: transparent; color: var(--c-texto); }
+@media (hover: hover) {
+  .cta--primary:hover { background: var(--c-violeta); border-color: var(--c-violeta); }
+  .cta--secondary:hover { background: var(--c-lila); }
+}
+.cta:focus-visible { outline: 2px solid var(--c-violeta); outline-offset: 3px; }
+.cta:active { transform: scale(0.97); }
+
 /* ==========================================================================
    Secciones: grillas y ubicación de elementos (valores medidos del original)
    ========================================================================== */
@@ -314,12 +344,13 @@ button { font: inherit; border: 0; background: none; cursor: pointer; }
   --rows: minmax(120px, auto) minmax(51px, auto) minmax(209px, auto) minmax(14px, auto) minmax(88px, auto) minmax(354px, auto) 1fr;
   --rows-sd: minmax(9.80vw, auto) minmax(4.17vw, auto) minmax(17.08vw, auto) minmax(1.14vw, auto) minmax(7.19vw, auto) minmax(28.92vw, auto) 0.00vw;
   --rows-t: minmax(44px, auto) minmax(195px, auto) minmax(12px, auto) minmax(108px, auto) minmax(19px, auto) minmax(446px, auto) 1fr;
-  --rows-m: 12.22vw auto 3.33vw auto 5.28vw auto 0px;
+  --rows-m: 12.22vw auto 3.33vw auto minmax(5.28vw, auto) auto 0px; /* fila 5: botones de contacto */
   --minh: 836px;
   --minh-t: 824px;
 }
 .hero__title { --r: 3/4; --c: 2/6; --r-m: 2/3; --c-m: 1/3; --z: 1; --ta: left; }
 .hero__text { --r: 5/6; --c: 3/4; --r-m: 4/5; --c-m: 1/2; --z: 2; --ta: left; }
+.hero__cta { --r: 6/7; --c: 3/5; --r-m: 5/6; --c-m: 1/3; --z: 4; }
 .hero__img { --r: 2/7; --c: 5/7; --r-m: 6/7; --c-m: 1/3; --z: 3; --h: 716px; --h-m: 446px; --w-sd: 46.24vw; --h-sd: 58.5vw; --w-xs: 91.11vw; --h-xs: 123.89vw; }
 
 /* .porque (original #zByssN) */
@@ -965,6 +996,8 @@ textarea.form__input { height: auto; min-height: 96px; resize: none; overflow: a
 
   .btn { padding: 0; }
   .form .btn { padding: 14px 36px; }
+  .hero__cta { flex-direction: column; gap: 12px; margin: 8px 0 40px; }
+  .cta { width: 100%; }
 
   .slideshow { height: 300px; }
   .slideshow__nav { padding: 28px; }
@@ -989,4 +1022,5 @@ textarea.form__input { height: auto; min-height: 96px; resize: none; overflow: a
 @media (prefers-reduced-motion: reduce) {
   .img--zoom img, .img--zoom:hover img { transition: none; transform: none; }
   .repisa__libro, .repisa__modal, .repisa__fondo, .repisa__enlace { transition: none; }
+  .cta, .cta:active { transition: none; transform: none; }
 }
