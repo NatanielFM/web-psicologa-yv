@@ -1,0 +1,600 @@
+{
+ "header": {
+  "position": "relative",
+  "top": "0px",
+  "zIndex": "18",
+  "bg": "rgba(0, 0, 0, 0)",
+  "htmlScrollBehavior": "smooth",
+  "html": "<header class=\"block-header\" style=\"--nav-link-font-family:Inter;--nav-link-font-weight:400;--nav-link-text-color:rgb(48, 39, 39);--nav-link-text-color-hover:rgb(48, 39, 39);--header-height-mobile:119px;--width:1240px;--padding-top:24px;--padding:24px 16px 24px 16px;--padding-right:16px;--padding-bottom:24px;--padding-left:16px;--m-padding-top:24px;--m-padding:24px 16px 24px 16px;--m-padding-right:16px;--m-padding-bottom:24px;--m-padding-left:16px;--logo-width:49px;--cartIconSize:24px;--link-spacing:17px;--m-logo-width:70px;--m-link-spacing:20px;--element-spacing:24px;--logoTextFontSize:30;--contrastBackgroundColor:rgb(224, 224, 224);--background-color:rgb(255, 255, 255);\" backgroundcolorcontrast=\"rgb(224, 224, 224)\" height=\"98\" is-in-preview-mode=\"false\" is-preview-mobile-view=\"false\"><div class=\"background\" style=\"--background-color:transparent;\"></div><!--[--><div class=\"block-header-layout-desktop block-header-layout-desktop--desktop-1\" style=\"--v5c616aa5:min-content auto repeat(1, min-content);--v2e94a9f4:0px;\"><!--[--><a class=\"block-header-logo block-header__logo\" href=\"/\" style=\"--v6f401cb2:49px;--v5ef47fbb:50px;--b298f7c8:30px;--b1fe0892:24;--v6313685a:400;--v66b767ed:70px;--v56669be0:71px;--v00407601:24px;\"><img class=\"block-header-logo__image\" src=\"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/recurso-1-RK8UIjldJgWgBzv7.svg\" alt=\"Psicóloga Yamila Volpe logo\" data-qa=\"builder-siteheader-img-logo\"></a><!--]--><!--[--><nav class=\"block-header__nav\"><ul class=\"block-header__nav-links\" data-qa=\"builder-siteheader-emptyspace\"><!--[--><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper item-content-wrapper--active block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-inicio\"><a class=\"item-content\" target=\"\" href=\"/\" data-qa=\"navigationblock-page-active-inicio\">Inicio</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-sobremí\"><a class=\"item-content\" target=\"_self\" rel=\"\" href=\"/#sobre-mi\" data-qa=\"navigationblock-page-sobremí\">Sobre mí</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-cómotrabajo\"><a class=\"item-content\" target=\"_self\" rel=\"\" href=\"/#como-trabajo\" data-qa=\"navigationblock-page-cómotrabajo\">Cómo trabajo</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-herramientas\"><a class=\"item-content\" target=\"\" href=\"/herramientas\" data-qa=\"navigationblock-page-herramientas\">Herramientas</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-escríbime\"><a class=\"item-content\" target=\"\" href=\"/escribime\" data-qa=\"navigationblock-page-escríbime\">Escríbime</a><!----></div><!----></label></li><!--]--></ul></nav><!--]--><!--[--><!--]--><!--[--><!--]--><!--[--><!--]--><!--[--><a href=\"/#agendar\" target=\"_self\" rel=\"\" class=\"grid-button grid-button--primary block-header__button\" aria-hidden=\"false\" style=\"--font-size-desktop:14px;--font-family:Inter;--font-weight:700;--border-radius:25px;--border-width:0px;--background-color:rgba(225, 210, 252, 0.48);--font-color:rgb(48, 39, 39);--border-color:rgb(48, 39, 39);--background-color-hover:rgb(48, 39, 39);--font-color-hover:rgb(255, 255, 255);--border-color-hover:rgb(48, 39, 39);--m-height:0vw;--m-width:0vw;\" data-element-ref=\"zXSgcH\" disabled=\"false\">Agendar sesión</a><!--]--></div><div class=\"block-header-layout-mobile block-header-layout-mobile--mobile-1\" style=\"--v5c616aa5:min-content auto repeat(1, min-content);--v2e94a9f4:0px;\"><!--[--><a class=\"block-header-logo block-header__logo\" href=\"/\" style=\"--v6f401cb2:49px;--v5ef47fbb:50px;--b298f7c8:30px;--b1fe0892:24;--v6313685a:400;--v66b767ed:70px;--v56669be0:71px;--v00407601:24px;\"><img class=\"block-header-logo__image\" src=\"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/recurso-1-RK8UIjldJgWgBzv7.svg\" alt=\"Psicóloga Yamila Volpe logo\" data-qa=\"builder-siteheader-img-logo\"></a><!--]--><!--[--><!--]--><!--[--><button type=\"button\" class=\"burger block-header__hamburger-menu\" title=\"Menu\" style=\"--v63017ab5:var(--nav-link-text-color);\" data-qa=\"builder-siteheader-btn-hamburger\"><span class=\"burger__bun\"></span><span class=\"burger__meat\"></span><span class=\"burger__bun\"></span></button><!--]--><div class=\"block-header-layout-mobile__dropdown--link-align-right block-header-layout-mobile__dropdown\"><!--[--><nav class=\"block-header__nav\"><ul class=\"block-header__nav-links\" data-qa=\"builder-siteheader-emptyspace\"><!--[--><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper item-content-wrapper--active block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-inicio\"><a class=\"item-content\" target=\"\" href=\"/\" data-qa=\"navigationblock-page-active-inicio\">Inicio</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-sobremí\"><a class=\"item-content\" target=\"_self\" rel=\"\" href=\"/#sobre-mi\" data-qa=\"navigationblock-page-sobremí\">Sobre mí</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-cómotrabajo\"><a class=\"item-content\" target=\"_self\" rel=\"\" href=\"/#como-trabajo\" data-qa=\"navigatio"
+ },
+ "hover": {
+  "navLink": {
+   "sel": "header nav a[href=\"/#sobre-mi\"]",
+   "changed": {
+    "text-decoration-line": [
+     "none",
+     "underline"
+    ],
+    "text-underline-offset": [
+     "auto",
+     "7px"
+    ]
+   },
+   "before": {
+    "color": "rgb(48, 39, 39)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgb(48, 39, 39)",
+    "border-width": "0px",
+    "text-decoration-line": "none",
+    "text-underline-offset": "auto",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "none",
+    "opacity": "1",
+    "transition": "all",
+    "cursor": "pointer",
+    "outline": "rgb(48, 39, 39) none 3px"
+   }
+  },
+  "navActive": {
+   "sel": "header nav a[href=\"/\"]",
+   "changed": {},
+   "before": {
+    "color": "rgb(48, 39, 39)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgb(48, 39, 39)",
+    "border-width": "0px",
+    "text-decoration-line": "underline",
+    "text-underline-offset": "7px",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "none",
+    "opacity": "1",
+    "transition": "all",
+    "cursor": "pointer",
+    "outline": "rgb(48, 39, 39) none 3px"
+   }
+  },
+  "headerBtn": {
+   "sel": "header a[href=\"/#agendar\"]",
+   "changed": {
+    "color": [
+     "rgb(48, 39, 39)",
+     "rgb(255, 255, 255)"
+    ],
+    "background-color": [
+     "rgba(225, 210, 252, 0.48)",
+     "rgb(48, 39, 39)"
+    ],
+    "box-shadow": [
+     "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+     "none"
+    ],
+    "outline": [
+     "rgb(48, 39, 39) none 3px",
+     "rgb(255, 255, 255) none 3px"
+    ]
+   },
+   "before": {
+    "color": "rgb(48, 39, 39)",
+    "background-color": "rgba(225, 210, 252, 0.48)",
+    "border-color": "rgb(48, 39, 39)",
+    "border-width": "0px",
+    "text-decoration-line": "none",
+    "text-underline-offset": "auto",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "opacity": "1",
+    "transition": "color 0.2s, border-color 0.2s, background-color 0.2s",
+    "cursor": "pointer",
+    "outline": "rgb(48, 39, 39) none 3px"
+   }
+  },
+  "conoceBtn": {
+   "sel": "main a[href=\"/#como-trabajo\"]",
+   "changed": {
+    "text-decoration-line": [
+     "none",
+     "underline"
+    ],
+    "text-underline-offset": [
+     "auto",
+     "7px"
+    ]
+   },
+   "before": {
+    "color": "rgb(48, 39, 39)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgb(48, 39, 39)",
+    "border-width": "0px",
+    "text-decoration-line": "none",
+    "text-underline-offset": "auto",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "none",
+    "opacity": "1",
+    "transition": "all",
+    "cursor": "pointer",
+    "outline": "rgb(48, 39, 39) none 3px"
+   }
+  },
+  "social": {
+   "sel": "a[href*=\"instagram\"]",
+   "changed": {
+    "color": [
+     "rgb(255, 255, 255)",
+     "rgb(58, 58, 58)"
+    ],
+    "border-color": [
+     "rgb(255, 255, 255)",
+     "rgb(58, 58, 58)"
+    ],
+    "outline": [
+     "rgb(255, 255, 255) none 3px",
+     "rgb(58, 58, 58) none 3px"
+    ]
+   },
+   "before": {
+    "color": "rgb(255, 255, 255)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "text-decoration-line": "underline",
+    "text-underline-offset": "auto",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "none",
+    "opacity": "1",
+    "transition": "color 0.2s",
+    "cursor": "pointer",
+    "outline": "rgb(255, 255, 255) none 3px"
+   }
+  },
+  "email": {
+   "sel": "main a[href^=\"mailto\"]",
+   "changed": {},
+   "before": {
+    "color": "rgb(255, 255, 255)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "text-decoration-line": "none",
+    "text-underline-offset": "auto",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "none",
+    "opacity": "1",
+    "transition": "all",
+    "cursor": "pointer",
+    "outline": "rgb(255, 255, 255) none 3px"
+   }
+  },
+  "heroImg": {
+   "sel": "section img[src*=\"imagen_hero\"]",
+   "changed": {},
+   "before": {
+    "color": "rgb(29, 30, 32)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgb(29, 30, 32)",
+    "border-width": "0px",
+    "text-decoration-line": "none",
+    "text-underline-offset": "auto",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "none",
+    "opacity": "1",
+    "transition": "all",
+    "cursor": "auto",
+    "outline": "rgb(29, 30, 32) none 3px"
+   }
+  },
+  "sobreImg": {
+   "sel": "#sobre-mi img[src*=\"mesa-de-trabajo-12\"]",
+   "changed": {
+    "transform": [
+     "none",
+     "matrix(1.06, 0, 0, 1.06, 0, 0)"
+    ]
+   },
+   "before": {
+    "color": "rgb(29, 30, 32)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgb(29, 30, 32)",
+    "border-width": "0px",
+    "text-decoration-line": "none",
+    "text-underline-offset": "auto",
+    "transform": "none",
+    "scale": "none",
+    "filter": "none",
+    "box-shadow": "none",
+    "opacity": "1",
+    "transition": "transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "zoom-in",
+    "outline": "rgb(29, 30, 32) none 3px"
+   }
+  }
+ },
+ "agendar": {
+  "closed": {
+   "open": false,
+   "h": 69.390625
+  },
+  "openPresencial": {
+   "iframeH": 757.890625,
+   "sectionH": 1070.09375
+  },
+  "btnHoverFilter": [
+   "none",
+   "brightness(0.95)"
+  ],
+  "afterVirtual": [
+   false,
+   true
+  ]
+ },
+ "slideshow": "<section id=\"zpnwny\" class=\"block\" style=\"--navigationDotsColor:rgb(0, 0, 0);--navigationArrowsColor:rgb(0, 0, 0);\" data-qa=\"block\"><!----><!----><!----><!----><div class=\"slideshow\" style=\"--f25b9360:471;--a14bf7e6:rgb(0, 0, 0);--ae7e28e6:rgb(0, 0, 0);--v2da29f78:300;\"><!--[--><img alt=\"\" class=\"slide\" src=\"https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-4231-lkPBEN7gbjU6I4bx.jpg\" style=\"display: none;\"><img alt=\"\" class=\"slide\" src=\"https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-3231-4XNLOmWr6wrtFCz4.jpg\" style=\"\"><img alt=\"\" class=\"slide\" src=\"https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-2231-5l9dLkfYeZe9slfM.jpg\" style=\"display: none;\"><img alt=\"\" class=\"slide\" src=\"https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-1231-Rw54sQyagMfEuVJd.jpg\" style=\"display: none;\"><!--]--><button class=\"slideshow-nav-button slideshow-nav-button--right\"><svg width=\"14\" height=\"26\" viewBox=\"0 0 14 26\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M1 25L13 13L1 1\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button><button class=\"slideshow-nav-button slideshow-nav-button--left\"><svg width=\"14\" height=\"26\" viewBox=\"0 0 14 26\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M1 25L13 13L1 1\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></button><div class=\"slideshow__dots\"><!--[--><button class=\"dot\"></button><button class=\"dot dot--current\"></button><button class=\"dot\"></button><button class=\"dot\"></button><!--]--></div></div><!----><!----><!----><!----><!----><!----></section>",
+ "slideshow_ticks": [
+  [
+   0,
+   1
+  ],
+  [
+   500,
+   1
+  ],
+  [
+   1000,
+   1
+  ],
+  [
+   1500,
+   1
+  ],
+  [
+   2000,
+   1
+  ],
+  [
+   2500,
+   -1
+  ],
+  [
+   3000,
+   2
+  ],
+  [
+   3500,
+   2
+  ],
+  [
+   4000,
+   2
+  ],
+  [
+   4500,
+   2
+  ],
+  [
+   5000,
+   2
+  ],
+  [
+   5500,
+   2
+  ],
+  [
+   6000,
+   2
+  ],
+  [
+   6500,
+   -1
+  ],
+  [
+   7000,
+   3
+  ],
+  [
+   7500,
+   3
+  ],
+  [
+   8000,
+   3
+  ],
+  [
+   8500,
+   3
+  ],
+  [
+   9000,
+   3
+  ],
+  [
+   9500,
+   3
+  ],
+  [
+   10000,
+   3
+  ],
+  [
+   10500,
+   -1
+  ],
+  [
+   11000,
+   0
+  ],
+  [
+   11500,
+   0
+  ],
+  [
+   12000,
+   0
+  ],
+  [
+   12500,
+   0
+  ]
+ ],
+ "slideshow_buttons": [
+  {
+   "aria": null,
+   "cls": "slideshow-nav-button slideshow-nav-button--right",
+   "box": {
+    "x": 1299,
+    "y": 214.421875,
+    "width": 126,
+    "height": 471,
+    "top": 214.421875,
+    "right": 1425,
+    "bottom": 685.421875,
+    "left": 1299
+   }
+  },
+  {
+   "aria": null,
+   "cls": "slideshow-nav-button slideshow-nav-button--left",
+   "box": {
+    "x": 0,
+    "y": 214.421875,
+    "width": 126,
+    "height": 471,
+    "top": 214.421875,
+    "right": 126,
+    "bottom": 685.421875,
+    "left": 0
+   }
+  },
+  {
+   "aria": null,
+   "cls": "dot dot--current",
+   "box": {
+    "x": 680.5,
+    "y": 643.421875,
+    "width": 10,
+    "height": 10,
+    "top": 643.421875,
+    "right": 690.5,
+    "bottom": 653.421875,
+    "left": 680.5
+   }
+  },
+  {
+   "aria": null,
+   "cls": "dot",
+   "box": {
+    "x": 698.5,
+    "y": 643.421875,
+    "width": 10,
+    "height": 10,
+    "top": 643.421875,
+    "right": 708.5,
+    "bottom": 653.421875,
+    "left": 698.5
+   }
+  },
+  {
+   "aria": null,
+   "cls": "dot",
+   "box": {
+    "x": 716.5,
+    "y": 643.421875,
+    "width": 10,
+    "height": 10,
+    "top": 643.421875,
+    "right": 726.5,
+    "bottom": 653.421875,
+    "left": 716.5
+   }
+  },
+  {
+   "aria": null,
+   "cls": "dot",
+   "box": {
+    "x": 734.5,
+    "y": 643.421875,
+    "width": 10,
+    "height": 10,
+    "top": 643.421875,
+    "right": 744.5,
+    "bottom": 653.421875,
+    "left": 734.5
+   }
+  }
+ ],
+ "anchorScroll": {
+  "samples": [
+   0,
+   123,
+   773,
+   1841,
+   2297,
+   2568,
+   2721,
+   2815,
+   2873,
+   2897,
+   2900,
+   2900
+  ],
+  "url": "https://yamilavolpepsico.com/#como-trabajo",
+  "target": 2900
+ },
+ "repisa": {
+  "rows": 1,
+  "perRow": [
+   8
+  ],
+  "h": 664
+ },
+ "repisaModal": {
+  "cls": "rl-fondo-modal rl-abierto",
+  "box": {
+   "x": 0,
+   "y": 0,
+   "width": 1018,
+   "height": 664,
+   "top": 0,
+   "right": 1018,
+   "bottom": 664,
+   "left": 0
+  },
+  "modal": {
+   "x": 239,
+   "y": 211.703125,
+   "width": 540,
+   "height": 240.578125,
+   "top": 211.703125,
+   "right": 779,
+   "bottom": 452.28125,
+   "left": 239
+  }
+ },
+ "form": {
+  "html": "<form name=\"Formulario de contacto\" class=\"form__control\"><!--[--><!--[--><div class=\"input input--light\" data-qa=\"form-field-nombre\"><label for=\"Nombre\" class=\"input__label--light input__label\">Nombre*</label><input id=\"Nombre\" placeholder=\"Tu nombre\" type=\"text\" class=\"input__component--light input__component\" value=\"\" tabindex=\"0\"><!----><!----></div><!----><!--]--><!--[--><div class=\"input input--light\" data-qa=\"form-field-tucorreo\"><label for=\"Tu correo\" class=\"input__label--light input__label\">Tu correo*</label><input id=\"Tu correo\" placeholder=\"Tu dirección de correo electrónico\" type=\"text\" class=\"input__component--light input__component\" value=\"\" tabindex=\"0\"><!----><!----></div><!----><!--]--><!--[--><div class=\"input input--light\" data-qa=\"form-field-mensaje\"><label for=\"Mensaje\" class=\"input__label--light input__label\">Mensaje*</label><!----><textarea id=\"Mensaje\" placeholder=\"Escribe tu mensaje\" type=\"text\" class=\"input__component--textarea input__component--light input__component--no-textarea-resize input__component\" tabindex=\"0\" value=\"\"></textarea><!----></div><!----><!--]--><!--]--><button type=\"submit\" name=\"submit\" class=\"grid-button grid-button--primary form__button\" aria-hidden=\"false\" style=\"--border-width:0px;--background-color:rgb(0, 0, 0);--font-color:rgb(255, 255, 255);--border-color:rgb(50, 50, 50);--background-color-hover:rgb(29, 30, 32);--font-color-hover:rgb(255, 255, 255);--border-color-hover:rgb(50, 50, 50);--m-height:0vw;--m-width:0vw;\" data-qa=\"form-button-submit\">Enviar</button></form>",
+  "required": [
+   [
+    "Nombre",
+    false,
+    "text"
+   ],
+   [
+    "Tu correo",
+    false,
+    "text"
+   ],
+   [
+    "Mensaje",
+    false,
+    "textarea"
+   ],
+   [
+    "",
+    null,
+    "submit"
+   ]
+  ]
+ },
+ "formFocus": {
+  "before": {
+   "color": "rgb(136, 136, 136)",
+   "background-color": "rgb(241, 241, 241)",
+   "border-color": "rgb(0, 0, 0)",
+   "border-width": "0px",
+   "text-decoration-line": "none",
+   "text-underline-offset": "auto",
+   "transform": "none",
+   "scale": "none",
+   "filter": "none",
+   "box-shadow": "none",
+   "opacity": "1",
+   "transition": "color 0.2s, border-color 0.2s, background-color 0.2s",
+   "cursor": "text",
+   "outline": "rgb(136, 136, 136) none 3px",
+   "border": "0px solid rgb(0, 0, 0)",
+   "padding": "16px",
+   "font": "300 16px Inter",
+   "height": "48px",
+   "border-radius": "0px"
+  },
+  "changed": {}
+ },
+ "submitHover": [
+  "rgb(0, 0, 0)",
+  "rgb(29, 30, 32)"
+ ],
+ "formValidation": {
+  "blockedNonGet": [],
+  "text": "Nombre*\n\nEste campo es requerido\n\nTu correo*\n\nEste campo es requerido\n\nMensaje*\n\nEste campo es requerido\n\nEnviar",
+  "errors": [
+   {
+    "cls": "input__component input__component--error input__component--light",
+    "text": "",
+    "color": "rgb(136, 136, 136)",
+    "border": "rgb(214, 49, 99)"
+   },
+   {
+    "cls": "input__error-message text-body-2",
+    "text": "Este campo es requerido",
+    "color": "rgb(214, 49, 99)",
+    "border": "rgb(214, 49, 99)"
+   },
+   {
+    "cls": "input__component input__component--error input__component--light",
+    "text": "",
+    "color": "rgb(136, 136, 136)",
+    "border": "rgb(214, 49, 99)"
+   },
+   {
+    "cls": "input__error-message text-body-2",
+    "text": "Este campo es requerido",
+    "color": "rgb(214, 49, 99)",
+    "border": "rgb(214, 49, 99)"
+   },
+   {
+    "cls": "input__component input__component--error input__component--textarea input__component--light input__component--no-textarea-resize",
+    "text": "",
+    "color": "rgb(136, 136, 136)",
+    "border": "rgb(214, 49, 99)"
+   },
+   {
+    "cls": "input__error-message text-body-2",
+    "text": "Este campo es requerido",
+    "color": "rgb(214, 49, 99)",
+    "border": "rgb(214, 49, 99)"
+   }
+  ]
+ },
+ "mobileMenu": {
+  "headerH": 119,
+  "nav": {
+   "x": 271.953125,
+   "y": 143,
+   "width": 102.046875,
+   "height": 217.578125,
+   "top": 143,
+   "right": 374,
+   "bottom": 360.578125,
+   "left": 271.953125
+  },
+  "navParentCss": "",
+  "bodyOverflow": "hidden",
+  "mobileHtml": "\"item-content\" target=\"_self\" rel=\"\" href=\"/#como-trabajo\" data-qa=\"navigationblock-page-cómotrabajo\">Cómo trabajo</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-herramientas\"><a class=\"item-content\" target=\"\" href=\"/herramientas\" data-qa=\"navigationblock-page-herramientas\">Herramientas</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-escríbime\"><a class=\"item-content\" target=\"\" href=\"/escribime\" data-qa=\"navigationblock-page-escríbime\">Escríbime</a><!----></div><!----></label></li><!--]--></ul></nav><!--]--><!--[--><!--]--><!--[--><!--]--><!--[--><!--]--><!--[--><a href=\"/#agendar\" target=\"_self\" rel=\"\" class=\"grid-button grid-button--primary block-header__button\" aria-hidden=\"false\" style=\"--font-size-desktop:14px;--font-family:Inter;--font-weight:700;--border-radius:25px;--border-width:0px;--background-color:rgba(225, 210, 252, 0.48);--font-color:rgb(48, 39, 39);--border-color:rgb(48, 39, 39);--background-color-hover:rgb(48, 39, 39);--font-color-hover:rgb(255, 255, 255);--border-color-hover:rgb(48, 39, 39);--m-height:0vw;--m-width:0vw;\" data-element-ref=\"zXSgcH\" disabled=\"false\">Agendar sesión</a><!--]--></div><div class=\"block-header-layout-mobile block-header-layout-mobile--mobile-1\" style=\"--v5c616aa5:min-content auto repeat(1, min-content);--v2e94a9f4:0px;\"><!--[--><a class=\"block-header-logo block-header__logo\" href=\"/\" style=\"--v6f401cb2:49px;--v5ef47fbb:50px;--b298f7c8:30px;--b1fe0892:24;--v6313685a:400;--v66b767ed:70px;--v56669be0:71px;--v00407601:24px;\"><img class=\"block-header-logo__image\" src=\"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/recurso-1-RK8UIjldJgWgBzv7.svg\" alt=\"Psicóloga Yamila Volpe logo\" data-qa=\"builder-siteheader-img-logo\"></a><!--]--><!--[--><!--]--><!--[--><button type=\"button\" class=\"burger burger--open block-header__hamburger-menu\" title=\"Menu\" style=\"--v63017ab5:var(--nav-link-text-color);\" data-qa=\"builder-siteheader-btn-hamburger\"><span class=\"burger__bun\"></span><span class=\"burger__meat\"></span><span class=\"burger__bun\"></span></button><!--]--><div class=\"block-header-layout-mobile__dropdown block-header-layout-mobile__dropdown--link-align-right block-header-layout-mobile__dropdown--open\"><!--[--><nav class=\"block-header__nav\"><ul class=\"block-header__nav-links\" data-qa=\"builder-siteheader-emptyspace\"><!--[--><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper item-content-wrapper--active block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-inicio\"><a class=\"item-content\" target=\"\" href=\"/\" data-qa=\"navigationblock-page-active-inicio\">Inicio</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-sobremí\"><a class=\"item-content\" target=\"_self\" rel=\"\" href=\"/#sobre-mi\" data-qa=\"navigationblock-page-sobremí\">Sobre mí</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-cómotrabajo\"><a class=\"item-content\" target=\"_self\" rel=\"\" href=\"/#como-trabajo\" data-qa=\"navigationblock-page-cómotrabajo\">Cómo trabajo</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-herramientas\"><a class=\"item-content\" target=\"\" href=\"/herramientas\" data-qa=\"navigationblock-page-herramientas\">Herramientas</a><!----></div><!----></label></li><li class=\"block-header-item\"><label class=\"block-header-item__label\"><!----><div class=\"item-content-wrapper block-header-item__item\" aria-haspopup=\"false\" data-qa=\"navigation-item-escríbime\"><a class=\"item-content\" target=\"\" href=\"/escribime\" data-qa=\"navigationblock-page-escríbime\">Escríbime</a><!----></div><!----></label></li><!--]--></ul></nav><!--]--><!--[--><!--]--><!--[--><!--]--><!--[--><a href=\"/#agendar\" target=\"_self\" rel=\"\" class=\"grid-button grid-button--primary block-header__button\" aria-hidden=\"false\" style=\"--font-size-desktop:14px;--font-family:Inter;--font-weight:700;--border-radius:25px;--border-width:0px;--background-color:rgba(225, 210, 252, 0.48);--font-color:rgb(48, 39, 39);--border-color:rgb(48, 39, 39);--background-color-hover:rgb(48, 39, 39);--font-color-hover:rgb(255, 255, 255);--border-color-hover:rgb(48, 39, 39);--m-height:0vw;--m-width:0vw;\" data-element-ref=\"zXSgcH\" disabled=\"false\">Agendar sesión</a><!--]--></div></div><!--]--></header>"
+ },
+ "mobileMenuAfterLink": {
+  "url": "https://yamilavolpepsico.com/#sobre-mi",
+  "scrollY": 2266,
+  "navVisible": true
+ }
+}

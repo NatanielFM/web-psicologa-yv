@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+	<head>
+<style>
+	html {
+		overflow: hidden;
+	}
+
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+ 	}
+
+ 	iframe {
+ 		max-width: 100%;
+ 	}
+</style>
+</head>
+	<body><code><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&#x26;display=swap" rel="stylesheet">
+<style>
+  .acc { font-family: 'Inter', sans-serif; max-width: 520px; margin: 16px auto; display: flex; flex-direction: column; gap: 16px; }
+  .acc *, .acc *::before, .acc *::after { box-sizing: border-box; }
+  .acc details { background: #fff; border: 1px solid #111; border-radius: 16px; overflow: hidden; }
+  .acc .presencial { --color: #f1e9fe; }
+  .acc .virtual { --color: #d5e7f7; }
+  .acc summary {
+    position: relative; display: block; list-style: none; cursor: pointer;
+    padding: 22px 64px; text-align: center;
+    font-size: 18px; font-weight: 700; color: #1a1a1a; line-height: 1.3;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .acc summary::-webkit-details-marker { display: none; }
+  .acc summary:focus-visible { outline: 2px solid #4a7fd4; outline-offset: -4px; border-radius: 16px; }
+  .acc .arrow {
+    position: absolute; left: 18px; top: 50%; transform: translateY(-50%);
+    width: 32px; height: 32px; border: 1.5px solid #111; border-radius: 50%;
+    background: var(--color);
+    display: flex; align-items: center; justify-content: center;
+    transition: transform .25s ease;
+  }
+  .acc .arrow svg { width: 14px; height: 14px; }
+  .acc details[open] .arrow { transform: translateY(-50%) rotate(180deg); }
+  .acc .body { padding: 4px 32px 32px; text-align: center; font-size: 14px; font-weight: 400; line-height: 1.55; color: #333; }
+  .acc .body p { margin: 0 0 14px; }
+  .acc .body strong { font-weight: 700; color: #1a1a1a; }
+  .acc .btn {
+    display: inline-block; margin-top: 14px; padding: 14px 34px;
+    font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; color: #333; text-decoration: none;
+    background: var(--color); border: 1px solid #111; border-radius: 999px; transition: filter .2s ease;
+  }
+  .acc .btn:hover { filter: brightness(.95); }
+/* Escritorio: dos columnas, encabezados siempre alineados arriba */
+@media (min-width: 768px) {
+  .acc {
+    flex-direction: row;
+    align-items: flex-start; /* clave: no se estiran ni se centran */
+    max-width: 1100px;
+    gap: 24px;
+  }
+  .acc details {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+</style>
+
+<div class="acc">
+
+  <details class="presencial" name="sesion">
+    <summary>
+      <span class="arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </span>
+      Sesión Presencial
+    </summary>
+    <div class="body">
+      <p>Reserva tu sesión haciendo clic en “Agendar sesión presencial” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Para cancelar o reprogramar sin cargo, avisame con al menos 24 horas de anticipación; con menos tiempo, se abona el valor de la sesión.</p>
+      <p><strong>Importante:</strong> Recibirás por correo electrónico la dirección del consultorio donde se realizará la sesión (Centro de la Ciudad de Posadas Misiones).</p>
+      <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>
+      <p><strong>Medios de pago:</strong> Podés abonar en efectivo o por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>
+      <a class="btn" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1562f3UX0XeV2sb70-0XsbZ2FhUD8FxDsprFNMzZDsCUkcawiaJ2IUvfqnc9uq5Yclslt2YW0I" target="_blank" rel="noopener">Agendar sesión presencial</a>
+    </div>
+  </details>
+
+  <details class="virtual" name="sesion">
+    <summary>
+      <span class="arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </span>
+      Sesión Virtual
+    </summary>
+    <div class="body">
+      <p>Hacé click en “Agendar sesión virtual” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Un correo será enviado a tu dirección con el enlace a la videollamada. Una vez abonada, la sesión virtual no tiene devolución.</p>
+      <p><strong>Importante:</strong> Para confirmar el turno, transferí el valor de la sesión al menos 24 horas antes.</p>
+   <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>
+      <p><strong>Medios de pago:</strong> Podés abonar por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>
+      <a class="btn" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ37oh-a9-Mz8RuyLpkSapDv1JGY8b2wIBMoMq85-SO8Twbljex7H96UN717sRrX-_LgLKhNCGan" target="_blank" rel="noopener">Agendar sesión virtual</a>
+    </div>
+  </details>
+
+</div></code>
+<script>
+	const heightObserver = new ResizeObserver(([{ contentRect }]) => {
+		window.parent.postMessage({ action: 'iframeHeightUpdated', height: contentRect.height, id: "zLSJQR" }, '*');
+	});
+
+	heightObserver.observe(document.documentElement);
+</script>
+</body>
+</html>

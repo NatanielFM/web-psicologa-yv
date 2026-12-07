@@ -1,0 +1,596 @@
+{
+ "embeds": [],
+ "links": [
+  {
+   "href": "/",
+   "target": "",
+   "text": "",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ],
+   "visible": true
+  },
+  {
+   "href": "/",
+   "target": "",
+   "text": "Inicio",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/#sobre-mi",
+   "target": "_self",
+   "text": "Sobre mí",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/#como-trabajo",
+   "target": "_self",
+   "text": "Cómo trabajo",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/herramientas",
+   "target": "",
+   "text": "Herramientas",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/escribime",
+   "target": "",
+   "text": "Escríbime",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/#agendar",
+   "target": "_self",
+   "text": "Agendar sesión",
+   "box": [
+    1119,
+    25,
+    189,
+    48
+   ],
+   "visible": true
+  },
+  {
+   "href": "/",
+   "target": "",
+   "text": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/",
+   "target": "",
+   "text": "Inicio",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/#sobre-mi",
+   "target": "_self",
+   "text": "Sobre mí",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/#como-trabajo",
+   "target": "_self",
+   "text": "Cómo trabajo",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/herramientas",
+   "target": "",
+   "text": "Herramientas",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/escribime",
+   "target": "",
+   "text": "Escríbime",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/#agendar",
+   "target": "_self",
+   "text": "Agendar sesión",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "http://wa.link/e45cbq",
+   "target": "",
+   "text": "wa.link/e45cbq",
+   "box": [
+    799,
+    295,
+    112,
+    20
+   ],
+   "visible": true
+  },
+  {
+   "href": "mailto:yamilamicaelavolpe@gmail.com",
+   "target": "",
+   "text": "yamilamicaelavolpe@gmail.com",
+   "box": [
+    1034,
+    1091,
+    275,
+    23
+   ],
+   "visible": true
+  },
+  {
+   "href": "https://www.instagram.com/yamilavolpe.psico/",
+   "target": "_blank",
+   "text": "",
+   "box": [
+    813,
+    1093,
+    20,
+    20
+   ],
+   "visible": true
+  },
+  {
+   "href": "https://www.linkedin.com/in/yamilavolpe",
+   "target": "_blank",
+   "text": "",
+   "box": [
+    854,
+    1093,
+    20,
+    20
+   ],
+   "visible": true
+  },
+  {
+   "href": "https://api.whatsapp.com/send?phone=543764882213&text=Hola!%20Quiero%20agendar%20una%20sesi%C3%B3n%20%2F%20consultar%20por%20tus%20servicios.%20%C2%BFMe%20indicas%20c%C3%B3mo%20podemos%20coordinar%3F",
+   "target": "_blank",
+   "text": "",
+   "box": [
+    896,
+    1093,
+    20,
+    20
+   ],
+   "visible": true
+  }
+ ],
+ "imgs": [
+  {
+   "src": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/recurso-1-RK8UIjldJgWgBzv7.svg",
+   "srcset": "",
+   "alt": "Psicóloga Yamila Volpe logo",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ],
+   "visible": true,
+   "fit": "contain",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/recurso-1-RK8UIjldJgWgBzv7.svg",
+   "srcset": "",
+   "alt": "Psicóloga Yamila Volpe logo",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "contain",
+   "pos": "50% 50%"
+  }
+ ],
+ "bgs": [],
+ "blocks": [
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "top-blocks",
+   "box": [
+    0,
+    0,
+    1425,
+    98
+   ]
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "block-header",
+   "box": [
+    0,
+    0,
+    1425,
+    98
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-header-layout-desktop block-header-layout-desktop--desktop-1",
+   "box": [
+    101,
+    0,
+    1224,
+    98
+   ]
+  },
+  {
+   "tag": "A",
+   "id": "",
+   "cls": "block-header-logo block-header__logo",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ]
+  },
+  {
+   "tag": "IMG",
+   "id": "",
+   "cls": "block-header-logo__image",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ]
+  },
+  {
+   "tag": "NAV",
+   "id": "",
+   "cls": "block-header__nav",
+   "box": [
+    182,
+    35,
+    914,
+    28
+   ]
+  },
+  {
+   "tag": "UL",
+   "id": "",
+   "cls": "block-header__nav-links",
+   "box": [
+    182,
+    35,
+    914,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper item-content-wrapper--active block-header-item__item",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ]
+  },
+  {
+   "tag": "A",
+   "id": "",
+   "cls": "grid-button grid-button--primary block-header__button",
+   "box": [
+    1119,
+    25,
+    189,
+    48
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "page__blocks",
+   "box": [
+    0,
+    98,
+    1425,
+    1115
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "zcgDoP",
+   "cls": "block block--desktop-first-visible block--mobile-first-visible",
+   "box": [
+    0,
+    0,
+    1425,
+    985
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background transition-with-bg",
+   "box": [
+    0,
+    0,
+    1425,
+    985
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    98,
+    1224,
+    887
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "zj4k7H",
+   "cls": "block",
+   "box": [
+    0,
+    985,
+    1425,
+    228
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background transition-with-bg",
+   "box": [
+    0,
+    985,
+    1425,
+    228
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    985,
+    1224,
+    228
+   ]
+  }
+ ]
+}

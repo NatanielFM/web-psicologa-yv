@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+	<head>
+<style>
+	html {
+		overflow: hidden;
+	}
+
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+ 	}
+
+ 	iframe {
+ 		max-width: 100%;
+ 	}
+</style>
+</head>
+	<body><code><!--
+  ============================================================
+  REPISA DE LIBROS (foto de repisa + lomos con imagen)
+  ============================================================
+  CÓMO USARLO:
+  1. Copia TODO este código y pégalo en un bloque de
+     "HTML personalizado" (o "Código incrustado" / "Embed").
+  2. Cambia los libros en la sección "TUS LIBROS".
+  ============================================================
+-->
+
+<!-- Tipografía Poppins (Google Fonts) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&#x26;display=swap" rel="stylesheet">
+
+<div id="repisa-libros" aria-label="Repisa de libros"></div>
+
+<style>
+  #repisa-libros {
+    --esc: .625;            /* tamaño de la repisa (1 = tamaño original) */
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: transparent;
+    padding: 40px 24px;
+    box-sizing: border-box;
+    width: 100%;
+  }
+  #repisa-libros * { box-sizing: border-box; }
+
+  #repisa-libros .rl-fila {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 26px;
+  }
+  #repisa-libros .rl-fila:last-child { margin-bottom: 0; }
+
+  /* Zona de libros: margen lateral para que no lleguen a los extremos */
+  #repisa-libros .rl-estante {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 3px;
+    padding: 34px calc(100px * var(--esc)) 0;
+  }
+
+  /* --- Repisa: foto en 3 partes (extremos fijos, centro elástico) --- */
+  #repisa-libros .rl-repisa {
+    position: relative;
+    z-index: 2;
+    height: calc(128px * var(--esc));
+    border-style: solid;
+    border-width: 0 calc(106px * var(--esc)) 0 calc(110px * var(--esc));
+    border-image-source: var(--img);
+    border-image-slice: 0 106 0 110 fill;
+    border-image-width: 0 calc(106px * var(--esc)) 0 calc(110px * var(--esc));
+    border-image-repeat: stretch;
+    border-color: transparent;
+    filter: drop-shadow(0 10px 8px rgba(40,30,20,.35));
+  }
+  #repisa-libros .rl-repisa.rl-lisa {
+    height: 18px;
+    border: 0;
+    border-radius: 2px;
+    background: linear-gradient(180deg, #d9953f, #a2641e);
+  }
+
+  /* --- Lomo del libro --- */
+  #repisa-libros .rl-libro {
+    all: unset;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 0;
+    border-radius: 2px 2px 0 0;
+    box-shadow:
+      inset -3px 0 5px rgba(0,0,0,.25),
+      inset 2px 0 3px rgba(255,255,255,.12),
+      2px 0 6px rgba(40,30,20,.22);
+    transition: transform .28s cubic-bezier(.2,.9,.3,1.2), box-shadow .28s ease, filter .28s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  #repisa-libros .rl-libro span {
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-weight: 500;
+    writing-mode: vertical-rl;
+    white-space: nowrap;
+    letter-spacing: 0;
+    pointer-events: none;
+  }
+
+  /* Lomo con imagen propia */
+  #repisa-libros .rl-libro.rl-con-imagen {
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    filter: drop-shadow(2px 0 3px rgba(40,30,20,.3));
+  }
+
+  @media (hover: hover) {
+    #repisa-libros .rl-libro:hover {
+      z-index: 5;
+      transform: translateY(-26px);
+      box-shadow: inset -3px 0 5px rgba(0,0,0,.25), 0 14px 22px rgba(40,30,20,.4);
+    }
+  }
+  #repisa-libros .rl-libro:focus-visible,
+  #repisa-libros .rl-libro:active {
+    z-index: 5;
+    transform: translateY(-22px);
+    box-shadow: inset -3px 0 5px rgba(0,0,0,.25), 0 14px 22px rgba(40,30,20,.4);
+  }
+  #repisa-libros .rl-libro:focus-visible { outline: 2px solid #1a1a1a; outline-offset: 3px; }
+
+  #repisa-libros .rl-libro.rl-con-imagen:hover,
+  #repisa-libros .rl-libro.rl-con-imagen:focus-visible,
+  #repisa-libros .rl-libro.rl-con-imagen:active {
+    box-shadow: none;
+    filter: drop-shadow(0 12px 14px rgba(40,30,20,.45));
+  }
+
+  /* --- Ventana emergente --- */
+  .rl-fondo-modal {
+    position: fixed; inset: 0; z-index: 99999;
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px;
+    background: rgba(0,0,0,.78);
+    opacity: 0; visibility: hidden;
+    transition: opacity .25s ease, visibility .25s;
+  }
+  .rl-fondo-modal.rl-abierto { opacity: 1; visibility: visible; }
+
+  .rl-modal {
+    width: 100%; max-width: 540px; max-height: 90vh; overflow: auto;
+    padding: 36px 32px 32px;
+    background: #f4f2ee; color: #1a1a1a;
+    border-radius: 6px;
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    transform: translateY(24px) scale(.96);
+    transition: transform .3s cubic-bezier(.2,.9,.3,1.1);
+    position: relative;
+  }
+  .rl-abierto .rl-modal { transform: none; }
+
+  .rl-modal h2 { margin: 0 44px 4px 0; font-size: 28px; font-weight: 600; line-height: 1.15; }
+  .rl-modal .rl-autor { margin: 0 0 18px; color: #666; font-size: 15px; }
+  .rl-modal p.rl-desc { margin: 0; font-size: 16px; line-height: 1.65; }
+
+  /* Botón de enlace al recurso */
+  .rl-modal .rl-enlace {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 24px;
+    background: #1a1a1a;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 999px;
+    transition: background .2s ease, transform .2s ease;
+  }
+  .rl-modal .rl-enlace:hover { background: #572d69; transform: translateY(-2px); }
+  .rl-modal .rl-enlace:focus-visible { outline: 2px solid #1a1a1a; outline-offset: 3px; }
+
+  .rl-cerrar {
+    position: absolute; top: 6px; right: 10px;
+    width: 44px; height: 44px;
+    border: 0; background: none; cursor: pointer;
+    font-size: 30px; line-height: 1; color: #333;
+  }
+  .rl-cerrar:focus-visible { outline: 2px solid #1a1a1a; }
+
+  @media (max-width: 640px) {
+    #repisa-libros { --esc: .5; padding: 24px 8px; }
+    .rl-modal { padding: 32px 22px 24px; }
+    .rl-modal h2 { font-size: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #repisa-libros .rl-libro, .rl-modal, .rl-fondo-modal, .rl-modal .rl-enlace { transition: none; }
+  }
+</style>
+
+<script>
+(function () {
+
+  /* ==========================================================
+     1) IMAGEN DE LA REPISA
+     ========================================================== */
+  var imagenRepisa = "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/repisa_3-y5L2ExwR26vLFCft.png";
+
+  /* Máximo de libros por repisa en celular */
+  var MAX_MOVIL = 4;
+
+  /* ==========================================================
+     2) TUS LIBROS  ← aquí editas
+     titulo / autor / descripcion : textos de la ventana
+     enlace  : (OPCIONAL) enlace a un recurso. Si lo pones, aparece
+               un botón en la ventana que lo abre en otra pestaña.
+     textoBoton : (OPCIONAL) texto del botón. Por defecto: "Ver recurso"
+     lomo    : (OPCIONAL) enlace de la imagen del lomo. Si lo pones,
+               reemplaza al lomo de color y al texto. Para no usarlo,
+               borra la línea o déjala vacía "".
+     fondo   : color del lomo      texto : color de las letras
+     alto / ancho : tamaño del lomo en píxeles (si usas imagen de
+               lomo, que tengan su misma proporción)
+     ========================================================== */
+  var libros = [
+    {
+      titulo: "La palabra mágica: una vida escrita", autor: "Isabel Allende",
+      descripcion: "Me interesa cómo presenta la escritura como un proceso de revisión y transformación: mientras escribimos, las ideas pueden cambiar, aparecen nuevas preguntas y se hace visible un camino interno. Resuena con algo que también hacemos en terapia: poner en palabras lo vivido, reflexionar y encontrar nuevas maneras de comprender nuestra historia.",
+      lomo: "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro1-F1C8gDHcpUZpnSOY.png", fondo: "#f0e7da", texto: "#e0457b", alto: 330, ancho: 52
+    },
+    {
+      titulo: "Recurso 1", autor: "Lic. Yamila Volpe",
+      descripcion: "Accede a este recurso haciendo clic en el botón.",
+      enlace: "https://drive.google.com/file/d/1PyIf3JM79Ks2yjwbOsgCBDcmq9ETrBtU/view?usp=sharing",
+      textoBoton: "Ver recurso",
+      lomo: "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro_2-lOMp31igvr4Quqmz.png",
+      fondo: "#e9a9f0", texto: "#1a1a1a", alto: 330, ancho: 52
+    },
+    {
+      titulo: "Recurso 2", autor: "Lic. Yamila Volpe",
+      descripcion: "Accede a este recurso haciendo clic en el botón.",
+      enlace: "https://drive.google.com/file/d/1n8wXmquqOAwY4gdGegXlwtjhI4Qom08V/view?usp=sharing",
+      textoBoton: "Ver recurso",
+      lomo: "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro_3-hdbAL4s4HNFWloDM.png", fondo: "#2f5fd6", texto: "#ffffff", alto: 330, ancho: 52
+    },
+    {
+      titulo: "Antes de que se enfríe el café", autor: "Toshikazu Kawaguchi",
+      descripcion: "A través de encuentros con el pasado, invita a pensar en las conversaciones pendientes, las decisiones y aquello que podemos aceptar aunque no podamos cambiarlo.", lomo:"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro_4-fFgEzW1HwW9zx9bE.png",
+      fondo: "#e2501a", texto: "#ffffff", alto: 360, ancho: 48
+    },
+    {
+      titulo: "Las cosas por limpiar", autor: "Molly Smith Metzler",
+      descripcion: "La recomiendo por su retrato de una mujer que intenta construir una vida nueva para ella y su hija después de una relación abusiva. Invita a pensar en la autonomía, las redes de apoyo y las barreras que pueden aparecer al pedir ayuda. Es una historia intensa que aborda violencia de pareja.", lomo:"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro_5-euBrU0kfA0LGPx3n.png",
+      fondo: "#e6e6e3", texto: "#19a35a", alto: 470, ancho: 52
+    },
+    {
+      titulo: "Días sin ti", autor: "Elvira Sastre",
+      descripcion: "Una novela sobre el amor, la memoria y la pérdida, narrada a través del vínculo entre una abuela y su nieto.", lomo:"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro_6-OxoscwNbjMVYpjz6.png",
+      fondo: "#5b4a42", texto: "#c9b8aa", alto: 400, ancho: 52
+    },
+    {
+      titulo: "Romper el círculo", autor: "Colleen Hoover",
+      descripcion: "Séptimo libro de ejemplo, con letras en negrita.", lomo:"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro_7-AFzk5VtfrR1ODBxp.png",
+      fondo: "#f26b2b", texto: "#111111", alto: 470, ancho: 52
+    },
+    {
+      titulo: "Hábitos atómicos", autor: "James Clear",
+      descripcion: "Propone pensar cómo las pequeñas acciones cotidianas, sostenidas en el tiempo, pueden acompañar cambios más amplios. Lo recomiendo como una lectura práctica para revisar rutinas y pensar pasos posibles, sin exigir transformaciones de un día para otro.", lomo:"https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/lomo_libro_8-tjbkqUbVs4I9ObO1.png",
+      fondo: "#1c2aa6", texto: "#ffffff", alto: 300, ancho: 52
+    },
+   
+  ];
+  /* ================= FIN DE LA SECCIÓN EDITABLE ================ */
+
+
+  var cont = document.getElementById("repisa-libros");
+  var HUECO = 3;
+
+  if (imagenRepisa) cont.style.setProperty("--img", 'url("' + imagenRepisa + '")');
+
+  // ---------- Ventana emergente ----------
+  var fondoModal = document.createElement("div");
+  fondoModal.className = "rl-fondo-modal";
+  fondoModal.innerHTML =
+    '<div class="rl-modal" role="dialog" aria-modal="true" aria-labelledby="rl-titulo">' +
+      '<button class="rl-cerrar" aria-label="Cerrar">&times;</button>' +
+      '<h2 id="rl-titulo"></h2><p class="rl-autor"></p><p class="rl-desc"></p>' +
+      '<a class="rl-enlace" target="_blank" rel="noopener noreferrer" style="display:none"></a>' +
+    '</div>';
+  document.body.appendChild(fondoModal);
+
+  var tit = fondoModal.querySelector("h2");
+  var aut = fondoModal.querySelector(".rl-autor");
+  var des = fondoModal.querySelector(".rl-desc");
+  var enl = fondoModal.querySelector(".rl-enlace");
+  var ultimoLibro = null;
+
+  function abrir(l, boton) {
+    ultimoLibro = boton;
+    tit.textContent = l.titulo;
+    aut.textContent = l.autor || "";
+    aut.style.display = l.autor ? "" : "none";
+    des.textContent = l.descripcion || "";
+
+    // Botón de enlace (solo si el libro tiene "enlace")
+    if (l.enlace) {
+      enl.href = l.enlace;
+      enl.textContent = l.textoBoton || "Ver recurso";
+      enl.style.display = "";
+    } else {
+      enl.removeAttribute("href");
+      enl.style.display = "none";
+    }
+
+    fondoModal.classList.add("rl-abierto");
+    fondoModal.querySelector(".rl-cerrar").focus();
+  }
+
+  function cerrar() {
+    fondoModal.classList.remove("rl-abierto");
+    if (ultimoLibro) ultimoLibro.focus();
+  }
+
+  fondoModal.addEventListener("click", function (e) {
+    if (e.target === fondoModal || e.target.classList.contains("rl-cerrar")) cerrar();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && fondoModal.classList.contains("rl-abierto")) cerrar();
+  });
+
+  // ---------- Crear un lomo (de color o de imagen) ----------
+  function crearLomo(l, k) {
+    var b = document.createElement("button");
+    b.className = "rl-libro";
+    b.type = "button";
+    b.setAttribute("aria-label", "Ver libro: " + l.titulo);
+    b.style.height = Math.round(l.alto * k) + "px";
+    b.style.width = Math.round(l.ancho * k) + "px";
+    b.style.backgroundColor = l.fondo;
+
+    if (l.lomo) {
+      b.classList.add("rl-con-imagen");
+      b.style.backgroundImage = 'url("' + l.lomo + '")';
+    } else {
+      b.style.color = l.texto;
+      var s = document.createElement("span");
+      s.style.fontSize = (14 * k) + "px";
+      s.textContent = l.titulo;
+      b.appendChild(s);
+    }
+    b.addEventListener("click", function () { abrir(l, b); });
+    return b;
+  }
+
+  // ---------- Crear una fila: libros + repisa ----------
+  function nuevaFila() {
+    var fila = document.createElement("div");
+    fila.className = "rl-fila";
+    var estante = document.createElement("div");
+    estante.className = "rl-estante";
+    var repisa = document.createElement("div");
+    repisa.className = "rl-repisa" + (imagenRepisa ? "" : " rl-lisa");
+    fila.appendChild(estante);
+    fila.appendChild(repisa);
+    cont.appendChild(fila);
+    return estante;
+  }
+
+  // ---------- Armar los estantes según el ancho disponible ----------
+  var anchoAnterior = 0;
+
+  function dibujar() {
+    var cs = getComputedStyle(cont);
+    var esc = parseFloat(cs.getPropertyValue("--esc")) || .625;
+    var margen = 2 * 100 * esc;   // mismo margen lateral que el CSS
+    var disponible = cont.clientWidth
+      - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+      - margen;
+    var movil = cont.clientWidth <= 640;
+    var k = movil ? 0.8 : 1;
+    var maxFila = movil ? MAX_MOVIL : Infinity;
+
+    cont.innerHTML = "";
+    var estante = null, usado = 0;
+
+    libros.forEach(function (l) {
+      var w = Math.round(l.ancho * k);
+      var lleno = estante && estante.children.length > 0 &&
+                  (estante.children.length >= maxFila || usado + w > disponible);
+      if (!estante || lleno) {
+        estante = nuevaFila();
+        usado = 0;
+      }
+      estante.appendChild(crearLomo(l, k));
+      usado += w + HUECO;
+    });
+  }
+
+  dibujar();
+  anchoAnterior = cont.clientWidth;
+
+  var temporizador;
+  window.addEventListener("resize", function () {
+    clearTimeout(temporizador);
+    temporizador = setTimeout(function () {
+      if (cont.clientWidth !== anchoAnterior) {
+        anchoAnterior = cont.clientWidth;
+        dibujar();
+      }
+    }, 150);
+  });
+})();
+</script></code>
+<script>
+	const heightObserver = new ResizeObserver(([{ contentRect }]) => {
+		window.parent.postMessage({ action: 'iframeHeightUpdated', height: contentRect.height, id: "z05nOp" }, '*');
+	});
+
+	heightObserver.observe(document.documentElement);
+</script>
+</body>
+</html>

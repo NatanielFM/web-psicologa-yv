@@ -1,0 +1,46 @@
+{
+ "menu-mobile-abierto": {
+  "size": "390x900 / 390x900",
+  "diff": 0
+ },
+ "hover-boton-header": {
+  "size": "230x70 / 230x70",
+  "diff": 0
+ },
+ "hover-nav-sobre-mi": {
+  "size": "500x50 / 500x50",
+  "diff": 0
+ },
+ "hover-conoce-como-trabajo": {
+  "size": "1440x900 / 1440x900",
+  "diff": 0
+ },
+ "hover-foto-zoom": {
+  "size": "1440x900 / 1440x900",
+  "diff": 0
+ },
+ "acordeon-presencial-abierto": {
+  "size": "1425x1071 / 1425x1071",
+  "diff": 0.74
+ },
+ "acordeon-virtual-abierto-mobile": {
+  "size": "375x1281 / 375x1281",
+  "diff": 0.98
+ },
+ "lightbox-foto": {
+  "size": "1440x900 / 1440x900",
+  "diff": 0
+ },
+ "repisa-modal": {
+  "size": "1440x900 / 1440x900",
+  "diff": 0.15
+ },
+ "form-errores": {
+  "size": "607x481 / 607x481",
+  "diff": 0.21
+ },
+ "form-errores-mobile": {
+  "size": "329x484 / 329x484",
+  "diff": 0.39
+ }
+}

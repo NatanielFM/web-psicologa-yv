@@ -1,0 +1,144 @@
+
+/* .hero (original #z-PPbh) */
+.hero {
+  --bg: rgb(255, 255, 255);
+  --cols: 2.04% 0.41% 35.95% 15.36% 6.21% 40.03%;
+  --cols-m: 80.79% 19.21%;
+  --rows: minmax(120px, auto) minmax(51px, auto) minmax(209px, auto) minmax(14px, auto) minmax(88px, auto) minmax(354px, auto) 1fr;
+  --rows-sd: minmax(9.80vw, auto) minmax(4.17vw, auto) minmax(17.08vw, auto) minmax(1.14vw, auto) minmax(7.19vw, auto) minmax(28.92vw, auto) 0.00vw;
+  --rows-t: minmax(44px, auto) minmax(195px, auto) minmax(12px, auto) minmax(108px, auto) minmax(19px, auto) minmax(446px, auto) 1fr;
+  --rows-m: 12.22vw auto 3.33vw auto 5.28vw auto 0px;
+  --minh: 836px;
+  --minh-t: 824px;
+}
+.hero__title { --r: 3/4; --c: 2/6; --r-m: 2/3; --c-m: 1/3; --z: 1; --ta: left; }
+.hero__text { --r: 5/6; --c: 3/4; --r-m: 4/5; --c-m: 1/2; --z: 2; --ta: left; }
+.hero__img { --r: 2/7; --c: 5/7; --r-m: 6/7; --c-m: 1/3; --z: 3; --h: 716px; --h-m: 446px; --w-sd: 46.24vw; --h-sd: 58.5vw; --w-xs: 91.11vw; --h-xs: 123.89vw; }
+
+/* .porque (original #zByssN) */
+.porque {
+  --bg: rgb(213, 231, 247);
+  --cols: 6.70% 20.59% 9.72% 1.51% 24.88% 0.89% 9.64% 19.36% 6.70%;
+  --cols-m: 0.04% 1.17% 96.72% 0.64% 1.43%;
+  --rows: minmax(91px, auto) minmax(130.44px, auto) minmax(12.56px, auto) minmax(9px, auto) minmax(4px, auto) minmax(381px, auto) minmax(14.66px, auto) minmax(7.34px, auto) 1fr;
+  --rows-sd: minmax(7.43vw, auto) minmax(10.66vw, auto) minmax(1.03vw, auto) minmax(0.74vw, auto) minmax(0.33vw, auto) minmax(31.13vw, auto) minmax(1.20vw, auto) minmax(0.60vw, auto) 13.64vw;
+  --rows-t: minmax(64px, auto) minmax(146px, auto) minmax(18.88px, auto) minmax(251.12px, auto) minmax(64px, auto) minmax(242.65px, auto) minmax(55.42px, auto) minmax(317.92px, auto) 1fr;
+  --rows-m: 17.78vw auto 5.24vw 69.76vw auto 67.40vw 15.40vw auto 163px;
+  --minh: 817px;
+  --minh-t: 1323px;
+}
+.porque__title { --r: 2/5; --c: 3/8; --r-m: 2/3; --c-m: 1/6; --z: 1; --ta: center; }
+.porque__nota--1 { --r: 3/9; --c: 2/5; --r-m: 4/6; --c-m: 1/4; --z: 2; --fl: 7.12%; --ft: 5.55%; --fw: 85.75%; --fh: 88.90%; --rot: 9deg; --fl-m: 5.01%; --ft-m: 5.25%; --fw-m: 89.97%; --fh-m: 89.49%; --rot-m: 7deg; --h: 381px; --h-m: 282px; --w-sd: 27.29vw; --h-sd: 31.13vw; --w-xs: 80.28vw; --h-xs: 78.33vw; }
+.porque__nota--2 { --r: 6/7; --c: 4/7; --r-m: 5/8; --c-m: 3/5; --z: 3; --fl-m: 4.44%; --ft-m: 3.32%; --fw-m: 91.12%; --fh-m: 93.35%; --rot-m: 355deg; --h: 381px; --h-m: 338px; --w-sd: 27.29vw; --h-sd: 31.13vw; --w-xs: 80.83vw; --h-xs: 93.89vw; }
+.porque__nota--3 { --r: 4/8; --c: 6/9; --r-m: 7/9; --c-m: 2/6; --z: 4; --fl: 4.36%; --ft: 3.38%; --fw: 91.27%; --fh: 93.23%; --rot: 5deg; --fl-m: 3.64%; --ft-m: 2.72%; --fw-m: 92.72%; --fh-m: 94.55%; --rot-m: 4deg; --h: 381px; --h-m: 353px; --w-sd: 27.29vw; --h-sd: 31.13vw; --w-xs: 84.44vw; --h-xs: 98.06vw; }
+
+/* .sobre (original #sobre-mi) */
+.sobre {
+  --bg: rgba(225, 210, 252, 0.48);
+  --cols: 2.04% 0.65% 17.25% 11.67% 0.09% 1.79% 2.94% 8.50% 2.53% 1.63% 7.84% 3.07% 2.08% 3.43% 3.43% 3.81% 4.36% 0.77% 16.80% 0.49% 1.65% 3.17%;
+  --cols-m: 12.20% 2.13% 2.44% 13.93% 4.24% 3.47% 8.83% 2.45% 5.51% 6.37% 7.94% 14.33% 1.83% 11.28% 2.89% 0.16%;
+  --rows: minmax(84px, auto) minmax(36px, auto) minmax(59px, auto) minmax(20px, auto) minmax(13px, auto) minmax(65.98px, auto) minmax(34.02px, auto) minmax(99px, auto) minmax(29px, auto) minmax(176.33px, auto) minmax(23.67px, auto) minmax(4.94px, auto) minmax(0.06px, auto) minmax(48px, auto) minmax(81px, auto) minmax(64.2px, auto) minmax(24.8px, auto) minmax(6px, auto) minmax(50px, auto) minmax(28.33px, auto) minmax(52.67px, auto) minmax(21.39px, auto) 1fr;
+  --rows-sd: minmax(6.86vw, auto) minmax(2.94vw, auto) minmax(4.82vw, auto) minmax(1.63vw, auto) minmax(1.06vw, auto) minmax(5.39vw, auto) minmax(2.78vw, auto) minmax(8.09vw, auto) minmax(2.37vw, auto) minmax(14.41vw, auto) minmax(1.93vw, auto) minmax(0.40vw, auto) minmax(0.01vw, auto) minmax(3.92vw, auto) minmax(6.62vw, auto) minmax(5.25vw, auto) minmax(2.03vw, auto) minmax(0.49vw, auto) minmax(4.08vw, auto) minmax(2.31vw, auto) minmax(4.30vw, auto) minmax(1.75vw, auto) 10.43vw;
+  --rows-t: minmax(64px, auto) minmax(53px, auto) minmax(16px, auto) minmax(327px, auto) minmax(4px, auto) minmax(56.09px, auto) minmax(155.91px, auto) minmax(56.36px, auto) minmax(0px, auto) minmax(27.64px, auto) minmax(64px, auto) minmax(275px, auto) minmax(13px, auto) minmax(36px, auto) minmax(51.24px, auto) minmax(20.76px, auto) minmax(90.66px, auto) minmax(77.3px, auto) minmax(11.72px, auto) minmax(34.66px, auto) minmax(45.66px, auto) minmax(50px, auto) 1fr;
+  --rows-m: 17.78vw auto 4.44vw auto 1.11vw 15.58vw 43.31vw auto auto 7.68vw 17.78vw auto 3.61vw 10.00vw 14.23vw auto 25.18vw auto 3.26vw 9.63vw 12.68vw auto 146px;
+  --minh: 1149px;
+  --minh-t: 1676px;
+}
+.sobre__title { --r: 2/4; --c: 2/7; --r-m: 2/3; --c-m: 1/17; --z: 2; --ta: left; }
+.sobre__foto--2021 { --r: 7/12; --c: 11/17; --r-m: 6/10; --c-m: 5/15; --z: 3; --fl: 7.54%; --ft: 4.28%; --fw: 84.92%; --fh: 91.43%; --rot: 8deg; --fl-m: 7.43%; --ft-m: 4.35%; --fw-m: 85.14%; --fh-m: 91.29%; --rot-m: 352deg; --h: 331px; --h-m: 245px; --w-sd: 20.1vw; --h-sd: 27.04vw; --w-xs: 51.39vw; --h-xs: 68.06vw; }
+.sobre__foto--2024 { --r: 3/11; --c: 15/22; --r-m: 7/9; --c-m: 1/10; --z: 1; --fl: 4.19%; --ft: 2.35%; --fw: 91.61%; --fh: 95.30%; --rot: 356deg; --fl-m: 13.00%; --ft-m: 7.37%; --fw-m: 74.01%; --fh-m: 85.27%; --rot-m: 17deg; --h: 473px; --h-m: 181px; --w-sd: 28.68vw; --h-sd: 38.64vw; --w-xs: 37.22vw; --h-xs: 50.28vw; }
+.sobre__foto--auditorio { --r: 10/21; --c: 1/6; --r-m: 14/19; --c-m: 6/16; --z: 4; --fl: 3.23%; --ft: 1.81%; --fw: 93.53%; --fh: 96.39%; --rot: 357deg; --fl-m: 4.20%; --ft-m: 2.35%; --fw-m: 91.60%; --fh-m: 95.30%; --rot-m: 4deg; --h: 489px; --h-m: 263px; --w-sd: 29.66vw; --h-sd: 39.95vw; --w-xs: 54.17vw; --h-xs: 73.06vw; }
+.sobre__text--1 { --r: 6/9; --c: 3/8; --r-m: 4/5; --c-m: 1/13; --z: 5; --ta: left; }
+.sobre__text--2 { --r: 15/18; --c: 14/21; --r-m: 12/13; --c-m: 2/17; --z: 6; --ta: right; }
+.sobre__foto--sillon { --r: 13/23; --c: 4/9; --r-m: 16/20; --c-m: 1/8; --z: 7; --fl: 8.97%; --ft: 5.11%; --fw: 82.06%; --fh: 89.79%; --rot: 350deg; --fl-m: 4.19%; --ft-m: 2.35%; --fw-m: 91.63%; --fh-m: 95.29%; --rot-m: 356deg; --h: 338px; --h-m: 191px; --w-sd: 20.51vw; --h-sd: 27.61vw; --w-xs: 39.44vw; --h-xs: 53.06vw; }
+.sobre__burbuja--sillon { --r: 17/22; --c: 13/19; --r-m: 18/21; --c-m: 11/17; --z: 8; --fl: 3.84%; --ft: 8.28%; --fw: 92.31%; --fh: 83.44%; --rot: 8deg; --fl-m: 7.16%; --ft-m: 7.55%; --fw-m: 85.68%; --fh-m: 84.90%; --rot-m: 11deg; --h: 135px; --h-m: 105px; --w-sd: 16.5vw; --h-sd: 11.03vw; --w-xs: 30vw; --h-xs: 29.17vw; }
+.sobre__burbuja--nube { --r: 14/16; --c: 5/10; --r-m: 15/17; --c-m: 4/9; --z: 9; --h: 129px; --h-m: 72px; --w-sd: 15.85vw; --h-sd: 10.54vw; --w-xs: 30vw; --h-xs: 20vw; }
+.sobre__burbuja--plato { --r: 5/8; --c: 12/16; --r-m: 8/11; --c-m: 7/12; --z: 10; --h: 113px; --h-m: 84px; --w-sd: 12.01vw; --h-sd: 9.23vw; --w-xs: 28.33vw; --h-xs: 23.33vw; }
+.sobre__btn { --r: 19/20; --c: 18/20; --r-m: 22/23; --c-m: 3/14; --z: 11; }
+
+/* .trabajo (original #como-trabajo) */
+.trabajo {
+  --bg: rgb(213, 231, 247);
+  --cols: 4.33% 3.35% 2.86% 12.99% 6.54% 3.59% 0.82% 1.80% 13.24% 4.41% 3.43% 2.78% 6.21% 6.86% 2.53% 4.08% 2.12% 13.73% 4.33%;
+  --cols-m: 2.74% 0.30% 15.24% 63.11% 1.83% 1.22% 1.83% 10.67% 3.05%;
+  --rows: minmax(80px, auto) minmax(114px, auto) minmax(65px, auto) minmax(1px, auto) minmax(9px, auto) minmax(43px, auto) minmax(1px, auto) minmax(81px, auto) minmax(15px, auto) minmax(41px, auto) minmax(41px, auto) 1fr;
+  --rows-sd: minmax(6.54vw, auto) minmax(9.31vw, auto) minmax(5.31vw, auto) minmax(0.08vw, auto) minmax(0.74vw, auto) minmax(3.51vw, auto) minmax(0.08vw, auto) minmax(6.62vw, auto) minmax(1.23vw, auto) minmax(3.35vw, auto) minmax(3.35vw, auto) 12.34vw;
+  --rows-t: minmax(64px, auto) minmax(99px, auto) minmax(6px, auto) minmax(50px, auto) minmax(3px, auto) minmax(122px, auto) minmax(9px, auto) minmax(50px, auto) minmax(3px, auto) minmax(122px, auto) minmax(12px, auto) minmax(50px, auto) minmax(3px, auto) minmax(166px, auto) minmax(12px, auto) minmax(50px, auto) minmax(3px, auto) minmax(166px, auto) 1fr;
+  --rows-m: 17.78vw auto 1.67vw 13.89vw auto auto 2.50vw 13.89vw auto auto 3.33vw 13.89vw auto auto 3.33vw 13.89vw auto auto 77px;
+  --minh: 642px;
+  --minh-t: 1067px;
+}
+.trabajo__title { --r: 2/3; --c: 8/14; --r-m: 2/3; --c-m: 3/9; --z: 1; --ta: center; }
+.trabajo__paso--1 { --r: 6/9; --c: 3/5; --r-m: 5/7; --c-m: 3/5; --z: 2; --ta: left; }
+.trabajo__paso--2 { --r: 6/10; --c: 7/10; --r-m: 9/11; --c-m: 3/6; --z: 3; --ta: left; }
+.trabajo__paso--3 { --r: 6/12; --c: 12/15; --r-m: 13/15; --c-m: 3/8; --z: 4; --ta: left; }
+.trabajo__paso--4 { --r: 6/11; --c: 17/19; --r-m: 17/19; --c-m: 2/7; --z: 5; --ta: left; }
+.trabajo__num--1 { --r: 4/7; --c: 2/4; --r-m: 4/6; --c-m: 3/4; --z: 6; --ta: left; }
+.trabajo__num--2 { --r: 5/8; --c: 6/9; --r-m: 8/10; --c-m: 3/4; --z: 7; --ta: left; }
+.trabajo__num--3 { --r: 5/8; --c: 11/13; --r-m: 12/14; --c-m: 3/4; --z: 8; --ta: left; }
+.trabajo__num--4 { --r: 4/7; --c: 16/18; --r-m: 16/18; --c-m: 3/4; --z: 9; --ta: left; }
+
+/* .agendar (original #agendar) */
+.agendar {
+  --bg: rgb(255, 255, 255);
+  --cols: 13.15% 23.45% 1.96% 22.88% 1.96% 23.37% 13.24%;
+  --cols-m: 7.32% 85.37% 7.32%;
+  --rows: minmax(40px, auto) minmax(124px, auto) minmax(22px, auto) minmax(78px, auto) minmax(44px, auto) minmax(192px, auto) 1fr;
+  --rows-sd: minmax(3.27vw, auto) minmax(10.13vw, auto) minmax(1.80vw, auto) minmax(6.37vw, auto) minmax(3.59vw, auto) minmax(15.69vw, auto) 2.78vw;
+  --rows-t: minmax(51px, auto) minmax(98px, auto) minmax(16px, auto) minmax(103px, auto) minmax(34px, auto) minmax(192px, auto) 1fr;
+  --rows-m: 14.17vw auto 4.44vw auto 9.44vw auto 0px;
+  --minh: 534px;
+  --minh-t: 351px;
+}
+.agendar__title { --r: 2/3; --c: 3/6; --r-m: 2/3; --c-m: 1/4; --z: 1; --ta: center; --ta-m: center; }
+.agendar__text { --r: 4/5; --c: 4/5; --r-m: 4/5; --c-m: 2/3; --z: 2; --ta: center; --ta-m: center; }
+.agendar__opciones { --r: 6/7; --c: 2/7; --r-m: 6/7; --c-m: 1/4; --z: 3; }
+
+/* .site-footer (original #zj4k7H) */
+.site-footer {
+  --bg: rgb(48, 39, 39);
+  --cols: 57.35% 0.82% 9.31% 2.12% 6.13% 11.44% 11.52% 1.31%;
+  --cols-m: 28.96% 54.88% 16.16%;
+  --rows: minmax(64px, auto) minmax(31px, auto) minmax(9px, auto) minmax(4px, auto) minmax(20px, auto) minmax(4px, auto) 1fr;
+  --rows-sd: minmax(5.23vw, auto) minmax(2.53vw, auto) minmax(0.74vw, auto) minmax(0.33vw, auto) minmax(1.63vw, auto) minmax(0.33vw, auto) 7.84vw;
+  --rows-t: minmax(69px, auto) minmax(31px, auto) minmax(12px, auto) minmax(20px, auto) minmax(59px, auto) minmax(31px, auto) minmax(4px, auto) minmax(28px, auto) 1fr;
+  --rows-m: 19.17vw auto 3.33vw auto 16.39vw auto 1.11vw auto 104px;
+  --minh: 228px;
+  --minh-t: 358px;
+}
+.footer__email { --r: 4/7; --c: 6/8; --r-m: 8/9; --c-m: 1/3; --z: 2; --ta: right; }
+.footer__redes { --r: 5/6; --c: 2/4; --r-m: 4/5; --c-m: 1/2; --z: 1; }
+.footer__contacto-title { --r: 2/3; --c: 6/7; --r-m: 6/7; --c-m: 1/4; --z: 3; --ta: left; }
+.footer__redes-title { --r: 2/3; --c: 3/5; --r-m: 2/3; --c-m: 1/4; --z: 4; --ta: left; }
+
+/* .herramientas (original #zS9ZqX) */
+.herramientas {
+  --bg: rgb(255, 255, 255);
+  --cols: 8.42% 15.28% 5.64% 41.34% 5.64% 15.28% 8.42%;
+  --cols-m: 5.79% 88.11% 6.10%;
+  --rows: minmax(70px, auto) minmax(133px, auto) minmax(27px, auto) minmax(50px, auto) minmax(23px, auto) minmax(646px, auto) 1fr;
+  --rows-sd: minmax(5.72vw, auto) minmax(10.87vw, auto) minmax(2.21vw, auto) minmax(4.08vw, auto) minmax(1.88vw, auto) minmax(52.78vw, auto) 20.75vw;
+  --rows-t: minmax(80px, auto) minmax(160px, auto) minmax(24px, auto) minmax(189px, auto) minmax(27px, auto) minmax(934px, auto) 1fr;
+  --rows-m: 22.22vw auto 6.67vw auto 7.50vw auto 102px;
+  --minh: 1203px;
+  --minh-t: 1516px;
+}
+.herramientas__repisa { --r: 5/7; --c: 2/7; --r-m: 6/7; --c-m: 1/4; --z: 1; }
+.herramientas__title { --r: 2/3; --c: 3/6; --r-m: 2/3; --c-m: 1/4; --z: 2; --ta: center; }
+.herramientas__text { --r: 4/6; --c: 4/5; --r-m: 4/5; --c-m: 2/3; --z: 3; --ta: center; }
+
+/* .escribime (original #zcgDoP) */
+.escribime {
+  --bg: rgb(255, 255, 255);
+  --cols: 27.70% 4.33% 5.31% 25.33% 5.31% 9.23% 22.79%;
+  --cols-m: 100.00%;
+  --rows: minmax(92px, auto) minmax(79px, auto) minmax(29px, auto) minmax(62px, auto) minmax(2px, auto) minmax(397px, auto) 1fr;
+  --rows-sd: minmax(7.52vw, auto) minmax(6.45vw, auto) minmax(2.37vw, auto) minmax(5.07vw, auto) minmax(0.16vw, auto) minmax(32.43vw, auto) 18.46vw;
+  --rows-t: minmax(81px, auto) minmax(63px, auto) minmax(22px, auto) minmax(98px, auto) minmax(401px, auto) 1fr;
+  --rows-m: 22.50vw auto 6.11vw auto auto 136px;
+  --minh: 887px;
+  --minh-t: 801px;
+}
+.escribime__form { --r: 6/7; --c: 2/7; --r-m: 5/6; --c-m: 1/2; --z: 1; }
+.escribime__title { --r: 2/3; --c: 4/5; --r-m: 2/3; --c-m: 1/2; --z: 2; --ta: center; }
+.escribime__text { --r: 4/5; --c: 3/6; --r-m: 4/5; --c-m: 1/2; --z: 3; --ta: center; }

@@ -1,0 +1,65 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "D:\\Web\\yamila-psicologa\\tools\\blueprint.js"
+        ],
+        "createdAt": "2026-12-02T19:41:40.918Z",
+        "reason": "Claude: false positive, the <img appears inside a regex in a Node extraction script, not in markup"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "D:\\Web\\yamila-psicologa\\tools\\gen-grid-css.js"
+        ],
+        "createdAt": "2026-12-02T19:46:51.286Z",
+        "reason": "Claude: false positive, <img appears inside a regex in a Node generator script"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "D:\\Web\\yamila-psicologa\\escribime\\index.html"
+        ],
+        "createdAt": "2026-12-02T19:57:26.989Z",
+        "reason": "User instructed a pixel-exact clone without changing colors; form colors are the original site's. Logged as an improvement in INFORME-CLONADO.md"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "D:\\Web\\yamila-psicologa\\tools\\renditions.js"
+        ],
+        "createdAt": "2026-12-02T20:20:32.393Z",
+        "reason": "Claude: false positive, <img appears in regex/template strings of a Node build helper"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-02T21:07:36.878Z",
+        "reason": "User asked for an exact clone of yamilavolpepsico.com with no design changes; value copied from the original site, improvement deferred to stage 2"
+      },
+      {
+        "rule": "bounce-easing",
+        "value": "cubic-bezier(0.2, 0.9, 0.3, 1.2)",
+        "createdAt": "2026-12-02T21:07:36.904Z",
+        "reason": "User asked for an exact clone of yamilavolpepsico.com with no design changes; value copied from the original site, improvement deferred to stage 2"
+      },
+      {
+        "rule": "layout-transition",
+        "value": "*",
+        "files": [
+          "D:\\Web\\yamila-psicologa\\css\\styles.css"
+        ],
+        "createdAt": "2026-12-02T21:07:36.928Z",
+        "reason": "User asked for an exact clone of yamilavolpepsico.com with no design changes; value copied from the original site, improvement deferred to stage 2"
+      }
+    ]
+  }
+}

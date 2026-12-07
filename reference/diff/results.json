@@ -1,0 +1,884 @@
+{
+ "home@1440": {
+  "heightOrig": 4775,
+  "heightClone": 4775,
+  "full": 0.01,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "z-PPbh",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 934,
+    "hClone": 934,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zByssN",
+    "yOrig": 934,
+    "yClone": 934,
+    "hOrig": 817,
+    "hClone": 817,
+    "diff": 0
+   },
+   {
+    "name": "sobre-mi",
+    "orig": "sobre-mi",
+    "yOrig": 1751,
+    "yClone": 1751,
+    "hOrig": 1149,
+    "hClone": 1149,
+    "diff": 0
+   },
+   {
+    "name": "como-trabajo",
+    "orig": "como-trabajo",
+    "yOrig": 2900,
+    "yClone": 2900,
+    "hOrig": 642,
+    "hClone": 642,
+    "diff": 0
+   },
+   {
+    "name": "agendar",
+    "orig": "agendar",
+    "yOrig": 3542,
+    "yClone": 3542,
+    "hOrig": 534,
+    "hClone": 534,
+    "diff": 0.06
+   },
+   {
+    "name": "testimonios",
+    "orig": "zpnwny",
+    "yOrig": 4076,
+    "yClone": 4076,
+    "hOrig": 471,
+    "hClone": 471,
+    "diff": 0.03
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 4547,
+    "yClone": 4547,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "herramientas@1440": {
+  "heightOrig": 1529,
+  "heightClone": 1529,
+  "full": 0,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zS9ZqX",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 1301,
+    "hClone": 1301,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 1301,
+    "yClone": 1301,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "escribime@1440": {
+  "heightOrig": 1213,
+  "heightClone": 1213,
+  "full": 0.03,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zcgDoP",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 985,
+    "hClone": 985,
+    "diff": 0.04
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 985,
+    "yClone": 985,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "home@1280": {
+  "heightOrig": 4775,
+  "heightClone": 4775,
+  "full": 0.01,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "z-PPbh",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 934,
+    "hClone": 934,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zByssN",
+    "yOrig": 934,
+    "yClone": 934,
+    "hOrig": 817,
+    "hClone": 817,
+    "diff": 0
+   },
+   {
+    "name": "sobre-mi",
+    "orig": "sobre-mi",
+    "yOrig": 1751,
+    "yClone": 1751,
+    "hOrig": 1149,
+    "hClone": 1149,
+    "diff": 0
+   },
+   {
+    "name": "como-trabajo",
+    "orig": "como-trabajo",
+    "yOrig": 2900,
+    "yClone": 2900,
+    "hOrig": 642,
+    "hClone": 642,
+    "diff": 0
+   },
+   {
+    "name": "agendar",
+    "orig": "agendar",
+    "yOrig": 3542,
+    "yClone": 3542,
+    "hOrig": 534,
+    "hClone": 534,
+    "diff": 0.06
+   },
+   {
+    "name": "testimonios",
+    "orig": "zpnwny",
+    "yOrig": 4076,
+    "yClone": 4076,
+    "hOrig": 471,
+    "hClone": 471,
+    "diff": 0.03
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 4547,
+    "yClone": 4547,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "herramientas@1280": {
+  "heightOrig": 1529,
+  "heightClone": 1529,
+  "full": 0,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zS9ZqX",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 1301,
+    "hClone": 1301,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 1301,
+    "yClone": 1301,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "escribime@1280": {
+  "heightOrig": 1213,
+  "heightClone": 1213,
+  "full": 0.04,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zcgDoP",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 985,
+    "hClone": 985,
+    "diff": 0.05
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 985,
+    "yClone": 985,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "home@1024": {
+  "heightOrig": 4664,
+  "heightClone": 4664,
+  "full": 0.05,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "z-PPbh",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 846,
+    "hClone": 846,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zByssN",
+    "yOrig": 846,
+    "yClone": 846,
+    "hOrig": 772,
+    "hClone": 772,
+    "diff": 0
+   },
+   {
+    "name": "sobre-mi",
+    "orig": "sobre-mi",
+    "yOrig": 1618,
+    "yClone": 1618,
+    "hOrig": 1127,
+    "hClone": 1127,
+    "diff": 0.13
+   },
+   {
+    "name": "como-trabajo",
+    "orig": "como-trabajo",
+    "yOrig": 2746,
+    "yClone": 2746,
+    "hOrig": 689,
+    "hClone": 689,
+    "diff": 0
+   },
+   {
+    "name": "agendar",
+    "orig": "agendar",
+    "yOrig": 3435,
+    "yClone": 3435,
+    "hOrig": 530,
+    "hClone": 530,
+    "diff": 0.13
+   },
+   {
+    "name": "testimonios",
+    "orig": "zpnwny",
+    "yOrig": 3966,
+    "yClone": 3966,
+    "hOrig": 471,
+    "hClone": 471,
+    "diff": 0.04
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 4437,
+    "yClone": 4437,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "herramientas@1024": {
+  "heightOrig": 1539,
+  "heightClone": 1539,
+  "full": 0,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zS9ZqX",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 1311,
+    "hClone": 1311,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 1311,
+    "yClone": 1311,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "escribime@1024": {
+  "heightOrig": 1235,
+  "heightClone": 1235,
+  "full": 0.05,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 98,
+    "hClone": 98,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zcgDoP",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 1008,
+    "hClone": 1008,
+    "diff": 0.06
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 1008,
+    "yClone": 1008,
+    "hOrig": 228,
+    "hClone": 228,
+    "diff": 0
+   }
+  ]
+ },
+ "home@768": {
+  "heightOrig": 6162,
+  "heightClone": 6162,
+  "full": 0.01,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "z-PPbh",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 943,
+    "hClone": 943,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zByssN",
+    "yOrig": 943,
+    "yClone": 943,
+    "hOrig": 1323,
+    "hClone": 1323,
+    "diff": 0
+   },
+   {
+    "name": "sobre-mi",
+    "orig": "sobre-mi",
+    "yOrig": 2266,
+    "yClone": 2266,
+    "hOrig": 1676,
+    "hClone": 1676,
+    "diff": 0
+   },
+   {
+    "name": "como-trabajo",
+    "orig": "como-trabajo",
+    "yOrig": 3942,
+    "yClone": 3942,
+    "hOrig": 1067,
+    "hClone": 1067,
+    "diff": 0
+   },
+   {
+    "name": "agendar",
+    "orig": "agendar",
+    "yOrig": 5009,
+    "yClone": 5009,
+    "hOrig": 495,
+    "hClone": 495,
+    "diff": 0.02
+   },
+   {
+    "name": "testimonios",
+    "orig": "zpnwny",
+    "yOrig": 5504,
+    "yClone": 5504,
+    "hOrig": 300,
+    "hClone": 300,
+    "diff": 0.08
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 5804,
+    "yClone": 5804,
+    "hOrig": 358,
+    "hClone": 358,
+    "diff": 0
+   }
+  ]
+ },
+ "herramientas@768": {
+  "heightOrig": 1993,
+  "heightClone": 1993,
+  "full": 0.47,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zS9ZqX",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 1635,
+    "hClone": 1635,
+    "diff": 0.57
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 1635,
+    "yClone": 1635,
+    "hOrig": 358,
+    "hClone": 358,
+    "diff": 0
+   }
+  ]
+ },
+ "escribime@768": {
+  "heightOrig": 1278,
+  "heightClone": 1278,
+  "full": 0.06,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zcgDoP",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 920,
+    "hClone": 920,
+    "diff": 0.09
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 920,
+    "yClone": 920,
+    "hOrig": 358,
+    "hClone": 358,
+    "diff": 0
+   }
+  ]
+ },
+ "home@390": {
+  "heightOrig": 6162,
+  "heightClone": 6162,
+  "full": 0.01,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "z-PPbh",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 943,
+    "hClone": 943,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zByssN",
+    "yOrig": 943,
+    "yClone": 943,
+    "hOrig": 1323,
+    "hClone": 1323,
+    "diff": 0
+   },
+   {
+    "name": "sobre-mi",
+    "orig": "sobre-mi",
+    "yOrig": 2266,
+    "yClone": 2266,
+    "hOrig": 1676,
+    "hClone": 1676,
+    "diff": 0
+   },
+   {
+    "name": "como-trabajo",
+    "orig": "como-trabajo",
+    "yOrig": 3942,
+    "yClone": 3942,
+    "hOrig": 1067,
+    "hClone": 1067,
+    "diff": 0
+   },
+   {
+    "name": "agendar",
+    "orig": "agendar",
+    "yOrig": 5009,
+    "yClone": 5009,
+    "hOrig": 495,
+    "hClone": 495,
+    "diff": 0.05
+   },
+   {
+    "name": "testimonios",
+    "orig": "zpnwny",
+    "yOrig": 5504,
+    "yClone": 5504,
+    "hOrig": 300,
+    "hClone": 300,
+    "diff": 0.15
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 5804,
+    "yClone": 5804,
+    "hOrig": 358,
+    "hClone": 358,
+    "diff": 0
+   }
+  ]
+ },
+ "herramientas@390": {
+  "heightOrig": 1993,
+  "heightClone": 1993,
+  "full": 0.94,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zS9ZqX",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 1635,
+    "hClone": 1635,
+    "diff": 1.14
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 1635,
+    "yClone": 1635,
+    "hOrig": 358,
+    "hClone": 358,
+    "diff": 0
+   }
+  ]
+ },
+ "escribime@390": {
+  "heightOrig": 1278,
+  "heightClone": 1278,
+  "full": 0.13,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zcgDoP",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 920,
+    "hClone": 920,
+    "diff": 0.18
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 920,
+    "yClone": 920,
+    "hOrig": 358,
+    "hClone": 358,
+    "diff": 0
+   }
+  ]
+ },
+ "home@360": {
+  "heightOrig": 5832,
+  "heightClone": 5832,
+  "full": 0.04,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "z-PPbh",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 961,
+    "hClone": 961,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zByssN",
+    "yOrig": 961,
+    "yClone": 961,
+    "hOrig": 941,
+    "hClone": 941,
+    "diff": 0
+   },
+   {
+    "name": "sobre-mi",
+    "orig": "sobre-mi",
+    "yOrig": 1902,
+    "yClone": 1902,
+    "hOrig": 1686,
+    "hClone": 1686,
+    "diff": 0
+   },
+   {
+    "name": "como-trabajo",
+    "orig": "como-trabajo",
+    "yOrig": 3588,
+    "yClone": 3588,
+    "hOrig": 1066,
+    "hClone": 1066,
+    "diff": 0
+   },
+   {
+    "name": "agendar",
+    "orig": "agendar",
+    "yOrig": 4654,
+    "yClone": 4653,
+    "hOrig": 493,
+    "hClone": 493,
+    "diff": 0.42
+   },
+   {
+    "name": "testimonios",
+    "orig": "zpnwny",
+    "yOrig": 5147,
+    "yClone": 5147,
+    "hOrig": 300,
+    "hClone": 300,
+    "diff": 0.17
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 5447,
+    "yClone": 5447,
+    "hOrig": 385,
+    "hClone": 385,
+    "diff": 0
+   }
+  ]
+ },
+ "herramientas@360": {
+  "heightOrig": 2030,
+  "heightClone": 2030,
+  "full": 1,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zS9ZqX",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 1645,
+    "hClone": 1645,
+    "diff": 1.24
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 1645,
+    "yClone": 1645,
+    "hOrig": 385,
+    "hClone": 385,
+    "diff": 0
+   }
+  ]
+ },
+ "escribime@360": {
+  "heightOrig": 1305,
+  "heightClone": 1305,
+  "full": 0.14,
+  "sections": [
+   {
+    "name": "site-header",
+    "orig": "block-header",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 119,
+    "hClone": 119,
+    "diff": 0
+   },
+   {
+    "name": "section",
+    "orig": "zcgDoP",
+    "yOrig": 0,
+    "yClone": 0,
+    "hOrig": 920,
+    "hClone": 920,
+    "diff": 0.2
+   },
+   {
+    "name": "section",
+    "orig": "zj4k7H",
+    "yOrig": 920,
+    "yClone": 920,
+    "hOrig": 385,
+    "hClone": 385,
+    "diff": 0
+   }
+  ]
+ }
+}

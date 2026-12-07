@@ -1,0 +1,1114 @@
+{
+ "embeds": [
+  {
+   "box": [
+    261,
+    3851,
+    901,
+    101
+   ],
+   "src": "",
+   "srcdoc": "<!DOCTYPE html>\n\t<head>\n<style>\n\thtml {\n\t\toverflow: hidden;\n\t}\n\n\t* {\n\t\tmargin: 0;\n\t\tpadding: 0;\n\t\tbox-sizing: border-box;\n \t}\n\n \tiframe {\n \t\tmax-width: 100%;\n \t}\n</style>\n</head>\n\t<body><code><link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;700&#x26;display=swap\" rel=\"stylesheet\">\n<style>\n  .acc { font-family: 'Inter', sans-serif; max-width: 520px; margin: 16px auto; display: flex; flex-direction: column; gap: 16px; }\n  .acc *, .acc *::before, .acc *::after { box-sizing: border-box; }\n  .acc details { background: #fff; border: 1px solid #111; border-radius: 16px; overflow: hidden; }\n  .acc .presencial { --color: #f1e9fe; }\n  .acc .virtual { --color: #d5e7f7; }\n  .acc summary {\n    position: relative; display: block; list-style: none; cursor: pointer;\n    padding: 22px 64px; text-align: center;\n    font-size: 18px; font-weight: 700; color: #1a1a1a; line-height: 1.3;\n    -webkit-tap-highlight-color: transparent;\n  }\n  .acc summary::-webkit-details-marker { display: none; }\n  .acc summary:focus-visible { outline: 2px solid #4a7fd4; outline-offset: -4px; border-radius: 16px; }\n  .acc .arrow {\n    position: absolute; left: 18px; top: 50%; transform: translateY(-50%);\n    width: 32px; height: 32px; border: 1.5px solid #111; border-radius: 50%;\n    background: var(--color);\n    display: flex; align-items: center; justify-content: center;\n    transition: transform .25s ease;\n  }\n  .acc .arrow svg { width: 14px; height: 14px; }\n  .acc details[open] .arrow { transform: translateY(-50%) rotate(180deg); }\n  .acc .body { padding: 4px 32px 32px; text-align: center; font-size: 14px; font-weight: 400; line-height: 1.55; color: #333; }\n  .acc .body p { margin: 0 0 14px; }\n  .acc .body strong { font-weight: 700; color: #1a1a1a; }\n  .acc .btn {\n    display: inline-block; margin-top: 14px; padding: 14px 34px;\n    font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; color: #333; text-decoration: none;\n    background: var(--color); border: 1px solid #111; border-radius: 999px; transition: filter .2s ease;\n  }\n  .acc .btn:hover { filter: brightness(.95); }\n/* Escritorio: dos columnas, encabezados siempre alineados arriba */\n@media (min-width: 768px) {\n  .acc {\n    flex-direction: row;\n    align-items: flex-start; /* clave: no se estiran ni se centran */\n    max-width: 1100px;\n    gap: 24px;\n  }\n  .acc details {\n    flex: 1 1 0;\n    min-width: 0;\n  }\n}\n</style>\n\n<div class=\"acc\">\n\n  <details class=\"presencial\" name=\"sesion\">\n    <summary>\n      <span class=\"arrow\" aria-hidden=\"true\">\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg>\n      </span>\n      Sesión Presencial\n    </summary>\n    <div class=\"body\">\n      <p>Reserva tu sesión haciendo clic en “Agendar sesión presencial” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Para cancelar o reprogramar sin cargo, avisame con al menos 24 horas de anticipación; con menos tiempo, se abona el valor de la sesión.</p>\n      <p><strong>Importante:</strong> Recibirás por correo electrónico la dirección del consultorio donde se realizará la sesión (Centro de la Ciudad de Posadas Misiones).</p>\n      <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>\n      <p><strong>Medios de pago:</strong> Podés abonar en efectivo o por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>\n      <a class=\"btn\" href=\"https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1562f3UX0XeV2sb70-0XsbZ2FhUD8FxDsprFNMzZDsCUkcawiaJ2IUvfqnc9uq5Yclslt2YW0I\" target=\"_blank\" rel=\"noopener\">Agendar sesión presencial</a>\n    </div>\n  </details>\n\n  <details class=\"virtual\" name=\"sesion\">\n    <summary>\n      <span class=\"arrow\" aria-hidden=\"true\">\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg>\n      </span>\n      Sesión Virtual\n    </summary>\n    <div class=\"body\">\n      <p>Hacé click en “Agendar sesión virtual” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Un correo será enviado a tu dirección con el enlace a la videollamada. Una vez abonada, la sesión virtual no tiene devolución.</p>\n      <p><strong>Importante:</strong> Para confirmar el turno, transferí el valor de la sesión al menos 24 horas antes.</p>\n   <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>\n      <p><strong>Medios de pago:</strong> Podés abonar por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>\n      <a class=\"btn\" href=\"https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ37oh-a9-Mz8RuyLpkSapDv1JGY8b2wIBMoMq85-SO8Twbljex7H96UN717sRrX-_LgLKhNCGan\" target=\"_blank\" rel=\"noopener\">Agendar sesión virtual</a>\n    </div>\n  </details>\n\n</div></code>\n<script>\n\tconst heightObserver = new ResizeObserver(([{ contentRect }]) => {\n\t\twindow.parent.postMessage({ action: 'iframeHeightUpdated', height: contentRect.height, id: \"zLSJQR\" }, '*');\n\t});\n\n\theightObserver.observe(document.documentElement);\n</script>\n</body>\n</html>"
+  }
+ ],
+ "links": [
+  {
+   "href": "/",
+   "target": "",
+   "text": "",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ],
+   "visible": true
+  },
+  {
+   "href": "/",
+   "target": "",
+   "text": "Inicio",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/#sobre-mi",
+   "target": "_self",
+   "text": "Sobre mí",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/#como-trabajo",
+   "target": "_self",
+   "text": "Cómo trabajo",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/herramientas",
+   "target": "",
+   "text": "Herramientas",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/escribime",
+   "target": "",
+   "text": "Escríbime",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ],
+   "visible": true
+  },
+  {
+   "href": "/#agendar",
+   "target": "_self",
+   "text": "Agendar sesión",
+   "box": [
+    1119,
+    25,
+    189,
+    48
+   ],
+   "visible": true
+  },
+  {
+   "href": "/",
+   "target": "",
+   "text": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/",
+   "target": "",
+   "text": "Inicio",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/#sobre-mi",
+   "target": "_self",
+   "text": "Sobre mí",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/#como-trabajo",
+   "target": "_self",
+   "text": "Cómo trabajo",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/herramientas",
+   "target": "",
+   "text": "Herramientas",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/escribime",
+   "target": "",
+   "text": "Escríbime",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/#agendar",
+   "target": "_self",
+   "text": "Agendar sesión",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  {
+   "href": "/#como-trabajo",
+   "target": "_self",
+   "text": "Conocé cómo trabajo",
+   "box": [
+    1044,
+    2621,
+    215,
+    50
+   ],
+   "visible": true
+  },
+  {
+   "href": "mailto:yamilamicaelavolpe@gmail.com",
+   "target": "",
+   "text": "yamilamicaelavolpe@gmail.com",
+   "box": [
+    1034,
+    4654,
+    275,
+    23
+   ],
+   "visible": true
+  },
+  {
+   "href": "https://www.instagram.com/yamilavolpe.psico/",
+   "target": "_blank",
+   "text": "",
+   "box": [
+    813,
+    4656,
+    20,
+    20
+   ],
+   "visible": true
+  },
+  {
+   "href": "https://www.linkedin.com/in/yamilavolpe",
+   "target": "_blank",
+   "text": "",
+   "box": [
+    854,
+    4656,
+    20,
+    20
+   ],
+   "visible": true
+  },
+  {
+   "href": "https://api.whatsapp.com/send?phone=543764882213&text=Hola!%20Quiero%20agendar%20una%20sesi%C3%B3n%20%2F%20consultar%20por%20tus%20servicios.%20%C2%BFMe%20indicas%20c%C3%B3mo%20podemos%20coordinar%3F",
+   "target": "_blank",
+   "text": "",
+   "box": [
+    896,
+    4656,
+    20,
+    20
+   ],
+   "visible": true
+  }
+ ],
+ "imgs": [
+  {
+   "src": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/recurso-1-RK8UIjldJgWgBzv7.svg",
+   "srcset": "",
+   "alt": "Psicóloga Yamila Volpe logo",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ],
+   "visible": true,
+   "fit": "contain",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/recurso-1-RK8UIjldJgWgBzv7.svg",
+   "srcset": "",
+   "alt": "Psicóloga Yamila Volpe logo",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "contain",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=972,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=475,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=972,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1296,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1296,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=972,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 566w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1822,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 1132w",
+   "alt": "",
+   "box": [
+    759,
+    218,
+    566,
+    716
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1045,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=511,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1045,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1393,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1959,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=510,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1045,fit=crop/ikNzv8EcjYeqo3H4/imagen_hero-93QxVM6oBIZOmrSL.png 656w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=876,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1168,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1168,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 334w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=877,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 668w",
+   "alt": "",
+   "box": [
+    182,
+    1156,
+    389,
+    429
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=366,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=366,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=750,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1000,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1406,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=366,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 289w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=750,fit=crop/ikNzv8EcjYeqo3H4/recurso-1-3x-8-oeMLymGqMZUM6ZCh.png 578w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=876,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1168,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1168,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 334w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=877,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 668w",
+   "alt": "",
+   "box": [
+    553,
+    1182,
+    334,
+    381
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=436,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=436,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=892,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1190,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1672,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=436,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 291w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=893,fit=crop/ikNzv8EcjYeqo3H4/recurso-3-3x-uFlEYwYmLwRykJhD.png 582w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=876,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1168,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1168,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=428,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 334w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=877,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 668w",
+   "alt": "",
+   "box": [
+    876,
+    1168,
+    366,
+    409
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=436,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=436,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=892,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1189,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1672,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=436,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 304w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=892,fit=crop/ikNzv8EcjYeqo3H4/recurso-2-3x-HgRrzn0yUiAGIEQP.png 608w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1034,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1379,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1378,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 246w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1034,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 492w",
+   "alt": "",
+   "box": [
+    701,
+    2030,
+    290,
+    362
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=497,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=497,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1018,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1356,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1907,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=497,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 185w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=497,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png 370w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1035,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1380,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1380,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 351w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1035,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 702w",
+   "alt": "",
+   "box": [
+    902,
+    1871,
+    383,
+    497
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=507,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=507,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1038,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1383,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1946,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=507,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 134w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=507,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png 268w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1035,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1380,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1380,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 363w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1035,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 726w",
+   "alt": "",
+   "box": [
+    100,
+    2192,
+    388,
+    508
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=507,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1036,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1382,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1943,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 195w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1036,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png 390w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=506,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1034,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1379,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1379,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 251w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1035,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 502w",
+   "alt": "",
+   "box": [
+    344,
+    2397,
+    306,
+    377
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=1033,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1378,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1938,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 142w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png 284w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=305,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=305,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=624,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=832,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1170,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=305,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 202w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=624,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 404w",
+   "alt": "",
+   "box": [
+    833,
+    2576,
+    223,
+    191
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=365,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=306,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=626,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=834,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1172,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=306,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 129w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=306,fit=crop/ikNzv8EcjYeqo3H4/recurso-7-3x-4HmhapUoLtJ0kDV4.png 258w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=250,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=250,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=511,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=682,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=681,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=250,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 194w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=511,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 388w",
+   "alt": "",
+   "box": [
+    487,
+    2397,
+    194,
+    129
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=250,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=250,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=512,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=683,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=960,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=250,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 108w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=250,fit=crop/ikNzv8EcjYeqo3H4/recurso-6-3x-cOAnUsO7I46NpVr3.png 216w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=289,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=289,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 328w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=591,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 656w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=788,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 861w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=787,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 984w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=289,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 147w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=289,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 294w",
+   "alt": "",
+   "box": [
+    797,
+    1950,
+    147,
+    113
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=309,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png",
+   "srcset": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=309,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 360w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=633,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 720w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=844,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 945w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=1186,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 1080w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=309,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 102w,https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=309,fit=crop/ikNzv8EcjYeqo3H4/recurso-5-3x-fDoyV1WR1quT02nT.png 204w",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-4231-lkPBEN7gbjU6I4bx.jpg",
+   "srcset": "",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-3231-4XNLOmWr6wrtFCz4.jpg",
+   "srcset": "",
+   "alt": "",
+   "box": [
+    -7,
+    4074,
+    1439,
+    476
+   ],
+   "visible": true,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-2231-5l9dLkfYeZe9slfM.jpg",
+   "srcset": "",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  },
+  {
+   "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-1231-Rw54sQyagMfEuVJd.jpg",
+   "srcset": "",
+   "alt": "",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "visible": false,
+   "fit": "cover",
+   "pos": "50% 50%"
+  }
+ ],
+ "bgs": [],
+ "blocks": [
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "top-blocks",
+   "box": [
+    0,
+    0,
+    1425,
+    98
+   ]
+  },
+  {
+   "tag": "HEADER",
+   "id": "",
+   "cls": "block-header",
+   "box": [
+    0,
+    0,
+    1425,
+    98
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-header-layout-desktop block-header-layout-desktop--desktop-1",
+   "box": [
+    101,
+    0,
+    1224,
+    98
+   ]
+  },
+  {
+   "tag": "A",
+   "id": "",
+   "cls": "block-header-logo block-header__logo",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ]
+  },
+  {
+   "tag": "IMG",
+   "id": "",
+   "cls": "block-header-logo__image",
+   "box": [
+    117,
+    24,
+    49,
+    50
+   ]
+  },
+  {
+   "tag": "NAV",
+   "id": "",
+   "cls": "block-header__nav",
+   "box": [
+    182,
+    35,
+    914,
+    28
+   ]
+  },
+  {
+   "tag": "UL",
+   "id": "",
+   "cls": "block-header__nav-links",
+   "box": [
+    182,
+    35,
+    914,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper item-content-wrapper--active block-header-item__item",
+   "box": [
+    642,
+    35,
+    40,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    699,
+    35,
+    67,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    783,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    902,
+    35,
+    102,
+    28
+   ]
+  },
+  {
+   "tag": "LI",
+   "id": "",
+   "cls": "block-header-item",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ]
+  },
+  {
+   "tag": "LABEL",
+   "id": "",
+   "cls": "block-header-item__label",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "item-content-wrapper block-header-item__item",
+   "box": [
+    1021,
+    35,
+    74,
+    28
+   ]
+  },
+  {
+   "tag": "A",
+   "id": "",
+   "cls": "grid-button grid-button--primary block-header__button",
+   "box": [
+    1119,
+    25,
+    189,
+    48
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "page__blocks",
+   "box": [
+    0,
+    98,
+    1425,
+    4677
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "z-PPbh",
+   "cls": "block block--desktop-first-visible block--mobile-first-visible",
+   "box": [
+    0,
+    0,
+    1425,
+    934
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background transition-with-bg",
+   "box": [
+    0,
+    0,
+    1425,
+    934
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    98,
+    1224,
+    836
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "zByssN",
+   "cls": "block",
+   "box": [
+    0,
+    934,
+    1425,
+    817
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background transition-with-bg",
+   "box": [
+    0,
+    934,
+    1425,
+    817
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    934,
+    1224,
+    817
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "sobre-mi",
+   "cls": "block",
+   "box": [
+    0,
+    1751,
+    1425,
+    1149
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background transition-with-bg",
+   "box": [
+    0,
+    1751,
+    1425,
+    1149
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    1751,
+    1224,
+    1149
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "como-trabajo",
+   "cls": "block",
+   "box": [
+    0,
+    2900,
+    1425,
+    642
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background block-background--fixed transition-with-bg",
+   "box": [
+    0,
+    2900,
+    1425,
+    643
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    2900,
+    1224,
+    642
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "agendar",
+   "cls": "block",
+   "box": [
+    0,
+    3542,
+    1425,
+    534
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background transition-with-bg",
+   "box": [
+    0,
+    3542,
+    1425,
+    534
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    3542,
+    1224,
+    534
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "zpnwny",
+   "cls": "block",
+   "box": [
+    0,
+    4076,
+    1425,
+    471
+   ]
+  },
+  {
+   "tag": "SECTION",
+   "id": "zj4k7H",
+   "cls": "block",
+   "box": [
+    0,
+    4547,
+    1425,
+    228
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-background transition-with-bg",
+   "box": [
+    0,
+    4547,
+    1425,
+    228
+   ]
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "block-layout block-layout--layout",
+   "box": [
+    101,
+    4547,
+    1224,
+    228
+   ]
+  }
+ ]
+}

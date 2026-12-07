@@ -1,0 +1,354 @@
+{
+ "390": {
+  "html": "<div class=\"lightbox\" role=\"dialog\" aria-modal=\"true\" data-qa=\"lightbox\" style=\"--v6cbb31de: 119px;\"><button class=\"lightbox__button lightbox__button--close\" title=\"close-ligthbox-button\" data-lightbox-button=\"\"></button><div class=\"lightbox__container\"><div class=\"lightbox__nav lightbox__nav--single\" data-lightbox-nav=\"\"><button class=\"lightbox__button lightbox__button--nav lightbox__button--prev\" data-lightbox-button=\"\"></button></div><img class=\"lightbox__image lightbox__image--single\" src=\"https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png\" alt=\"\"><div class=\"lightbox__nav lightbox__nav--single\" data-lightbox-nav=\"\"><button class=\"lightbox__button lightbox__button--nav lightbox__button--next\" data-lightbox-button=\"\"></button></div></div></div>",
+  "nodes": [
+   {
+    "tag": "DIV",
+    "cls": "lightbox",
+    "box": [
+     0,
+     0,
+     390,
+     900
+    ],
+    "bg": "rgba(29, 30, 32, 0.8)",
+    "z": "22",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "lightbox__button lightbox__button--close",
+    "box": [
+     338,
+     0,
+     52,
+     52
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(242, 243, 246)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "13.3333px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "background-color 0.2s",
+    "src": ""
+   },
+   {
+    "tag": "DIV",
+    "cls": "lightbox__container",
+    "box": [
+     0,
+     175,
+     390,
+     549
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "DIV",
+    "cls": "lightbox__nav lightbox__nav--single",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "lightbox__button lightbox__button--nav lightbox__button--prev",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(242, 243, 246)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "13.3333px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "background-color 0.2s",
+    "src": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "lightbox__image lightbox__image--single",
+    "box": [
+     0,
+     175,
+     390,
+     549
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "contain",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png"
+   },
+   {
+    "tag": "DIV",
+    "cls": "lightbox__nav lightbox__nav--single",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "lightbox__button lightbox__button--nav lightbox__button--next",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(242, 243, 246)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "13.3333px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "background-color 0.2s",
+    "src": ""
+   }
+  ],
+  "bodyOverflow": "hidden"
+ },
+ "1440": {
+  "html": "<div class=\"lightbox\" role=\"dialog\" aria-modal=\"true\" data-qa=\"lightbox\" style=\"--v6cbb31de: 119px;\"><button class=\"lightbox__button lightbox__button--close\" title=\"close-ligthbox-button\" data-lightbox-button=\"\"></button><div class=\"lightbox__container\"><div class=\"lightbox__nav lightbox__nav--single\" data-lightbox-nav=\"\"><button class=\"lightbox__button lightbox__button--nav lightbox__button--prev\" data-lightbox-button=\"\"></button></div><img class=\"lightbox__image lightbox__image--single\" src=\"https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png\" alt=\"\"><div class=\"lightbox__nav lightbox__nav--single\" data-lightbox-nav=\"\"><button class=\"lightbox__button lightbox__button--nav lightbox__button--next\" data-lightbox-button=\"\"></button></div></div></div>",
+  "nodes": [
+   {
+    "tag": "DIV",
+    "cls": "lightbox",
+    "box": [
+     0,
+     0,
+     1440,
+     900
+    ],
+    "bg": "rgba(29, 30, 32, 0.8)",
+    "z": "22",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "lightbox__button lightbox__button--close",
+    "box": [
+     1388,
+     0,
+     52,
+     52
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(242, 243, 246)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "13.3333px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "background-color 0.2s",
+    "src": ""
+   },
+   {
+    "tag": "DIV",
+    "cls": "lightbox__container",
+    "box": [
+     0,
+     45,
+     1440,
+     810
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "DIV",
+    "cls": "lightbox__nav lightbox__nav--single",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "lightbox__button lightbox__button--nav lightbox__button--prev",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(242, 243, 246)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "13.3333px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "background-color 0.2s",
+    "src": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "lightbox__image lightbox__image--single",
+    "box": [
+     433,
+     45,
+     575,
+     810
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "contain",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,fit=crop/ikNzv8EcjYeqo3H4/mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png"
+   },
+   {
+    "tag": "DIV",
+    "cls": "lightbox__nav lightbox__nav--single",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(29, 30, 32)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "16px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "all",
+    "src": ""
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "lightbox__button lightbox__button--nav lightbox__button--next",
+    "box": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "z": "auto",
+    "color": "rgb(242, 243, 246)",
+    "objectFit": "fill",
+    "pad": "0px",
+    "font": "13.3333px \"DM Sans\", sans-serif",
+    "opacity": "1",
+    "transition": "background-color 0.2s",
+    "src": ""
+   }
+  ],
+  "bodyOverflow": "hidden"
+ },
+ "1440_buttons": [
+  {
+   "cls": "lightbox__button lightbox__button--close",
+   "label": "close-ligthbox-button",
+   "box": {
+    "x": 1388,
+    "y": 0,
+    "width": 52,
+    "height": 52,
+    "top": 0,
+    "right": 1440,
+    "bottom": 52,
+    "left": 1388
+   },
+   "html": ""
+  }
+ ],
+ "1440_afterEsc": false,
+ "390_buttons": [
+  {
+   "cls": "lightbox__button lightbox__button--close",
+   "label": "close-ligthbox-button",
+   "box": {
+    "x": 338,
+    "y": 0,
+    "width": 52,
+    "height": 52,
+    "top": 0,
+    "right": 390,
+    "bottom": 52,
+    "left": 338
+   },
+   "html": ""
+  }
+ ],
+ "390_afterEsc": false
+}

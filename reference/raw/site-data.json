@@ -1,0 +1,2018 @@
+{
+ "ClientHead.BfW0nNGW.js": {
+  "page-noindex": false,
+  "canonical-url": "https://yamilavolpepsico.com/",
+  "site-meta": {
+   "version": 202,
+   "template": "dossenbach",
+   "metaTitle": "Psicóloga Yamila Volpe",
+   "buttonSetId": "0",
+   "defaultLocale": "system",
+   "ecommerceType": "zyro",
+   "salesChannelId": "scha_01M36S8B3AEFBYKKN6QK2FHHZE",
+   "ecommerceStoreId": "store_01KXGGK0P1HCHQKVVWH28RX7M4",
+   "typographyStylesId": "kirkwood",
+   "isPrivateModeActive": false,
+   "demoEcommerceStoreId": "store_01GS3QSFZ2J1X0ENETAN6Q80KZ",
+   "shouldAddWWWPrefixToDomain": false
+  },
+  "domain": "yamilavolpepsico.com"
+ },
+ "Page.BNA7pSDV.js": {
+  "pageData": {
+   "pages": {
+    "home": {
+     "meta": {
+      "title": "Psicólogo TCC: salud emocional y relación con la comida",
+      "noindex": false,
+      "keywords": [
+       "terapia cognitivo conductual",
+       "relación con la comida",
+       "psicólogo"
+      ],
+      "password": "",
+      "ogImageAlt": "",
+      "description": "Psicoterapia con enfoque de terapia cognitivo conductual y basada en evidencia para cuidar la salud emocional, manejar el estrés y fortalecer los vínculos. Acompañamiento especializado en psicología de la nutrición y en tu relación con la comida y el cuerpo.",
+      "focusKeyword": "terapia cognitivo conductual",
+      "passwordDesign": "default",
+      "passwordBackText": "Volver a",
+      "passwordButtonText": "Introducir",
+      "passwordHeadingText": "Área de visitante",
+      "passwordSubheadingText": "Introduce la contraseña para acceder a la página",
+      "passwordPlaceholderText": "Introduce la contraseña"
+     },
+     "name": "Inicio",
+     "slug": "",
+     "type": "default",
+     "blocks": [
+      "z-PPbh",
+      "zByssN",
+      "zE30Fr",
+      "zTqvlM",
+      "zCqshq",
+      "zpnwny"
+     ],
+     "hiddenSlots": []
+    },
+    "zAVv6K": {
+     "type": "default",
+     "name": "Herramientas",
+     "slug": "herramientas"
+    },
+    "ze2Dfs": {
+     "type": "default",
+     "name": "Escríbime",
+     "slug": "escribime"
+    },
+    "prod_01KXGGQJQXNSQ0N5MP39S61F3A": {
+     "name": "Sesión 1x1",
+     "type": "ecommerce-dynamic-product",
+     "blocks": [
+      "zb3RgZ"
+     ],
+     "productId": "prod_01KXGGQJQXNSQ0N5MP39S61F3A",
+     "hiddenSlots": [],
+     "slug": "sesion-1x1",
+     "meta": {
+      "title": "Sesión 1x1"
+     }
+    }
+   },
+   "blocks": {
+    "header": {
+     "slot": "header",
+     "type": "BlockNavigation",
+     "mobile": {
+      "height": 119,
+      "logoHeight": 71
+     },
+     "desktop": {
+      "height": 98,
+      "logoHeight": 50
+     },
+     "settings": {
+      "styles": {
+       "width": "1240px",
+       "padding": "24px 16px 24px 16px",
+       "m-padding": "24px 16px 24px 16px",
+       "logo-width": "49px",
+       "cartIconSize": "24px",
+       "link-spacing": "17px",
+       "m-logo-width": "70px",
+       "m-link-spacing": "20px",
+       "element-spacing": "24px",
+       "logoTextFontSize": 30,
+       "contrastBackgroundColor": "rgb(224, 224, 224)"
+      },
+      "logoAlt": "",
+      "cartText": "",
+      "isSticky": false,
+      "showLogo": true,
+      "headerLayout": "desktop-1",
+      "isCartVisible": false,
+      "logoImagePath": "recurso-1-RK8UIjldJgWgBzv7.svg",
+      "mHeaderLayout": "mobile-1",
+      "logoImageOrigin": "assets",
+      "selectedLogoType": "image",
+      "mobileLinksAlignment": "right"
+     },
+     "zindexes": [
+      "zXSgcH"
+     ],
+     "background": {
+      "color": "rgb(255, 255, 255)",
+      "current": "color",
+      "isTransparent": true
+     },
+     "components": [
+      "zXSgcH"
+     ],
+     "fontFamily": "Inter",
+     "fontWeight": 400,
+     "logoAspectRatio": 0.9866666666666668,
+     "navLinkTextColor": "rgb(48, 39, 39)",
+     "navLinkTextColorHover": "rgb(48, 39, 39)"
+    },
+    "z-PPbh": {
+     "type": "BlockLayout",
+     "mobile": {
+      "minHeight": 824
+     },
+     "desktop": {
+      "minHeight": 836
+     },
+     "settings": {
+      "styles": {
+       "rows": 12,
+       "width": "1224px",
+       "row-gap": "16px",
+       "row-size": "48px",
+       "column-gap": "24px",
+       "block-padding": "16px 0px 16px 0px",
+       "m-block-padding": "140px 40px 140px 40px"
+      }
+     },
+     "zindexes": [
+      "zUP6la",
+      "zdT7ig",
+      "zeXXx1"
+     ],
+     "background": {
+      "color": "rgb(255, 255, 255)",
+      "current": "color"
+     },
+     "components": [
+      "zUP6la",
+      "zdT7ig",
+      "zeXXx1"
+     ],
+     "shouldKeepGridVisible": true
+    },
+    "zByssN": {
+     "type": "BlockLayout",
+     "htmlId": "",
+     "mobile": {
+      "minHeight": 1323
+     },
+     "desktop": {
+      "minHeight": 817
+     },
+     "settings": {
+      "styles": {
+       "rows": 4,
+       "width": "1224px",
+       "row-gap": "16px",
+       "row-size": "48px",
+       "column-gap": "24px",
+       "block-padding": "16px 0px 16px 0px",
+       "m-block-padding": "80px 40px 30px 40px"
+      }
+     },
+     "zindexes": [
+      "zqWWz7",
+      "zEVMvU",
+      "zSumXW",
+      "zU3ak1"
+     ],
+     "background": {
+      "path": "textura_pared-26icrRdvs90dejUR.png",
+      "color": "rgb(213, 231, 247)",
+      "image": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/textura_pared-26icrRdvs90dejUR.png",
+      "origin": "assets",
+      "current": "color"
+     },
+     "components": [
+      "zqWWz7",
+      "zEVMvU",
+      "zSumXW",
+      "zU3ak1"
+     ],
+     "shouldKeepGridVisible": true
+    },
+    "zCqshq": {
+     "type": "BlockLayout",
+     "htmlId": "agendar",
+     "mobile": {
+      "minHeight": 351
+     },
+     "desktop": {
+      "minHeight": 534
+     },
+     "settings": {
+      "styles": {
+       "rows": 9,
+       "width": "1224px",
+       "row-gap": "0px",
+       "row-size": "64px",
+       "column-gap": "0px",
+       "block-padding": "40px 0px 40px 0px",
+       "m-block-padding": "64px 16px 64px 16px",
+       "grid-gap-history": "16px 24px"
+      }
+     },
+     "zindexes": [
+      "zV-QAl",
+      "z6wiy7",
+      "zLSJQR"
+     ],
+     "background": {
+      "color": "rgb(255, 255, 255)",
+      "current": "color"
+     },
+     "components": [
+      "zV-QAl",
+      "z6wiy7",
+      "zLSJQR"
+     ],
+     "initialBlockId": "z11ikz",
+     "shouldKeepGridVisible": true
+    },
+    "zE30Fr": {
+     "type": "BlockLayout",
+     "htmlId": "sobre-mi",
+     "mobile": {
+      "minHeight": 1676
+     },
+     "desktop": {
+      "minHeight": 1149
+     },
+     "settings": {
+      "styles": {
+       "rows": 1,
+       "width": "1224px",
+       "row-gap": "16px",
+       "row-size": "48px",
+       "column-gap": "24px",
+       "block-padding": "16px 0px 16px 0px",
+       "m-block-padding": "40px 16px 40px 16px"
+      }
+     },
+     "zindexes": [
+      "ziXxc4",
+      "zs892J",
+      "z7dpJ7",
+      "zRO3h8",
+      "zuCAu8",
+      "zhc1WN",
+      "z4bVn1",
+      "zjZKCP",
+      "z1C7TV",
+      "z1HDHF",
+      "zYqICg"
+     ],
+     "background": {
+      "color": "rgba(225, 210, 252, 0.48)",
+      "current": "color"
+     },
+     "components": [
+      "zs892J",
+      "z7dpJ7",
+      "ziXxc4",
+      "zRO3h8",
+      "zuCAu8",
+      "zhc1WN",
+      "z4bVn1",
+      "zjZKCP",
+      "z1C7TV",
+      "z1HDHF",
+      "zYqICg"
+     ],
+     "shouldKeepGridVisible": false
+    },
+    "zTqvlM": {
+     "type": "BlockLayout",
+     "htmlId": "como-trabajo",
+     "mobile": {
+      "isHidden": false,
+      "minHeight": 1067
+     },
+     "desktop": {
+      "isHidden": false,
+      "minHeight": 642
+     },
+     "settings": {
+      "styles": {
+       "block-padding": "16px 0 16px 0",
+       "m-block-padding": "16px"
+      }
+     },
+     "zindexes": [
+      "zWOca8",
+      "z7EMUV",
+      "zn2mp5",
+      "zW3GKE",
+      "z6k_A3",
+      "zFz3To",
+      "zu2OcW",
+      "zXL6RS",
+      "zSxTNx"
+     ],
+     "attachment": "fixed",
+     "background": {
+      "color": "rgb(213, 231, 247)",
+      "current": "color",
+      "gradient": {
+       "angle": 135,
+       "colors": [
+        {
+         "value": "rgb(23, 107, 224)"
+        },
+        {
+         "value": "rgb(143, 17, 168)"
+        }
+       ],
+       "isAnimated": false
+      },
+      "overlay-opacity": "0.90"
+     },
+     "components": [
+      "zWOca8",
+      "z7EMUV",
+      "zn2mp5",
+      "zW3GKE",
+      "z6k_A3",
+      "zFz3To",
+      "zu2OcW",
+      "zXL6RS",
+      "zSxTNx"
+     ],
+     "initialBlockId": "zPIzw7",
+     "shouldKeepGridVisible": true
+    },
+    "zj4k7H": {
+     "slot": "footer",
+     "type": "BlockLayout",
+     "mobile": {
+      "minHeight": 358
+     },
+     "desktop": {
+      "minHeight": 228
+     },
+     "settings": {
+      "styles": {
+       "cols": "12",
+       "rows": 3,
+       "width": "1224px",
+       "m-rows": "1",
+       "col-gap": "24px",
+       "row-gap": "16px",
+       "row-size": "48px",
+       "column-gap": "24px",
+       "block-padding": "16px 0 16px 0",
+       "m-block-padding": "40px 16px 40px 16px"
+      }
+     },
+     "zindexes": [
+      "z05a-y",
+      "zge4yn",
+      "zAyfO_",
+      "z1lgqO"
+     ],
+     "background": {
+      "color": "rgb(48, 39, 39)",
+      "current": "color"
+     },
+     "components": [
+      "zge4yn",
+      "z05a-y",
+      "zAyfO_",
+      "z1lgqO"
+     ],
+     "initialBlockId": "zttAMk"
+    },
+    "zpnwny": {
+     "type": "BlockImageSlideshow",
+     "mobile": {
+      "minHeight": 300
+     },
+     "slides": [
+      {
+       "alt": "",
+       "url": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/mesa-de-trabajo-4231-lkPBEN7gbjU6I4bx.jpg",
+       "path": "mesa-de-trabajo-4231-lkPBEN7gbjU6I4bx.jpg",
+       "origin": "assets",
+       "fullResolutionWidth": 3840,
+       "fullResolutionHeight": 1600
+      },
+      {
+       "alt": "",
+       "url": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/mesa-de-trabajo-3231-4XNLOmWr6wrtFCz4.jpg",
+       "path": "mesa-de-trabajo-3231-4XNLOmWr6wrtFCz4.jpg",
+       "origin": "assets",
+       "fullResolutionWidth": 3840,
+       "fullResolutionHeight": 1600
+      },
+      {
+       "alt": "",
+       "url": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/mesa-de-trabajo-2231-5l9dLkfYeZe9slfM.jpg",
+       "path": "mesa-de-trabajo-2231-5l9dLkfYeZe9slfM.jpg",
+       "origin": "assets",
+       "fullResolutionWidth": 3840,
+       "fullResolutionHeight": 1600
+      },
+      {
+       "alt": "",
+       "url": "https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/mesa-de-trabajo-1231-Rw54sQyagMfEuVJd.jpg",
+       "path": "mesa-de-trabajo-1231-Rw54sQyagMfEuVJd.jpg",
+       "origin": "assets",
+       "fullResolutionWidth": 3840,
+       "fullResolutionHeight": 1600
+      }
+     ],
+     "desktop": {
+      "minHeight": 471
+     },
+     "settings": {
+      "styles": {
+       "navigationDotsColor": "rgb(0, 0, 0)",
+       "navigationArrowsColor": "rgb(0, 0, 0)"
+      }
+     },
+     "zindexes": [],
+     "components": [],
+     "isLoopEnabled": true,
+     "initialBlockId": "zf_wmA",
+     "autoplayInterval": 4,
+     "isAutoplayEnabled": true,
+     "isNavigationDotsVisible": true,
+     "isNavigationArrowsVisible": true
+    }
+   },
+   "elements": {
+    "z05a-y": {
+     "type": "GridSocialIcons",
+     "links": [
+      {
+       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.0027 5.84808C8.59743 5.84808 5.85075 8.59477 5.85075 12C5.85075 15.4053 8.59743 18.1519 12.0027 18.1519C15.4079 18.1519 18.1546 15.4053 18.1546 12C18.1546 8.59477 15.4079 5.84808 12.0027 5.84808ZM12.0027 15.9996C9.80212 15.9996 8.00312 14.2059 8.00312 12C8.00312 9.7941 9.79677 8.00046 12.0027 8.00046C14.2086 8.00046 16.0022 9.7941 16.0022 12C16.0022 14.2059 14.2032 15.9996 12.0027 15.9996ZM19.8412 5.59644C19.8412 6.39421 19.1987 7.03135 18.4062 7.03135C17.6085 7.03135 16.9713 6.38885 16.9713 5.59644C16.9713 4.80402 17.6138 4.16153 18.4062 4.16153C19.1987 4.16153 19.8412 4.80402 19.8412 5.59644ZM23.9157 7.05277C23.8247 5.13063 23.3856 3.42801 21.9775 2.02522C20.5747 0.622429 18.8721 0.183388 16.9499 0.0870135C14.9689 -0.0254238 9.03112 -0.0254238 7.05008 0.0870135C5.1333 0.178034 3.43068 0.617075 2.02253 2.01986C0.614389 3.42265 0.180703 5.12527 0.0843279 7.04742C-0.0281093 9.02845 -0.0281093 14.9662 0.0843279 16.9472C0.175349 18.8694 0.614389 20.572 2.02253 21.9748C3.43068 23.3776 5.12794 23.8166 7.05008 23.913C9.03112 24.0254 14.9689 24.0254 16.9499 23.913C18.8721 23.822 20.5747 23.3829 21.9775 21.9748C23.3803 20.572 23.8193 18.8694 23.9157 16.9472C24.0281 14.9662 24.0281 9.03381 23.9157 7.05277ZM21.3564 19.0728C20.9388 20.1223 20.1303 20.9307 19.0755 21.3537C17.496 21.9802 13.7481 21.8356 12.0027 21.8356C10.2572 21.8356 6.50396 21.9748 4.92984 21.3537C3.88042 20.9361 3.07195 20.1276 2.64897 19.0728C2.02253 17.4934 2.16709 13.7455 2.16709 12C2.16709 10.2546 2.02789 6.50129 2.64897 4.92717C3.06659 3.87776 3.87507 3.06928 4.92984 2.6463C6.50931 2.01986 10.2572 2.16443 12.0027 2.16443C13.7481 2.16443 17.5014 2.02522 19.0755 2.6463C20.1249 3.06392 20.9334 3.8724 21.3564 4.92717C21.9828 6.50665 21.8383 10.2546 21.8383 12C21.8383 13.7455 21.9828 17.4987 21.3564 19.0728Z\" fill=\"currentColor\"></path>\n</svg>\n",
+       "icon": "instagram",
+       "link": "https://www.instagram.com/yamilavolpe.psico/"
+      },
+      {
+       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.20156 21H1.84688V6.97969H6.20156V21ZM4.02187 5.06719C2.62969 5.06719 1.5 3.91406 1.5 2.52187C1.5 1.85303 1.7657 1.21158 2.23864 0.73864C2.71158 0.265697 3.35303 0 4.02187 0C4.69072 0 5.33217 0.265697 5.80511 0.73864C6.27805 1.21158 6.54375 1.85303 6.54375 2.52187C6.54375 3.91406 5.41406 5.06719 4.02187 5.06719ZM22.4953 21H18.15V14.175C18.15 12.5484 18.1172 10.4625 15.8859 10.4625C13.6219 10.4625 13.275 12.2297 13.275 14.0578V21H8.925V6.97969H13.1016V8.89219H13.1625C13.7438 7.79062 15.1641 6.62812 17.2828 6.62812C21.6891 6.62812 22.5 9.52969 22.5 13.2984V21H22.4953Z\" fill=\"currentColor\"></path>\n</svg>\n",
+       "icon": "linkedin-in",
+       "link": "https://www.linkedin.com/in/yamilavolpe"
+      },
+      {
+       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M20.4054 3.4875C18.1607 1.2375 15.1714 0 11.9946 0C5.4375 0 0.101786 5.33571 0.101786 11.8929C0.101786 13.9875 0.648214 16.0339 1.6875 17.8393L0 24L6.30536 22.3446C8.04107 23.2929 9.99643 23.7911 11.9893 23.7911H11.9946C18.5464 23.7911 24 18.4554 24 11.8982C24 8.72143 22.65 5.7375 20.4054 3.4875ZM11.9946 21.7875C10.2161 21.7875 8.475 21.3107 6.95893 20.4107L6.6 20.1964L2.86071 21.1768L3.85714 17.5286L3.62143 17.1536C2.63036 15.5786 2.11071 13.7625 2.11071 11.8929C2.11071 6.44464 6.54643 2.00893 12 2.00893C14.6411 2.00893 17.1214 3.0375 18.9857 4.90714C20.85 6.77679 21.9964 9.25714 21.9911 11.8982C21.9911 17.3518 17.4429 21.7875 11.9946 21.7875ZM17.4161 14.3839C17.1214 14.2339 15.6589 13.5161 15.3857 13.4196C15.1125 13.3179 14.9143 13.2696 14.7161 13.5696C14.5179 13.8696 13.95 14.5339 13.7732 14.7375C13.6018 14.9357 13.425 14.9625 13.1304 14.8125C11.3839 13.9393 10.2375 13.2536 9.08571 11.2768C8.78036 10.7518 9.39107 10.7893 9.95893 9.65357C10.0554 9.45536 10.0071 9.28393 9.93214 9.13393C9.85714 8.98393 9.2625 7.52143 9.01607 6.92679C8.775 6.34821 8.52857 6.42857 8.34643 6.41786C8.175 6.40714 7.97679 6.40714 7.77857 6.40714C7.58036 6.40714 7.25893 6.48214 6.98571 6.77679C6.7125 7.07679 5.94643 7.79464 5.94643 9.25714C5.94643 10.7196 7.0125 12.1339 7.15714 12.3321C7.30714 12.5304 9.25179 15.5304 12.2357 16.8214C14.1214 17.6357 14.8607 17.7054 15.8036 17.5661C16.3768 17.4804 17.5607 16.8482 17.8071 16.1518C18.0536 15.4554 18.0536 14.8607 17.9786 14.7375C17.9089 14.6036 17.7107 14.5286 17.4161 14.3839Z\" fill=\"currentColor\"></path>\n</svg>\n",
+       "icon": "whatsapp",
+       "link": "https://api.whatsapp.com/send?phone=543764882213&text=Hola!%20Quiero%20agendar%20una%20sesi%C3%B3n%20%2F%20consultar%20por%20tus%20servicios.%20%C2%BFMe%20indicas%20c%C3%B3mo%20podemos%20coordinar%3F"
+      }
+     ],
+     "mobile": {
+      "top": 112,
+      "left": 0,
+      "width": 95,
+      "height": 20
+     },
+     "desktop": {
+      "top": 108,
+      "left": 702,
+      "width": 124,
+      "height": 20
+     },
+     "settings": {
+      "styles": {
+       "icon-size": "20px",
+       "icon-color": "rgb(255, 255, 255)",
+       "icon-spacing": "space-around",
+       "icon-direction": "row",
+       "icon-color-hover": "rgb(58, 58, 58)",
+       "space-between-icons": "32px"
+      },
+      "useBrandColors": false
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "initialElementId": "z3C3sa"
+    },
+    "z1C7TV": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 1148,
+      "left": 55,
+      "width": 108,
+      "height": 72
+     },
+     "desktop": {
+      "top": 645,
+      "left": 387,
+      "width": 194,
+      "height": 129
+     },
+     "settings": {
+      "alt": "",
+      "path": "recurso-6-3x-cOAnUsO7I46NpVr3.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "none"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "fullResolutionWidth": 1122,
+     "fullResolutionHeight": 912
+    },
+    "z1HDHF": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 676,
+      "left": 126,
+      "width": 102,
+      "height": 84
+     },
+     "desktop": {
+      "top": 199,
+      "left": 697,
+      "width": 147,
+      "height": 113
+     },
+     "settings": {
+      "alt": "",
+      "path": "recurso-5-3x-fDoyV1WR1quT02nT.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "none"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "fullResolutionWidth": 1125,
+     "fullResolutionHeight": 1023
+    },
+    "z1lgqO": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 69,
+      "left": 0,
+      "width": 328,
+      "height": 31
+     },
+     "content": "<h3 dir=\"auto\" style=\"color: rgb(255, 255, 255); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.3; --fontSizeMobile: 24px; --fontSizeDesktop: 24px;\"><span style=\"font-family: Poppins; font-weight: 700;\">Redes</span></h3>",
+     "desktop": {
+      "top": 64,
+      "left": 712,
+      "width": 140,
+      "height": 31
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "z4bVn1": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 1203.961858,
+      "left": 6.488791,
+      "width": 142,
+      "height": 191,
+      "rotation": 356
+     },
+     "desktop": {
+      "top": 664.163897,
+      "left": 271.547402,
+      "width": 251,
+      "height": 338,
+      "rotation": 350,
+      "borderRadius": "0px"
+     },
+     "settings": {
+      "alt": "",
+      "path": "mesa-de-trabajo-321-2UGxwVnH5OqVY3c4.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "lightbox"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "imageHoverEffect": "zoom",
+     "fullResolutionWidth": 1096,
+     "fullResolutionHeight": 1544
+    },
+    "z6k_A3": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 821,
+      "left": 9,
+      "width": 268,
+      "height": 169
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 16px;\"><span style=\"font-family: Inter; font-weight: 400;\">Y como para mí entender también es parte de trabajar, la psicoeducación ocupa un lugar central: usamos material durante las sesiones y también podés llevarte recursos para continuar entre ellas.</span></p>",
+     "desktop": {
+      "top": 269,
+      "left": 977,
+      "width": 194,
+      "height": 181
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    },
+    "z6wiy7": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 165,
+      "left": 24,
+      "width": 280,
+      "height": 103
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(50, 50, 50); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 16px;\"><span style=\"font-family: Inter; font-weight: 400;\">Seleccioná unas de las opciones para agendar un turno en la modalidad que mejor se adapte a tu disponibilidad.</span></p>",
+     "desktop": {
+      "top": 186,
+      "left": 472,
+      "width": 280,
+      "height": 78
+     },
+     "settings": {
+      "styles": {
+       "text": "center",
+       "align": "flex-start",
+       "m-text": "center",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    },
+    "z7EMUV": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 219,
+      "left": 10,
+      "width": 257,
+      "height": 125
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.3; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 16px;\"><span style=\"font-family: Inter; font-weight: 400;\">En las primeras sesiones vamos a conocer tu historia, entender qué te trae hasta acá y construir juntos los objetivos que van a guiar el proceso.</span></p>",
+     "desktop": {
+      "top": 269,
+      "left": 94,
+      "width": 194,
+      "height": 125
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    },
+    "z7dpJ7": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 475.68135,
+      "left": 116.851499,
+      "width": 185,
+      "height": 245,
+      "rotation": 352
+     },
+     "desktop": {
+      "top": 293.492343,
+      "left": 622.836121,
+      "width": 246,
+      "height": 331,
+      "rotation": 8,
+      "borderRadius": "0px"
+     },
+     "settings": {
+      "alt": "",
+      "path": "mesa-de-trabajo-12-cgaIQ3tN6ROo4iDW.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "lightbox"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "imageHoverEffect": "zoom",
+     "fullResolutionWidth": 1096,
+     "fullResolutionHeight": 1544
+    },
+    "zAyfO_": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 191,
+      "left": 0,
+      "width": 328,
+      "height": 31
+     },
+     "content": "<h3 dir=\"auto\" style=\"color: rgb(255, 255, 255); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.3; --fontSizeMobile: 24px; --fontSizeDesktop: 24px;\"><span style=\"font-family: Poppins; font-weight: 700;\">Contácto</span></h3>",
+     "desktop": {
+      "top": 64,
+      "left": 927,
+      "width": 140,
+      "height": 31
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zEVMvU": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 245.440872,
+      "left": 16.106496,
+      "width": 289,
+      "height": 282,
+      "rotation": 7
+     },
+     "desktop": {
+      "top": 245.220815,
+      "left": 109.744718,
+      "width": 334,
+      "height": 381,
+      "rotation": 9,
+      "borderRadius": "0px"
+     },
+     "settings": {
+      "alt": "",
+      "path": "recurso-1-3x-8-oeMLymGqMZUM6ZCh.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "none"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "imageHoverEffect": "zoom",
+     "fullResolutionWidth": 1989,
+     "fullResolutionHeight": 2160
+    },
+    "zFz3To": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 169,
+      "left": 10,
+      "width": 50,
+      "height": 53
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(87, 45, 105); --lineHeightDesktop: 1; --fontSizeDesktop: 48px;\"><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">1.</span></h1>",
+     "desktop": {
+      "top": 259,
+      "left": 53,
+      "width": 76,
+      "height": 53
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zLSJQR": {
+     "type": "GridEmbed",
+     "mobile": {
+      "top": 302,
+      "left": 0,
+      "width": 328,
+      "height": 192
+     },
+     "content": "<code><link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;700&#x26;display=swap\" rel=\"stylesheet\">\n<style>\n  .acc { font-family: 'Inter', sans-serif; max-width: 520px; margin: 16px auto; display: flex; flex-direction: column; gap: 16px; }\n  .acc *, .acc *::before, .acc *::after { box-sizing: border-box; }\n  .acc details { background: #fff; border: 1px solid #111; border-radius: 16px; overflow: hidden; }\n  .acc .presencial { --color: #f1e9fe; }\n  .acc .virtual { --color: #d5e7f7; }\n  .acc summary {\n    position: relative; display: block; list-style: none; cursor: pointer;\n    padding: 22px 64px; text-align: center;\n    font-size: 18px; font-weight: 700; color: #1a1a1a; line-height: 1.3;\n    -webkit-tap-highlight-color: transparent;\n  }\n  .acc summary::-webkit-details-marker { display: none; }\n  .acc summary:focus-visible { outline: 2px solid #4a7fd4; outline-offset: -4px; border-radius: 16px; }\n  .acc .arrow {\n    position: absolute; left: 18px; top: 50%; transform: translateY(-50%);\n    width: 32px; height: 32px; border: 1.5px solid #111; border-radius: 50%;\n    background: var(--color);\n    display: flex; align-items: center; justify-content: center;\n    transition: transform .25s ease;\n  }\n  .acc .arrow svg { width: 14px; height: 14px; }\n  .acc details[open] .arrow { transform: translateY(-50%) rotate(180deg); }\n  .acc .body { padding: 4px 32px 32px; text-align: center; font-size: 14px; font-weight: 400; line-height: 1.55; color: #333; }\n  .acc .body p { margin: 0 0 14px; }\n  .acc .body strong { font-weight: 700; color: #1a1a1a; }\n  .acc .btn {\n    display: inline-block; margin-top: 14px; padding: 14px 34px;\n    font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 400; color: #333; text-decoration: none;\n    background: var(--color); border: 1px solid #111; border-radius: 999px; transition: filter .2s ease;\n  }\n  .acc .btn:hover { filter: brightness(.95); }\n/* Escritorio: dos columnas, encabezados siempre alineados arriba */\n@media (min-width: 768px) {\n  .acc {\n    flex-direction: row;\n    align-items: flex-start; /* clave: no se estiran ni se centran */\n    max-width: 1100px;\n    gap: 24px;\n  }\n  .acc details {\n    flex: 1 1 0;\n    min-width: 0;\n  }\n}\n</style>\n\n<div class=\"acc\">\n\n  <details class=\"presencial\" name=\"sesion\">\n    <summary>\n      <span class=\"arrow\" aria-hidden=\"true\">\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg>\n      </span>\n      Sesión Presencial\n    </summary>\n    <div class=\"body\">\n      <p>Reserva tu sesión haciendo clic en “Agendar sesión presencial” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Para cancelar o reprogramar sin cargo, avisame con al menos 24 horas de anticipación; con menos tiempo, se abona el valor de la sesión.</p>\n      <p><strong>Importante:</strong> Recibirás por correo electrónico la dirección del consultorio donde se realizará la sesión (Centro de la Ciudad de Posadas Misiones).</p>\n      <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>\n      <p><strong>Medios de pago:</strong> Podés abonar en efectivo o por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>\n      <a class=\"btn\" href=\"https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1562f3UX0XeV2sb70-0XsbZ2FhUD8FxDsprFNMzZDsCUkcawiaJ2IUvfqnc9uq5Yclslt2YW0I\" target=\"_blank\" rel=\"noopener\">Agendar sesión presencial</a>\n    </div>\n  </details>\n\n  <details class=\"virtual\" name=\"sesion\">\n    <summary>\n      <span class=\"arrow\" aria-hidden=\"true\">\n        <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg>\n      </span>\n      Sesión Virtual\n    </summary>\n    <div class=\"body\">\n      <p>Hacé click en “Agendar sesión virtual” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Un correo será enviado a tu dirección con el enlace a la videollamada. Una vez abonada, la sesión virtual no tiene devolución.</p>\n      <p><strong>Importante:</strong> Para confirmar el turno, transferí el valor de la sesión al menos 24 horas antes.</p>\n   <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>\n      <p><strong>Medios de pago:</strong> Podés abonar por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>\n      <a class=\"btn\" href=\"https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ37oh-a9-Mz8RuyLpkSapDv1JGY8b2wIBMoMq85-SO8Twbljex7H96UN717sRrX-_LgLKhNCGan\" target=\"_blank\" rel=\"noopener\">Agendar sesión virtual</a>\n    </div>\n  </details>\n\n</div></code>",
+     "desktop": {
+      "top": 308,
+      "left": 161,
+      "width": 901,
+      "height": 192
+     },
+     "settings": {
+      "styles": {}
+     }
+    },
+    "zRO3h8": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 1118.480929,
+      "left": 123.55332,
+      "width": 195,
+      "height": 263,
+      "rotation": 4
+     },
+     "desktop": {
+      "top": 449.163897,
+      "left": 12.547402,
+      "width": 363,
+      "height": 489,
+      "rotation": 357,
+      "borderRadius": "0px"
+     },
+     "settings": {
+      "alt": "",
+      "path": "mesa-de-trabajo-32-Ed1utBBOkLH8zWlS.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "lightbox"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "imageHoverEffect": "zoom",
+     "fullResolutionWidth": 1096,
+     "fullResolutionHeight": 1544
+    },
+    "zSumXW": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 492.038065,
+      "left": 18.131754,
+      "width": 291,
+      "height": 338,
+      "rotation": 355
+     },
+     "desktop": {
+      "top": 247,
+      "left": 453,
+      "width": 334,
+      "height": 381,
+      "borderRadius": "0px"
+     },
+     "settings": {
+      "alt": "",
+      "path": "recurso-3-3x-uFlEYwYmLwRykJhD.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "none"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "imageHoverEffect": "zoom",
+     "fullResolutionWidth": 1990,
+     "fullResolutionHeight": 2160
+    },
+    "zSxTNx": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 771,
+      "left": 10,
+      "width": 50,
+      "height": 53
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(87, 45, 105); --lineHeightDesktop: 1; --fontSizeDesktop: 48px;\"><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">4.</span></h1>",
+     "desktop": {
+      "top": 259,
+      "left": 927,
+      "width": 76,
+      "height": 53
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zU3ak1": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 796.826961,
+      "left": 12.058246,
+      "width": 304,
+      "height": 353,
+      "rotation": 4
+     },
+     "desktop": {
+      "top": 247.830099,
+      "left": 792.025571,
+      "width": 334,
+      "height": 381,
+      "rotation": 5,
+      "borderRadius": "0px"
+     },
+     "settings": {
+      "alt": "",
+      "path": "recurso-2-3x-HgRrzn0yUiAGIEQP.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "none"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "imageHoverEffect": "zoom",
+     "fullResolutionWidth": 1990,
+     "fullResolutionHeight": 2160
+    },
+    "zUP6la": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 44,
+      "left": 0,
+      "width": 328,
+      "height": 195
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(48, 39, 39); --lineHeightMobile: 1; --lineHeightDesktop: 1; --fontSizeDesktop: 64px; margin-bottom: 8px;\"><span style=\"font-family: Crimson Pro Bold Italic; font-weight: 400;\">Psicología clínica</span><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\"> para los desafíos de la vida cotidiana</span></h1>",
+     "desktop": {
+      "top": 171,
+      "left": 25,
+      "width": 709,
+      "height": 209
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zV-QAl": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 51,
+      "left": 0,
+      "width": 328,
+      "height": 98
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(48, 39, 39); --lineHeightMobile: 0.71; --lineHeightDesktop: 0.79; --fontSizeDesktop: 64px; margin-bottom: 8px;\"><span style=\"font-family: Crimson Pro Bold Italic; font-weight: 400;\">Agendá</span><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\"> </span></h1><h1 dir=\"auto\" style=\"color: rgb(48, 39, 39); --lineHeightMobile: 0.71; --lineHeightDesktop: 0.79; --fontSizeDesktop: 64px;\"><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">tu sesión </span></h1>",
+     "desktop": {
+      "top": 40,
+      "left": 448,
+      "width": 328,
+      "height": 124
+     },
+     "settings": {
+      "styles": {
+       "text": "center",
+       "align": "flex-start",
+       "m-text": "center",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zW3GKE": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 590,
+      "left": 10,
+      "width": 273,
+      "height": 169
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 16px;\"><span style=\"font-family: Inter; font-weight: 400;\">Mi enfoque es el de la Terapia Cognitivo Conductual (TCC) y está basado en evidencia. También incorporo herramientas de neurociencias y de Psicología de la Nutrición cuando sean necesarias para tu proceso.</span></p>",
+     "desktop": {
+      "top": 269,
+      "left": 702,
+      "width": 194,
+      "height": 222
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    },
+    "zWOca8": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 64,
+      "left": 10,
+      "width": 308,
+      "height": 99
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1; --lineHeightDesktop: 0.77; --fontSizeDesktop: 64px;\"><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">Conocé </span><span style=\"font-family: Crimson Pro Bold Italic; font-weight: 400;\">cómo </span><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">trabajo</span></h1>",
+     "desktop": {
+      "top": 80,
+      "left": 422,
+      "width": 390,
+      "height": 114
+     },
+     "settings": {
+      "styles": {
+       "text": "center",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zXL6RS": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 540,
+      "left": 10,
+      "width": 50,
+      "height": 53
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(87, 45, 105); --lineHeightDesktop: 1; --fontSizeDesktop: 48px;\"><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">3.</span></h1>",
+     "desktop": {
+      "top": 260,
+      "left": 660,
+      "width": 76,
+      "height": 53
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zXSgcH": {
+     "rel": "",
+     "href": "/#agendar",
+     "type": "GridButton",
+     "mobile": {
+      "top": 0,
+      "left": 0,
+      "width": 0,
+      "height": 0
+     },
+     "target": "_self",
+     "content": "Agendar sesión",
+     "desktop": {
+      "top": 0,
+      "left": 0,
+      "width": 0,
+      "height": 0,
+      "fontSize": 14
+     },
+     "fileType": "woff2",
+     "linkType": "anchored-section",
+     "settings": {
+      "type": "primary",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "fontColor": "rgb(48, 39, 39)",
+     "fontFamily": "Inter",
+     "fontWeight": 700,
+     "borderColor": "rgb(48, 39, 39)",
+     "borderWidth": 0,
+     "borderRadius": 25,
+     "linkedPageId": "agendar",
+     "fontColorHover": "rgb(255, 255, 255)",
+     "backgroundColor": "rgba(225, 210, 252, 0.48)",
+     "borderColorHover": "rgb(48, 39, 39)",
+     "backgroundColorHover": "rgb(48, 39, 39)"
+    },
+    "zYqICg": {
+     "rel": "",
+     "href": "/#como-trabajo",
+     "type": "GridButton",
+     "mobile": {
+      "top": 1480,
+      "left": 47,
+      "width": 234,
+      "height": 50
+     },
+     "target": "_self",
+     "content": "Conocé cómo trabajo",
+     "desktop": {
+      "top": 869,
+      "left": 944,
+      "width": 215,
+      "height": 50
+     },
+     "linkType": "anchored-section",
+     "settings": {
+      "type": "primary",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "fontColor": "rgb(87, 45, 105)",
+     "fontFamily": "Inter",
+     "fontWeight": 400,
+     "borderColor": "rgb(108, 65, 125)",
+     "borderWidth": 0.5,
+     "linkedPageId": "como-trabajo",
+     "fontColorHover": "rgb(255, 255, 255)",
+     "backgroundColor": "rgba(87, 45, 105, 0)",
+     "borderColorHover": "rgb(48, 39, 39)",
+     "backgroundColorHover": "rgb(48, 39, 39)"
+    },
+    "zdT7ig": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 251,
+      "left": 0,
+      "width": 265,
+      "height": 108
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(48, 39, 39); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 14px; --fontSizeDesktop: 14px; margin-bottom: 8px;\"><span style=\"font-family: Inter; font-weight: 400;\">Un proceso que integra salud emocional, cuerpo, vínculos y relación con la comida para comprender lo que te pasa y trabajar objetivos propios.</span></p><p dir=\"auto\" class=\"body\" style=\"--lineHeightDesktop: 1.3; --fontSizeDesktop: 14px;\"></p>",
+     "desktop": {
+      "top": 394,
+      "left": 30,
+      "width": 440,
+      "height": 88
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    },
+    "zeXXx1": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 378,
+      "left": 0,
+      "width": 328,
+      "height": 446
+     },
+     "desktop": {
+      "top": 120,
+      "left": 658,
+      "width": 566,
+      "height": 716
+     },
+     "settings": {
+      "alt": "",
+      "path": "imagen_hero-93QxVM6oBIZOmrSL.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "none"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "fullResolutionWidth": 1676,
+     "fullResolutionHeight": 2160
+    },
+    "zge4yn": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 226,
+      "left": 0,
+      "width": 275,
+      "height": 28
+     },
+     "content": "<p dir=\"auto\" class=\"body\" style=\"color: rgb(255, 255, 255);\"><u><a target=\"\" href=\"mailto:yamilamicaelavolpe@gmail.com\" style=\"text-decoration: none;\">yamilamicaelavolpe@gmail.com</a></u></p>",
+     "desktop": {
+      "top": 104,
+      "left": 927,
+      "width": 281,
+      "height": 28
+     },
+     "settings": {
+      "styles": {
+       "text": "right",
+       "align": "flex-start",
+       "justify": "center",
+       "m-element-margin": "0 0 32px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "initialElementId": "zo3Lph"
+    },
+    "zhc1WN": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 824,
+      "left": 40,
+      "width": 288,
+      "height": 275
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 8px;\"><span style=\"font-family: Inter; font-weight: 400;\"><strong>Antes de intentar cambiar algo, necesitamos comprenderlo. </strong>Soy psicóloga y comunicadora, con más de cinco años de experiencia clínica. Trabajo desde la Terapia Cognitivo Conductual y la psicología basada en evidencia. También soy especialista en Psicología de la Nutrición y tengo formación en Psiconeuroinmunoendocrinología, que amplía mi mirada sobre la salud.</span></p><p dir=\"auto\" class=\"body\" style=\"color: rgb(87, 45, 105); --lineHeightDesktop: 1.3; --fontSizeDesktop: 14px;\"></p>",
+     "desktop": {
+      "top": 693,
+      "left": 760,
+      "width": 405,
+      "height": 170
+     },
+     "settings": {
+      "styles": {
+       "text": "right",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    },
+    "ziXxc4": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 535.728215,
+      "left": 23.532058,
+      "width": 134,
+      "height": 181,
+      "rotation": 17
+     },
+     "desktop": {
+      "top": 131.666159,
+      "left": 818.069897,
+      "width": 351,
+      "height": 473,
+      "rotation": 356,
+      "borderRadius": "0px"
+     },
+     "settings": {
+      "alt": "",
+      "path": "mesa-de-trabajo-22-4xREWn9tOPAYzZV8.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "lightbox"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "imageHoverEffect": "zoom",
+     "fullResolutionWidth": 1097,
+     "fullResolutionHeight": 1544
+    },
+    "zjZKCP": {
+     "rel": "nofollow",
+     "type": "GridImage",
+     "mobile": {
+      "top": 1320,
+      "left": 210.97466,
+      "width": 108,
+      "height": 105,
+      "rotation": 11
+     },
+     "desktop": {
+      "top": 851.600422,
+      "crop": {
+       "top": 50,
+       "left": 50,
+       "scale": 1
+      },
+      "left": 743,
+      "width": 202,
+      "height": 135,
+      "rotation": 8
+     },
+     "settings": {
+      "alt": "",
+      "path": "recurso-7-3x-4HmhapUoLtJ0kDV4.png",
+      "origin": "assets",
+      "styles": {
+       "align": "center",
+       "justify": "center",
+       "m-element-margin": "0 0 16px 0"
+      },
+      "clickAction": "none"
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "fullResolutionWidth": 1123,
+     "fullResolutionHeight": 913
+    },
+    "zn2mp5": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 403,
+      "left": 10,
+      "width": 263,
+      "height": 125
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 16px;\"><span style=\"font-family: Inter; font-weight: 400;\">Después, vamos a mirar de cerca esas situaciones que se repiten: qué pensás, qué sentís, cómo respondés y qué hay detrás de esas respuestas.</span></p>",
+     "desktop": {
+      "top": 269,
+      "left": 412,
+      "width": 194,
+      "height": 140
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    },
+    "zqWWz7": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 64,
+      "left": 0,
+      "width": 328,
+      "height": 146
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(48, 39, 39); --lineHeightMobile: 0.86; --lineHeightDesktop: 0.98; --fontSizeDesktop: 64px; margin-bottom: 8px;\"><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">Tal vez llegaste hasta acá </span><span style=\"text-transform: none; font-family: Crimson Pro Bold Italic; font-weight: 400;\">porque...</span></h1><h1 dir=\"auto\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1; --lineHeightDesktop: 0.89; --fontSizeDesktop: 56px; margin-bottom: 8px;\"></h1>",
+     "desktop": {
+      "top": 91,
+      "left": 334,
+      "width": 571,
+      "height": 152
+     },
+     "settings": {
+      "styles": {
+       "text": "center",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zs892J": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 64,
+      "left": 0,
+      "width": 328,
+      "height": 53
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(87, 45, 105); --lineHeightDesktop: 1.3; --fontSizeDesktop: 72px;\"><span style=\"font-family: Crimson Pro Bold Italic; font-weight: 400;\">Sobre mí</span></h1>",
+     "desktop": {
+      "top": 84,
+      "left": 25,
+      "width": 385,
+      "height": 95
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zu2OcW": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 353,
+      "left": 10,
+      "width": 50,
+      "height": 53
+     },
+     "content": "<h1 dir=\"auto\" style=\"color: rgb(87, 45, 105); --lineHeightDesktop: 1; --fontSizeDesktop: 48px;\"><span style=\"font-family: Crimson Pro Regular; font-weight: 400;\">2.</span></h1>",
+     "desktop": {
+      "top": 260,
+      "left": 368,
+      "width": 76,
+      "height": 53
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     }
+    },
+    "zuCAu8": {
+     "type": "GridTextBox",
+     "mobile": {
+      "top": 133,
+      "left": 0,
+      "width": 275,
+      "height": 327
+     },
+     "content": "<p dir=\"auto\" class=\"body-large\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 8px;\"><span style=\"color: rgb(50, 50, 50); font-family: Inter; font-weight: 400;\">So</span><span style=\"color: rgb(87, 45, 105); font-family: Inter; font-weight: 400;\">y psicóloga, pero antes que nada soy una persona curiosa por entender lo que nos pasa. </span><span style=\"font-family: Inter; font-weight: 400;\">Siempre me interesó aquello que vivimos en silencio; con el tiempo entendí que, muchas personas necesitan ayuda para ordenar lo que sienten y ponerlo en palabras.</span></p><p dir=\"auto\" class=\"body-large\" style=\"color: rgb(87, 45, 105); --lineHeightMobile: 1.3; --lineHeightDesktop: 1.4; --fontSizeMobile: 16px; --fontSizeDesktop: 14px; margin-bottom: 8px;\"><span style=\"font-family: Inter; font-weight: 400;\">Acompaño a personas en distintos momentos de la adultez, en temas como los vínculos, las decisiones, la exigencia y la relación con el cuerpo y la comida.</span></p><p dir=\"auto\" class=\"body\" style=\"color: rgb(48, 39, 39); --lineHeightDesktop: 1.3; --fontSizeDesktop: 14px;\"></p>",
+     "desktop": {
+      "top": 212,
+      "left": 33,
+      "width": 413,
+      "height": 199
+     },
+     "settings": {
+      "styles": {
+       "text": "left",
+       "align": "flex-start",
+       "justify": "flex-start",
+       "m-element-margin": "0 0 16px 0"
+      }
+     },
+     "animation": {
+      "name": "slide",
+      "type": "global"
+     },
+     "borderWidth": 1.5
+    }
+   },
+   "nav": [
+    {
+     "linkType": "Page",
+     "subItems": [],
+     "navItemId": "home",
+     "linkedPageId": "home"
+    },
+    {
+     "rel": "",
+     "href": "/#sobre-mi",
+     "name": "Sobre mí",
+     "target": "_self",
+     "isHidden": false,
+     "linkType": "Link",
+     "subItems": [],
+     "navItemId": "zNTlfP",
+     "innerLinkType": "anchored-section",
+     "innerLinkPageId": "sobre-mi"
+    },
+    {
+     "rel": "",
+     "href": "/#como-trabajo",
+     "name": "Cómo trabajo",
+     "target": "_self",
+     "isHidden": false,
+     "linkType": "Link",
+     "subItems": [],
+     "navItemId": "zW40_s",
+     "innerLinkType": "anchored-section",
+     "innerLinkPageId": "como-trabajo"
+    },
+    {
+     "isHidden": false,
+     "linkType": "Page",
+     "subItems": [],
+     "navItemId": "za54VF",
+     "linkedPageId": "zAVv6K"
+    },
+    {
+     "isHidden": false,
+     "linkType": "Page",
+     "subItems": [],
+     "navItemId": "zpkc-s",
+     "linkedPageId": "ze2Dfs"
+    }
+   ],
+   "currentLocale": "system",
+   "homePageId": "home",
+   "cookieConsentTranslations": {
+    "categoryNecessaryName": "Strictly Necessary Cookies",
+    "categoryNecessaryDescription": "These cookies are essential for the website to function properly.",
+    "categoryPlatformAnalyticsName": "Platform Analytics",
+    "categoryPlatformAnalyticsDescription": "Hostinger uses cookies and similar technologies to analyze how you use this website. This helps improve user experience and Hostinger products. For this purpose, Amplitude service is used to collect usage data that does not directly identify you. Analytics are used only with your consent."
+   },
+   "cookieConsentLocale": "system",
+   "meta": {
+    "version": 202,
+    "template": "dossenbach",
+    "metaTitle": "Psicóloga Yamila Volpe",
+    "buttonSetId": "0",
+    "defaultLocale": "system",
+    "ecommerceType": "zyro",
+    "salesChannelId": "scha_01M36S8B3AEFBYKKN6QK2FHHZE",
+    "ecommerceStoreId": "store_01KXGGK0P1HCHQKVVWH28RX7M4",
+    "typographyStylesId": "kirkwood",
+    "isPrivateModeActive": false,
+    "demoEcommerceStoreId": "store_01GS3QSFZ2J1X0ENETAN6Q80KZ",
+    "shouldAddWWWPrefixToDomain": false
+   },
+   "forms": {
+    "Formulario de contacto": {
+     "token": "TingOMD4TkNtiP2LT3GXcsfvDrUvqM0h"
+    }
+   },
+   "styles": {
+    "h1": {
+     "font-size": "112px",
+     "font-style": "normal",
+     "font-family": "var(--font-primary)",
+     "font-weight": 400,
+     "line-height": "1.2",
+     "m-font-size": "44px",
+     "letter-spacing": "normal",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "h2": {
+     "font-size": "72px",
+     "font-style": "normal",
+     "font-family": "var(--font-primary)",
+     "font-weight": 400,
+     "line-height": "1.2",
+     "m-font-size": "36px",
+     "letter-spacing": "normal",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "h3": {
+     "font-size": "48px",
+     "font-style": "normal",
+     "font-family": "var(--font-primary)",
+     "font-weight": 400,
+     "line-height": "1.2",
+     "m-font-size": "32px",
+     "letter-spacing": "normal",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "h4": {
+     "font-size": "32px",
+     "font-style": "normal",
+     "font-family": "var(--font-primary)",
+     "font-weight": 400,
+     "line-height": "1.2",
+     "m-font-size": "28px",
+     "letter-spacing": "normal",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "h5": {
+     "font-size": "24px",
+     "font-style": "normal",
+     "font-family": "var(--font-primary)",
+     "font-weight": 400,
+     "line-height": "1.2",
+     "m-font-size": "24px",
+     "letter-spacing": "normal",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "h6": {
+     "font-size": "20px",
+     "font-style": "normal",
+     "font-family": "var(--font-primary)",
+     "font-weight": 400,
+     "line-height": "1.2",
+     "m-font-size": "20px",
+     "letter-spacing": "normal",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "body": {
+     "font-size": "16px",
+     "font-style": "normal",
+     "font-family": "var(--font-secondary)",
+     "font-weight": 500,
+     "line-height": "1.72",
+     "m-font-size": "16px",
+     "letter-spacing": "0.01em",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "font": {
+     "primary": "'Poppins', sans-serif",
+     "secondary": "'Poppins', sans-serif"
+    },
+    "nav-link": {
+     "color": "rgb(26, 26, 26)",
+     "font-size": "16px",
+     "font-style": "normal",
+     "font-family": "var(--font-secondary)",
+     "font-weight": 600,
+     "line-height": "1.72",
+     "m-font-size": "16px",
+     "letter-spacing": "normal",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "body-large": {
+     "font-size": "18px",
+     "font-style": "normal",
+     "font-family": "var(--font-secondary)",
+     "font-weight": 500,
+     "line-height": "1.72",
+     "m-font-size": "18px",
+     "letter-spacing": "0.01em",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "body-small": {
+     "font-size": "14px",
+     "font-style": "normal",
+     "font-family": "var(--font-secondary)",
+     "font-weight": 500,
+     "line-height": "1.72",
+     "m-font-size": "14px",
+     "letter-spacing": "0.01em",
+     "text-transform": "none",
+     "text-decoration": "none"
+    },
+    "grid-button-primary": {
+     "font-size": "14px",
+     "padding-x": "40px",
+     "padding-y": "12px",
+     "font-color": "rgb(255, 255, 255)",
+     "font-style": "normal",
+     "border-null": "",
+     "font-family": "var(--font-secondary)",
+     "font-weight": 700,
+     "line-height": "1.72",
+     "m-font-size": "14px",
+     "m-padding-x": "36px",
+     "m-padding-y": "14px",
+     "box-shadow-x": "0px",
+     "box-shadow-y": "0px",
+     "border-radius": 999,
+     "letter-spacing": "0.01em",
+     "text-transform": "none",
+     "box-shadow-blur": "0px",
+     "box-shadow-null": "",
+     "text-decoration": "none",
+     "background-color": "rgb(0, 0, 0)",
+     "box-shadow-color": "rgba(0, 0, 0, 0)",
+     "border-null-hover": "",
+     "box-shadow-spread": "0px",
+     "box-shadow-x-hover": "0px",
+     "box-shadow-y-hover": "0px",
+     "transition-duration": "0.2s",
+     "background-color-null": "rgba(0, 0, 0, 0)",
+     "box-shadow-blur-hover": "0px",
+     "box-shadow-null-hover": "",
+     "background-color-hover": "rgb(29, 30, 32)",
+     "box-shadow-color-hover": "0px",
+     "box-shadow-spread-hover": "0px",
+     "transition-timing-function": "ease",
+     "background-color-null-hover": ""
+    },
+    "grid-button-secondary": {
+     "font-size": "14px",
+     "padding-x": "40px",
+     "padding-y": "12px",
+     "font-color": "rgb(0, 0, 0)",
+     "font-style": "normal",
+     "border-null": "",
+     "font-family": "var(--font-secondary)",
+     "font-weight": 700,
+     "line-height": "1.72",
+     "m-font-size": "14px",
+     "m-padding-x": "36px",
+     "m-padding-y": "13px",
+     "box-shadow-x": "0px",
+     "box-shadow-y": "0px",
+     "border-radius": 999,
+     "letter-spacing": "0.01em",
+     "text-transform": "none",
+     "box-shadow-blur": "0px",
+     "box-shadow-null": "",
+     "text-decoration": "none",
+     "background-color": "white",
+     "box-shadow-color": "rgba(0, 0, 0, 0)",
+     "border-null-hover": "",
+     "box-shadow-spread": "0px",
+     "box-shadow-x-hover": "0px",
+     "box-shadow-y-hover": "0px",
+     "transition-duration": "0.2s",
+     "background-color-null": "rgba(0, 0, 0, 0)",
+     "box-shadow-blur-hover": "0px",
+     "box-shadow-null-hover": "",
+     "background-color-hover": "rgb(240, 240, 240)",
+     "box-shadow-color-hover": "0px",
+     "box-shadow-spread-hover": "0px",
+     "transition-timing-function": "ease",
+     "background-color-null-hover": ""
+    }
+   },
+   "domain": "yamilavolpepsico.com",
+   "siteId": "ikNzv8EcjYeqo3H4",
+   "ecommerceShoppingCart": {
+    "lang": "en",
+    "translations": {
+     "back": "Back",
+     "book": "Book",
+     "done": "Done",
+     "free": "Free",
+     "from": "From",
+     "name": "Name",
+     "close": "Close",
+     "email": "Email",
+     "gotIt": "Got it",
+     "amount": "Amount",
+     "cancel": "Cancel",
+     "review": "Review",
+     "sortBy": "Sort by",
+     "submit": "Submit",
+     "bookNow": "Book now",
+     "confirm": "Confirm",
+     "default": "Default",
+     "inStock": "in stock",
+     "product": "product",
+     "soldOut": "Sold out",
+     "addToBag": "Add to bag",
+     "browseBy": "Browse by",
+     "checkout": "Checkout",
+     "continue": "Continue",
+     "download": "Download",
+     "duration": "Duration",
+     "goToPage": "Go to page",
+     "location": "Location",
+     "nextPage": "Next page",
+     "priceHTL": "Price (high to low)",
+     "priceLTH": "Price (low to high)",
+     "products": "products",
+     "showLess": "Show less",
+     "showMore": "Show more",
+     "subtotal": "Subtotal",
+     "thankYou": "Thank you!",
+     "viewMore": "View more",
+     "anonymous": "Anonymous",
+     "hourShort": "h",
+     "selectDay": "Select a Day",
+     "formerTime": "Former time",
+     "mostRecent": "Most recent",
+     "outOfStock": "Out of stock",
+     "selectTime": "Select time",
+     "allProducts": "All products",
+     "clearFilter": "Clear",
+     "description": "Description",
+     "liveMeeting": "In person",
+     "minuteShort": "min",
+     "moreDetails": "More Details",
+     "shoppingBag": "Shopping bag",
+     "previousPage": "Previous page",
+     "reviewButton": "Leave review",
+     "reviewsTitle": "Reviews",
+     "reviewsPlural": "reviews",
+     "textIsTooLong": "Text is too long",
+     "chatOnWhatsApp": "Chat on WhatsApp",
+     "reviewSingular": "review",
+     "secureCheckout": "Secure checkout",
+     "textIsRequired": "Text is required",
+     "youMayAlsoLike": "You may also like",
+     "expressCheckout": "Express Checkout",
+     "rescheduleFailed": "Reschedule failed",
+     "rescheduleReason": "Reason for rescheduling",
+     "shoppingBagEmpty": "Shopping bag is empty",
+     "rescheduleDetails": "Details",
+     "reviewsEmptyTitle": "Be the first to review",
+     "selectDateAndTime": "Select date & time",
+     "cancellationFailed": "Cancellation failed",
+     "cancellationReason": "Reason for cancellation",
+     "cancellationDetails": "Details",
+     "rescheduleConfirmed": "Reschedule confirmed",
+     "searchNoResultsText": "No results found",
+     "selectAvailableTime": "Select available time",
+     "mandatoryFieldsError": "Please fill in all mandatory fields.",
+     "noTimeSlotsAvailable": "No time slots available for this day",
+     "cancellationConfirmed": "Cancellation confirmed",
+     "onlineStoreNoProducts": "No publicly visible products",
+     "searchPlaceholderText": "Search products",
+     "checkoutModalPhoneCall": "Phone call",
+     "selectDateAndTimeError": "You need to select a date and a time.",
+     "checkoutModalOutOfStock": "Not enough stock for one or more items in your cart",
+     "productReviewModalError": "Could not submit the review. Please try again later.",
+     "productReviewModalTitle": "Review this product",
+     "rescheduleFailedMessage": "We were unable to reschedule your appointment. The appointment may have already been cancelled or is no longer eligible for rescheduling.",
+     "cancellationRefundPolicy": "Refund Policy",
+     "checkoutModalTryOrChoose": "Please try again later or choose a different item.",
+     "appointmentCantBeCanceled": "This appointment can't be canceled",
+     "cancellationFailedMessage": "We were unable to cancel your appointment. The appointment may have already been cancelled or is no longer eligible for cancellation.",
+     "onlineStoreNoAppointments": "No publicly visible appointments",
+     "outdatedCartItemModalText": "Some items in your cart have been modified by the seller. Please review your cart before checkout.",
+     "cancellationReasonRequired": "Reason for cancellation is required",
+     "checkoutModalCustomMeeting": "Custom location",
+     "checkoutModalOnlineMeeting": "Online meeting",
+     "checkoutModalOrderReceived": "Your order has been received.",
+     "checkoutModalPleaseContact": "Please contact us to complete your purchase.",
+     "outdatedCartItemModalTitle": "Cart items have been updated",
+     "productReviewModalAddEmail": "Please add your email",
+     "productReviewModalReceived": "We received your review. It will be published as soon as we verify it.",
+     "productReviewModalThankYou": "Thank you!",
+     "rescheduleConfirmedMessage": "Your appointment has been rescheduled to the time below.",
+     "checkoutModalThanksForOrder": "Thank you for your order",
+     "appointmentCantBeRescheduled": "This appointment can't be rescheduled",
+     "cancellationConfirmedMessage": "The meeting below has been canceled.",
+     "checkoutModalDisabledPreview": "Checkout is disabled in preview mode",
+     "shippingCalculatedAtCheckout": "Shipping calculated at checkout",
+     "whatsAppProductMessagePrefix": "Hi! I'm interested in purchasing",
+     "checkoutModalCantAcceptOrders": "We can't accept online orders right now",
+     "checkoutModalDonationReceived": "Your donation has been received.",
+     "productReviewModalNameTooLong": "Name cannot be longer than 50 characters",
+     "checkoutModalThanksForDonation": "Thank you for your donation",
+     "productReviewModalEmailTooLong": "Email cannot be longer than 254 characters",
+     "productReviewModalRatingTooLow": "Rating cannot be lower than 1",
+     "checkoutModalBookingUnavailable": "Appointment time is not available",
+     "productReviewModalRatingTooHigh": "Rating cannot be higher than 5",
+     "productReviewModalReviewTooLong": "Review cannot be longer than 700 characters",
+     "appointmentCantBeCanceledMessage": "The appointment may have already been cancelled or is no longer eligible for cancellation.",
+     "checkoutModalChooseDifferentTime": "Please try again later or choose a different appointment time",
+     "checkoutModalDigitalProductEmail": "Check your email to download the digital product. Note that the email is sent when payment is completed.",
+     "cancellationRefundDisclaimerAfter": "for more information.",
+     "productReviewModalEnterValidEmail": "Please enter a valid email address",
+     "productReviewModalPleaseAddRating": "Please add your rating",
+     "cancellationRefundDisclaimerBefore": "If refund is applicable or not, check",
+     "cancellationRefundDisclaimerMiddle": "and contact",
+     "appointmentCantBeRescheduledMessage": "The appointment may have already been cancelled or is no longer eligible for reschedule.",
+     "checkoutModalBookingConfirmationEmail": "You'll receive an email confirming your booking shortly",
+     "checkoutModalBookingConfirmationEmailManualPayment": "You'll receive a confirmation email once your booking is approved."
+    }
+   },
+   "blogCategories": {
+    "zDVaOd": {
+     "name": "Anxiety"
+    },
+    "zjmMeI": {
+     "name": "Relationships"
+    }
+   },
+   "hasBlogPosts": false,
+   "languageSwitcherLanguages": [],
+   "currentPageId": "home",
+   "languageKeys": [
+    "system"
+   ],
+   "isDynamicProductPageEnabled": true,
+   "buildDate": "1796097644933"
+  }
+ },
+ "Integrations.BaeqlBvU.js": {
+  "siteMeta": {
+   "version": 202,
+   "template": "dossenbach",
+   "metaTitle": "Psicóloga Yamila Volpe",
+   "buttonSetId": "0",
+   "defaultLocale": "system",
+   "ecommerceType": "zyro",
+   "salesChannelId": "scha_01M36S8B3AEFBYKKN6QK2FHHZE",
+   "ecommerceStoreId": "store_01KXGGK0P1HCHQKVVWH28RX7M4",
+   "typographyStylesId": "kirkwood",
+   "isPrivateModeActive": false,
+   "demoEcommerceStoreId": "store_01GS3QSFZ2J1X0ENETAN6Q80KZ",
+   "shouldAddWWWPrefixToDomain": false
+  }
+ }
+}
