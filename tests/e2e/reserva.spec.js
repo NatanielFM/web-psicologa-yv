@@ -156,3 +156,13 @@ test('se maneja con teclado: Escape cierra y el foco vuelve al botón', async ({
   await expect(dialogo).toBeHidden();
   await expect(boton).toBeFocused();
 });
+
+test('si el sistema de turnos no responde, ofrece escribir por WhatsApp', async ({ page }) => {
+  await page.route('**/api/**', (route) => route.fulfill({ status: 503, contentType: 'application/json', body: JSON.stringify({ error: 'sin_base', mensaje: 'El sistema de turnos no está disponible en este momento. Probá de nuevo en unos minutos o escribime por WhatsApp.' }) }));
+  await page.goto('/');
+  await page.locator('.hero__cta').getByRole('link', { name: 'Agendar sesión' }).click();
+  const dialogo = page.getByRole('dialog');
+  await expect(dialogo.getByRole('alert')).toContainText('no está disponible');
+  await expect(dialogo.getByRole('link', { name: /Escribirme por WhatsApp/ })).toHaveAttribute('href', /^https:\/\/wa\.me\/\d+\?text=/);
+  await expect(dialogo.getByRole('button', { name: 'Probar de nuevo' })).toBeVisible();
+});

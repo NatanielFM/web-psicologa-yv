@@ -13,3 +13,11 @@ RewriteRule ^ - [R=404,L]
 <FilesMatch "^\.">
   Require all denied
 </FilesMatch>
+
+# Cabeceras de seguridad del sitio (el panel suma CSP propia en admin/.htaccess).
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>

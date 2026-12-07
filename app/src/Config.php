@@ -25,6 +25,8 @@ final class Config
       if ($c['entorno'] === 'produccion') {
         ini_set('display_errors', '0');
         ini_set('log_errors', '1');
+        // Mejor no arrancar que arrancar con un secreto débil.
+        if (strlen((string) ($c['app_secret'] ?? '')) < 32) throw new \RuntimeException('config.php: app_secret tiene que tener al menos 32 caracteres');
       }
       self::$valores = $c;
     }

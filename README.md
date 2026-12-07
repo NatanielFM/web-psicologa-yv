@@ -4,6 +4,15 @@ Sitio de [yamilavolpepsico.com](https://yamilavolpepsico.com/) en **HTML + CSS +
 
 El resultado de la verificación visual del clon está en [INFORME-CLONADO.md](INFORME-CLONADO.md).
 
+## Arquitectura
+
+- **Sitio**: HTML + CSS + JS sin build en `public/` (en Hostinger, `public_html`). La ventana de reserva es `public/js/reserva.js`; el panel, `public/admin/`.
+- **Backend**: PHP 8.3 sin framework ni Composer en `app/` (fuera de la raíz web). `public/index.php` es la única puerta a PHP y solo atiende `/api/*`.
+- **Base**: MySQL/MariaDB con PDO y consultas preparadas. Todo en UTC; se muestra en hora argentina.
+- **Turnos sin superposiciones**: cada reserva o movimiento corre en una transacción que bloquea la fila única de `agenda_lock`, vence los pendientes con el plazo cumplido y verifica contra la disponibilidad antes de escribir; un índice único sobre la columna generada `slot_activo` es la segunda barrera.
+- **Disponibilidad calculada**: semana tipo − bloqueos − turnos que ocupan (confirmados y pendientes con el plazo vigente, evaluado en cada consulta, sin depender del cron).
+- **Cobro y avisos detrás de interfaces**: `MetodoPago` (hoy `TransferenciaManual`) y `Notificador` (hoy `WhatsAppEnlace`; `EmailNotificador` listo y desactivado).
+
 ## Cómo levantarlo en local
 
 Hace falta **PHP 8.3** (con `pdo_mysql`, `mbstring`, `openssl`) y **MySQL 8** instalado (no hace falta que tenga servicio: se usa una instancia propia en el puerto 3307).
@@ -144,7 +153,78 @@ Cada foto es un `<picture>`:
 - `<img>` de respaldo con el archivo original en máxima resolución, para navegadores sin AVIF.
 - El lightbox muestra siempre el original en máxima resolución.
 
+## Configuración (`config.php`)
+
+Un solo archivo, **fuera de `public_html`** y fuera del repositorio. La plantilla documentada es [config.example.php](config.example.php):
+
+| Clave | Qué es |
+|---|---|
+| `entorno` | `produccion` en Hostinger: oculta errores, cookie `Secure` y exige un `app_secret` de 32+ caracteres |
+| `public_url` | `https://yamilavolpepsico.com` |
+| `db` | Host (en Hostinger suele ser `localhost`), puerto 3306, nombre, usuario y contraseña de la base |
+| `admin_password_hash` | Hash de la contraseña del panel: `php app/scripts/hash-password.php` |
+| `app_secret` | Texto aleatorio largo: `php -r "echo bin2hex(random_bytes(32));"` |
+| `sesiones_dir` | Vacío = carpeta `sesiones` al lado de `config.php` |
+| `email` | Desactivado (`enabled => false`). Ver "Emails" |
+
+Los valores del negocio (horarios, duración, precios, alias, CVU, plazo, dirección, enlace de la videollamada, WhatsApp) **no** van acá: se cargan desde el panel (Horarios y Ajustes) y viven en la base.
+
+## Despliegue en Hostinger (plan Single)
+
+El plan Single permite **un solo sitio web** y hoy lo ocupa el sitio del Creador con IA. Por eso no hay entorno de prueba en Hostinger: todo se prueba en local y el lanzamiento **reemplaza** el sitio del Creador. Mientras ese sitio exista, hPanel no muestra Archivos, Bases de datos, PHP ni Cron: aparecen recién cuando el sitio pasa a ser PHP/HTML.
+
+Datos de la cuenta (relevados el 7/12/2026): plan Single Web Hosting (vence el 3/7/2027); el dominio `yamilavolpepsico.com` está registrado en **otro proveedor**, pero usa los **nameservers de Hostinger**, así que el DNS se maneja desde hPanel y el dominio no se pierde al cambiar el sitio. El correo ya apunta a Hostinger (MX). Si se entra como **colaborador**, algunas acciones (eliminar el sitio, comprar) pueden requerir a la titular de la cuenta.
+
+### 0. Antes del día del lanzamiento (sin tocar Hostinger)
+
+1. Que la profesional apruebe cómo queda (ver "Mostrar el sitio antes de lanzar" más abajo) y el texto de `/privacidad`.
+2. Todo en verde en local: `php tools/phpunit.phar` y `npm run e2e`.
+3. Preguntar al chat de soporte de Hostinger (sin cambiar nada) si el plan Single tiene **SSH**, **cron jobs** y cuántas **bases MySQL** permite, y qué versiones de PHP ofrece. Esto no bloquea: el método del zip funciona sin SSH y el sistema funciona sin cron.
+4. Armar el paquete: `.\dev\empaquetar.ps1` → `dist\yv-deploy.zip` (contiene `public_html/`, `app/` e `instalacion.sql`; nunca `config.php`).
+5. Preparar en un archivo local (que **no** se sube al repo) el `config.php` de producción: `entorno` = `produccion`, `public_url`, `app_secret` nuevo y el `admin_password_hash` de una contraseña **nueva** (no la de local). Los datos de la base se completan en el paso 4 de abajo.
+6. Tener a mano lo que va a cargar la profesional en el panel: su semana tipo, precios, alias, CVU y titular, dirección del consultorio, enlace de la videollamada y su WhatsApp.
+
+### 1 a 9. Día del lanzamiento
+
+Elegir un horario de poco movimiento. Entre el paso 1 y el 6 el dominio no muestra el sitio (unos 30 a 60 minutos).
+
+1. **Eliminar el sitio del Creador.** hPanel → Sitios web → `yamilavolpepsico.com` → menú (⋮) → eliminar sitio. Antes de confirmar, leer qué dice hPanel sobre el dominio: tiene que quedar en la cuenta (los nameservers son de Hostinger). El contenido del Creador ya está copiado en este repositorio; no hay vuelta atrás en el Creador.
+2. **Crear el sitio PHP/HTML con el mismo dominio.** Sitios web → Agregar sitio web → sitio vacío / PHP-HTML (sin WordPress ni Creador) → usar el dominio existente `yamilavolpepsico.com`.
+3. **PHP.** En el panel del sitio nuevo → Avanzado → Configuración de PHP: elegir **8.3** y verificar que estén activas las extensiones `pdo_mysql`, `mbstring` y `openssl` (suelen estarlo).
+4. **Base de datos.** Bases de datos → Administración → crear base y usuario (contraseña fuerte, generada). Anotar nombre (con el prefijo `u123456789_`), usuario y host (normalmente `localhost`). Completar la sección `db` del `config.php` de producción.
+5. **Subir el código.** Archivos → Administrador de archivos → entrar a `domains/yamilavolpepsico.com/` (la carpeta que **contiene** a `public_html`):
+   1. Borrar lo que Hostinger haya puesto en `public_html` (por ejemplo `default.php` o `index.php`).
+   2. Subir `yv-deploy.zip` acá y extraerlo: tiene que quedar `domains/yamilavolpepsico.com/public_html/…` y `domains/yamilavolpepsico.com/app/…`. Si el extractor crea una carpeta intermedia, mover su contenido un nivel arriba.
+   3. Subir `config.php` a `domains/yamilavolpepsico.com/config.php` (al lado de `app/`, **no** dentro de `public_html`).
+   4. Borrar el zip del servidor.
+6. **Crear las tablas** (una sola vez). Sin SSH: Bases de datos → phpMyAdmin → elegir la base → Importar → `instalacion.sql` (está en `domains/yamilavolpepsico.com/`; después borrarlo del servidor). Con SSH: `php ~/domains/yamilavolpepsico.com/app/scripts/migrar.php`. Abrir `https://yamilavolpepsico.com/api/salud`: tiene que decir `"ok":true`.
+7. **HTTPS.** Seguridad → SSL: el certificado gratuito suele instalarse solo en minutos; activar **Forzar HTTPS**.
+8. **Cron.** Avanzado → Cron Jobs → personalizado, cada 15 minutos: `/usr/bin/php /home/<usuario>/domains/yamilavolpepsico.com/app/scripts/vencer.php` (hPanel muestra la ruta real de la carpeta).
+9. **Cargar la información real y verificar.**
+   1. La profesional entra a `https://yamilavolpepsico.com/admin` con la contraseña nueva y completa **Ajustes** (precios, alias, CVU, titular, dirección, enlace, WhatsApp) y **Horarios** (semana tipo). Sin horarios cargados, la reserva dice que no hay lugar.
+   2. Desde una computadora: `node dev/verificar-produccion.mjs https://yamilavolpepsico.com` → tiene que terminar en "Todo OK" (páginas, API, archivos protegidos, cabeceras, `noindex`, https).
+   3. Hacer una reserva de prueba presencial desde el celular, verla en el panel y **eliminarla** (Eliminar definitivamente). Probar arrastrar un turno con el dedo en el celular.
+
+### Si algo sale mal
+
+- **La API responde "mantenimiento"**: faltan migraciones (paso 6).
+- **Error 500 o "no disponible"**: revisar `config.php` (ruta, datos de la base, `app_secret` de 32+ caracteres) y el registro de errores (Avanzado → registros / `error_log`).
+- **Volver atrás sin el sistema de turnos**: el sitio público funciona solo con los archivos de `public_html` (es HTML); si la base o PHP fallan, los botones de reservar muestran un mensaje amable con el WhatsApp. Lo que no se puede recuperar es el sitio del Creador eliminado.
+
+### Actualizaciones posteriores
+
+Volver a correr `.\dev\empaquetar.ps1`, subir el zip y extraerlo encima (pisa `public_html/` y `app/`; `config.php` y `sesiones/` no están en el zip y no se tocan). Si la actualización trae migraciones nuevas, aplicarlas con `migrar.php` (SSH o un cron puntual) o importando solo los archivos nuevos de `app/migrations/` en phpMyAdmin **y** registrando su versión en `schema_migraciones`; mientras tanto la API muestra "mantenimiento" en vez de guardar mal. Con SSH se puede automatizar con `git pull` desde el repositorio.
+
+### Mostrar el sitio antes de lanzar
+
+Como el plan permite un solo sitio, la vista previa no puede vivir en Hostinger sin borrar el del Creador. Opciones:
+
+- **En vivo desde esta computadora**: levantar el entorno local (`.\dev\mysql.ps1` + `php -S localhost:8080 -t public dev/router.php`) y mostrarlo compartiendo pantalla, con los datos de ejemplo del seed.
+- **Desde su celular**: exponer temporalmente el servidor local con un túnel (por ejemplo, `cloudflared tunnel --url http://localhost:8080`) y pasarle el enlace mientras dura la prueba. Usar solo datos de ejemplo y cortarlo al terminar.
+
 ## Pendientes (TODO)
+
+Guía para la profesional: [docs/GUIA-PANEL.md](docs/GUIA-PANEL.md). Lo que quedó fuera de la v0.1 y las mejoras sugeridas: [docs/PENDIENTES.md](docs/PENDIENTES.md).
 
 1. **Backend del formulario** (`public/escribime/index.html` y `public/js/main.js`, búsqueda `TODO`): hoy valida en el navegador los campos obligatorios y el formato del mail, con los mismos mensajes que el original, pero **no envía nada**. Antes lo procesaba Hostinger.
 2. **Política de privacidad** (`/privacidad`): es un **borrador** marcado como tal y con `noindex`. Cuando la profesional (o su abogado/a) lo apruebe, sacar el aviso de borrador y el `<meta name="robots" content="noindex">`.
@@ -169,6 +249,6 @@ npm run check
 - `compare`: capturas de página completa del original y del clon en 1440/1280/1024/768/390/360 px y diff de píxeles por sección (`reference/diff/`).
 - `states`: compara estados interactivos (menú mobile, hovers, acordeones, lightbox, modal, errores del formulario).
 - `v01-*.js` (v0.1): `v01-shoot.js antes|despues` (capturas en `reference/v0.1/`), `v01-regresion.js` (diff sección por sección), `v01-pasos.js` (medidas de "Cómo trabajo"), `v01-testimonios.js` (testimonios HTML vs. las imágenes originales del commit inicial), `v01-notas.js` (geometría de las notas).
-- `check`: pruebas funcionales del clon (navegación, anclas, menú, carrusel, botones sin acción, formulario sin envío, consola sin errores, sin 404 y sin pedidos a otros dominios).
+- `check`: pruebas funcionales del clon (navegación, anclas, menú, carrusel, formulario sin envío, consola sin errores, sin 404). **Desactualizado** desde los cambios de v0.1 (falla también antes del sistema de turnos); lo funcional del sitio nuevo lo cubren los tests e2e de `tests/e2e`.
 
 Los scripts abren Chrome visible en el segundo monitor (`tools/lib.js`, `--window-position=-1920,0`). Si cambia la disposición de monitores, ajustá esa línea. Contra el original solo leen: los pedidos que no son GET se bloquean.

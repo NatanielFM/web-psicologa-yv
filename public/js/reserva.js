@@ -85,6 +85,7 @@
   var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   var GUARDADO = 'yv-ultimo-turno';
   var WA = 'https://wa.me/';
+  var WHATSAPP_RESPALDO = '543764882213'; // el mismo del sitio, para ofrecerlo aunque la API no responda
 
   var openers = document.querySelectorAll('[data-booking], [data-action="agendar"]');
   if (!openers.length || !window.fetch || typeof HTMLDialogElement !== 'function') return; // sin JS moderno: el botón sigue siendo un enlace a #agendar
@@ -245,9 +246,9 @@
   }
 
   function botonWhatsApp(texto, etiqueta, variante) {
-    var numero = s.config && s.config.whatsapp;
+    var numero = (s.config && s.config.whatsapp) || WHATSAPP_RESPALDO;
     if (!numero) return '';
-    return '<a class="cta cta--' + (variante || 'primary') + '" href="' + WA + numero + '?text=' + encodeURIComponent(texto) + '" target="_blank" rel="noopener">' +
+    return '<a class="cta cta--' + (variante || 'primary') + '" href="' + WA + encodeURIComponent(numero) + '?text=' + encodeURIComponent(texto) + '" target="_blank" rel="noopener">' +
       ICO.wa + esc(etiqueta) + '<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>';
   }
 

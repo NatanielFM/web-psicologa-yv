@@ -12,4 +12,5 @@ $pdo = Yv\Db::pdo();
 $ahora = Yv\Tiempo::ahora();
 $vencidos = Yv\Turnos::vencerPendientes($pdo, $ahora);
 $pdo->prepare('DELETE FROM login_intentos WHERE creado_en < ?')->execute([Yv\Tiempo::aDb($ahora->modify('-1 day'))]);
-echo Yv\Tiempo::iso($ahora) . " · turnos vencidos: $vencidos" . PHP_EOL;
+$sesiones = Yv\Auth::limpiarSesiones();
+echo Yv\Tiempo::iso($ahora) . " · turnos vencidos: $vencidos · sesiones viejas borradas: $sesiones" . PHP_EOL;

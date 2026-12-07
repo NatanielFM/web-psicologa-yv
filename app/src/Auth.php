@@ -22,7 +22,7 @@ final class Auth
   {
     if (session_status() === PHP_SESSION_ACTIVE) return;
     $c = Config::get();
-    $dir = $c['sesiones_dir'] ?: dirname(getenv('YV_CONFIG') ?: dirname(__DIR__, 2) . '/config.php') . '/sesiones';
+    $dir = self::dirSesiones();
     if (!is_dir($dir)) mkdir($dir, 0700, true);
     session_save_path($dir);
     session_name('yv_admin');
@@ -37,6 +37,23 @@ final class Auth
       'samesite' => 'Strict',
     ]);
     session_start();
+  }
+
+  /** Borra archivos de sesión vencidos (por si el hosting tiene apagada la limpieza automática de PHP). */
+  public static function limpiarSesiones(): int
+  {
+    $dir = self::dirSesiones();
+    $borrados = 0;
+    foreach (glob($dir . '/sess_*') ?: [] as $archivo) {
+      if (filemtime($archivo) < time() - self::DURACION_S && @unlink($archivo)) $borrados++;
+    }
+    return $borrados;
+  }
+
+  /** Fuera de public_html: config `sesiones_dir` o una carpeta "sesiones" junto a config.php. */
+  private static function dirSesiones(): string
+  {
+    return Config::get()['sesiones_dir'] ?: dirname(getenv('YV_CONFIG') ?: dirname(__DIR__, 2) . '/config.php') . '/sesiones';
   }
 
   public static function autenticada(): bool
