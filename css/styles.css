@@ -597,13 +597,14 @@ button { font: inherit; border: 0; background: none; cursor: pointer; }
 }
 
 /* ==========================================================================
-   Testimonios (carrusel de imágenes)
+   Testimonios (carrusel)
    ========================================================================== */
 .slideshow {
+  container-type: size; /* los testimonios se miden contra el carrusel (cqw/cqh) */
   position: relative;
   z-index: 1;
   width: 100%;
-  min-height: 471px;
+  height: 471px; /* height, no min-height: con min-height Chrome resuelve 100cqh a 0 (los hijos son absolutos, mismo alto) */
   overflow: hidden;
   overflow-anchor: none;
 }
@@ -617,6 +618,29 @@ button { font: inherit; border: 0; background: none; cursor: pointer; }
   transform: scale(1.01);
 }
 .slideshow__slide[hidden] { display: none; }
+/* v0.1: cada testimonio es texto sobre un lienzo de 3840×1600 (el tamaño de las imágenes que
+   reemplaza) escalado como object-fit: cover, así se ve igual que la imagen en cualquier ancho.
+   --u = 1px del lienzo; --x/--y/--ya = posición del texto y del autor en px del lienzo. */
+.testimonio {
+  --u: max(100cqw / 3840, 100cqh / 1600);
+  --ox: calc((100cqw - 3840 * var(--u)) / 2);
+  --oy: calc((100cqh - 1600 * var(--u)) / 2);
+  --y: 566.5;
+  color: rgb(47, 35, 33); /* el de las imágenes, apenas distinto de --c-texto */
+  background: var(--bg);
+  font-family: var(--f-serif);
+  white-space: nowrap;
+}
+.testimonio--violeta { --bg: rgb(244, 234, 255); }
+.testimonio--celeste { --bg: rgb(208, 232, 248); }
+.testimonio--1 { --x: 1123.5; --xa: 1126; --ya: 948; }
+.testimonio--2 { --x: 1145.5; --xa: 1150; --ya: 948; }
+.testimonio--3 { --x: 1287; --xa: 1290; --ya: 800; }
+.testimonio--4 { --x: 1194.5; --xa: 1194; --ya: 875; }
+.testimonio__cita, .testimonio__autor { position: absolute; letter-spacing: -0.005em; }
+.testimonio__cita { left: calc(var(--ox) + var(--x) * var(--u)); top: calc(var(--oy) + var(--y) * var(--u)); font-size: calc(64 * var(--u)); line-height: calc(77 * var(--u)); }
+.testimonio__cita p { text-indent: calc(-24 * var(--u)); } /* comilla de apertura colgada */
+.testimonio__autor { left: calc(var(--ox) + var(--xa) * var(--u)); top: calc(var(--oy) + var(--ya) * var(--u)); font-size: calc(43.5 * var(--u)); line-height: calc(51 * var(--u)); }
 .slideshow__slide.is-entering, .slideshow__slide.is-leaving { transition: translate 0.6s; }
 .slideshow__nav {
   position: absolute;
@@ -941,7 +965,7 @@ textarea.form__input { height: auto; min-height: 96px; resize: none; overflow: a
   .btn { padding: 0; }
   .form .btn { padding: 14px 36px; }
 
-  .slideshow { min-height: 300px; }
+  .slideshow { height: 300px; }
   .slideshow__nav { padding: 28px; }
 
   .lightbox__img { max-width: 100%; }

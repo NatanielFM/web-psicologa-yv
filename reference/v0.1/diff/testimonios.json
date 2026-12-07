@@ -1,0 +1,123 @@
+{
+  "1-nativo": {
+    "px": 35534,
+    "pct": 0.578,
+    "tintaFueraPct": 2.81,
+    "lineas": [
+      "t0 b0 l1 r1",
+      "t1 b0 l0 r2",
+      "t1 b0 l0 r0",
+      "t0 b0 l0 r2",
+      "t0 b0 l0 r1",
+      "t0 b-1 l0 r0"
+    ],
+    "lineasOrig": 6,
+    "lineasNuevo": 6,
+    "tinta": "47,35,33 | 47,35,35 | 49,34,33  vs  47,35,33 | 60,49,48 | 49,38,36"
+  },
+  "2-nativo": {
+    "px": 40688,
+    "pct": 0.662,
+    "tintaFueraPct": 4,
+    "lineas": [
+      "t0 b0 l1 r2",
+      "t1 b0 l0 r-1",
+      "t1 b0 l0 r2",
+      "t0 b0 l0 r2",
+      "t0 b0 l1 r1",
+      "t-1 b-2 l1 r1"
+    ],
+    "lineasOrig": 6,
+    "lineasNuevo": 6,
+    "tinta": "49,34,33 | 47,35,35 | 47,35,33  vs  47,35,33 | 58,48,48 | 48,38,36"
+  },
+  "3-nativo": {
+    "px": 15535,
+    "pct": 0.253,
+    "tintaFueraPct": 1.91,
+    "lineas": [
+      "t0 b0 l0 r0",
+      "t0 b0 l0 r3",
+      "t0 b0 l0 r0",
+      "t0 b-1 l0 r0"
+    ],
+    "lineasOrig": 4,
+    "lineasNuevo": 4,
+    "tinta": "47,35,33 | 47,35,35 | 49,34,33  vs  47,35,33 | 60,49,48 | 49,38,36"
+  },
+  "4-nativo": {
+    "px": 28139,
+    "pct": 0.458,
+    "tintaFueraPct": 1.59,
+    "lineas": [
+      "t1 b0 l1 r1",
+      "t1 b0 l0 r-3",
+      "t0 b0 l0 r2",
+      "t0 b0 l0 r0",
+      "t0 b-1 l0 r0"
+    ],
+    "lineasOrig": 5,
+    "lineasNuevo": 5,
+    "tinta": "49,34,33 | 47,35,35 | 47,35,33  vs  47,35,33 | 58,48,48 | 48,38,36"
+  },
+  "1-1440": {
+    "px": 14839,
+    "pct": 2.183,
+    "tintaFueraPct": 1.59
+  },
+  "2-1440": {
+    "px": 14584,
+    "pct": 2.146,
+    "tintaFueraPct": 1.53
+  },
+  "3-1440": {
+    "px": 6906,
+    "pct": 1.016,
+    "tintaFueraPct": 2.13
+  },
+  "4-1440": {
+    "px": 10532,
+    "pct": 1.55,
+    "tintaFueraPct": 1.48
+  },
+  "1-768": {
+    "px": 5409,
+    "pct": 2.34,
+    "tintaFueraPct": 1.32
+  },
+  "2-768": {
+    "px": 5235,
+    "pct": 2.265,
+    "tintaFueraPct": 1.37
+  },
+  "3-768": {
+    "px": 2545,
+    "pct": 1.101,
+    "tintaFueraPct": 0.2
+  },
+  "4-768": {
+    "px": 4035,
+    "pct": 1.745,
+    "tintaFueraPct": 1.59
+  },
+  "1-390": {
+    "px": 3762,
+    "pct": 3.205,
+    "tintaFueraPct": 1.07
+  },
+  "2-390": {
+    "px": 3664,
+    "pct": 3.121,
+    "tintaFueraPct": 1.26
+  },
+  "3-390": {
+    "px": 1787,
+    "pct": 1.522,
+    "tintaFueraPct": 0.05
+  },
+  "4-390": {
+    "px": 2816,
+    "pct": 2.399,
+    "tintaFueraPct": 0.05
+  }
+}
