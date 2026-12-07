@@ -2,7 +2,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = path.join(__dirname, '..');
+const ROOT = path.join(__dirname, '..', 'public');
 const A = 'https://assets.zyrosite.com/ikNzv8EcjYeqo3H4/';
 const GF = (fam, w) => `https://cdn.zyrosite.com/u1/google-fonts/font-file?family=${fam}:wght@${w}&subset=latin&display=swap`;
 
@@ -54,5 +54,5 @@ const files = {
     manifest.push({ file: dest, source: url, bytes: buf.length, type: res.headers.get('content-type') });
     console.log(dest, buf.length, res.headers.get('content-type'));
   }
-  fs.writeFileSync(path.join(ROOT, 'reference', 'assets-manifest.json'), JSON.stringify(manifest, null, 1));
+  fs.writeFileSync(path.join(__dirname, '..', 'reference', 'assets-manifest.json'), JSON.stringify(manifest, null, 1));
 })();

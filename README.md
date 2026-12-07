@@ -1,44 +1,70 @@
-# Yamila Volpe — Psicóloga (sitio estático)
+# Yamila Volpe — Psicóloga
 
-Réplica fiel de [yamilavolpepsico.com](https://yamilavolpepsico.com/) (hecho originalmente con Hostinger AI Builder), reescrita en **HTML + CSS + JS vanilla**, sin frameworks ni paso de build. Es la **etapa 1 (clon)**: no hay cambios de diseño ni de textos. Las mejoras van sobre esta base.
+Sitio de [yamilavolpepsico.com](https://yamilavolpepsico.com/) en **HTML + CSS + JS vanilla** (réplica fiel del original hecho con Hostinger AI Builder) más un **sistema de turnos en PHP + MySQL** que está en construcción (v0.1). Sin frameworks ni Composer en el servidor: corre en el hosting compartido de Hostinger (plan Single).
 
-El resultado de la verificación visual está en [INFORME-CLONADO.md](INFORME-CLONADO.md).
+El resultado de la verificación visual del clon está en [INFORME-CLONADO.md](INFORME-CLONADO.md).
 
-## Cómo levantarlo
+## Cómo levantarlo en local
 
-Las rutas son absolutas (`/css/...`, `/herramientas`), igual que en el original, así que hay que servir la carpeta raíz con un servidor (abrir `index.html` con doble clic no funciona).
+Hace falta **PHP 8.3** (con `pdo_mysql`, `mbstring`, `openssl`) y **MySQL 8** instalado (no hace falta que tenga servicio: se usa una instancia propia en el puerto 3307).
+
+1. Base de datos (dejar esta consola abierta; la primera vez inicializa la carpeta de datos en `%LOCALAPPDATA%\yv-mysql`):
+
+   ```powershell
+   .\dev\mysql.ps1
+   ```
+
+2. En otra consola, una sola vez: crea las bases `yv_dev` y `yv_test`, el usuario `yv` y `config.php`:
+
+   ```powershell
+   php dev/preparar.php
+   ```
+
+3. Migraciones y datos de ejemplo (el seed borra turnos, franjas y bloqueos de `yv_dev`):
+
+   ```powershell
+   php app/scripts/migrar.php; php app/scripts/seed.php
+   ```
+
+4. Servidor:
+
+   ```powershell
+   php -S localhost:8080 -t public dev/router.php
+   ```
+
+   Abrí <http://localhost:8080>. <http://localhost:8080/api/salud> responde `{"ok":true,...}` si la base está al día.
+
+### Tests
 
 ```powershell
-python -m http.server 8080
+curl.exe -sSfL -o tools/phpunit.phar https://phar.phpunit.de/phpunit-12.phar
 ```
-
-o
 
 ```powershell
-npx serve .
+php tools/phpunit.phar --testdox
 ```
 
-Después abrí <http://localhost:8080>. `/herramientas` y `/escribime` funcionan con o sin barra final.
+Para la base de tests: `$env:YV_ENTORNO='test'; php app/scripts/migrar.php`.
 
 ## Estructura
 
 ```
-/index.html                 Home (Inicio, Sobre mí, Cómo trabajo, Agendá tu sesión, Testimonios)
-/herramientas/index.html    Libros, series y películas (repisa de libros)
-/escribime/index.html       Formulario de contacto
-/css/styles.css             Todo el CSS. Tokens (colores, fuentes) al principio
-/js/main.js                 Menú mobile, animaciones de entrada, carrusel, lightbox, validación del formulario
-/js/repisa.js               Repisa de /herramientas (la lista de libros se edita acá)
-/assets/img/                Imágenes originales en máxima resolución
-/assets/img/r/              Versiones redimensionadas (las mismas que servía el CDN del original)
-/assets/img/libros/         Lomos de libros y repisa
-/assets/icons/              Íconos de redes (SVG)
-/assets/fonts/              Crimson Pro, Poppins e Inter (servidas localmente)
-/reference/                 Relevamiento del original: capturas, tokens, diffs (NO se despliega)
-/tools/                     Scripts de Playwright para relevar y comparar (NO se despliega)
+/public/                    → public_html en Hostinger (lo único accesible desde la web)
+  index.html, herramientas/, escribime/   Páginas
+  css/styles.css            Todo el CSS. Tokens (colores, fuentes) al principio
+  js/main.js, js/repisa.js  Menú mobile, animaciones, carrusel, lightbox, formulario; repisa de libros
+  assets/                   Imágenes (originales y redimensionadas en r/), íconos y fuentes
+  index.php                 Única entrada a PHP: solo atiende /api/* (ver .htaccess)
+/app/                       → al lado de public_html, FUERA de la raíz web
+  bootstrap.php             Autoload y zona horaria (todo en UTC)
+  src/                      Config, Db (PDO), Tiempo (UTC ↔ Argentina), Disponibilidad (cálculo de horarios), Http
+  migrations/               SQL numerado (MySQL 8 y MariaDB)
+  scripts/                  migrar, seed, hash-password (solo línea de comandos)
+/config.example.php         Plantilla de config.php (secretos; nunca va al repo ni dentro de public_html)
+/dev/                       Solo local: MySQL en el puerto 3307, preparar.php, router para php -S
+/tests/                     PHPUnit (unit/); más adelante integración y e2e con Playwright
+/reference/, /tools/        Relevamiento y scripts de comparación del clon (NO se despliegan)
 ```
-
-**Para publicar** se suben `index.html`, `herramientas/`, `escribime/`, `css/`, `js/` y `assets/`. `reference/` y `tools/` quedan fuera.
 
 ### Cómo está armado el CSS
 

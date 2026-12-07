@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Correr: php tools/phpunit.phar   (bajarlo con: curl -sSfL -o tools/phpunit.phar https://phar.phpunit.de/phpunit-12.phar) -->
+<phpunit bootstrap="app/bootstrap.php" colors="true" cacheDirectory=".phpunit.cache"
+         failOnWarning="true" failOnRisky="true" displayDetailsOnTestsThatTriggerWarnings="true">
+  <php>
+    <env name="YV_ENTORNO" value="test"/>
+  </php>
+  <testsuites>
+    <testsuite name="unit">
+      <directory>tests/unit</directory>
+    </testsuite>
+  </testsuites>
+</phpunit>

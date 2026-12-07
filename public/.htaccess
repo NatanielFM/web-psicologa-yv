@@ -1,0 +1,15 @@
+# Hostinger (LiteSpeed/Apache). En local, dev/router.php hace lo mismo para `php -S`.
+Options -Indexes
+DirectoryIndex index.html
+
+RewriteEngine On
+# La API pasa por index.php; el resto son archivos estáticos.
+RewriteRule ^api/ index.php [L,QSA]
+# Nadie llama a index.php directo.
+RewriteCond %{THE_REQUEST} \s/+index\.php [NC]
+RewriteRule ^ - [R=404,L]
+
+# Archivos ocultos (.htaccess, .git, etc.): nunca se sirven.
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>

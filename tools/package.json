@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Herramientas de relevamiento y verificación visual del clon (no se despliegan)",
   "scripts": {
-    "serve": "python -m http.server 8080 --directory ..",
+    "serve": "python -m http.server 8080 --directory ../public",
     "compare": "node compare.js",
     "states": "node states.js",
     "check": "node check.js",
