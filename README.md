@@ -46,6 +46,22 @@ php tools/phpunit.phar --testdox
 
 Corre los tests unitarios (sin base) y los de integración (`tests/integracion`, contra `yv_test`: necesitan `.\dev\mysql.ps1` corriendo). Los de integración migran la base solos, levantan su propio servidor en el puerto 8098 e incluyen la prueba de concurrencia: seis procesos reservan el mismo horario al mismo tiempo y solo uno lo consigue. Solo los rápidos: `php tools/phpunit.phar --testsuite unit`.
 
+### Tests e2e (Playwright)
+
+Necesitan Node, el Chrome instalado y `dev/mysql.ps1` corriendo. Levantan su propio servidor de PHP en el puerto 8097 contra la base de tests (`yv_test`) y corren en desktop (1440 px) y mobile (Pixel 7):
+
+```powershell
+npm install
+```
+
+```powershell
+npm run e2e
+```
+
+## Reserva de turnos (paciente)
+
+La ventana la arma [public/js/reserva.js](public/js/reserva.js) en la home, con los botones `data-booking="presencial|virtual"` y `data-action="agendar"`: modalidad → día → horario → datos → "Turno reservado". **Todos los textos están al principio de ese archivo** (objeto `T`), para editarlos sin tocar la lógica; los de WhatsApp están en [app/src/Plantillas.php](app/src/Plantillas.php). Como no hay emails, la confirmación queda guardada en el navegador del paciente hasta que pasa el turno ("Ya reservaste un turno…").
+
 ## API pública (reserva)
 
 | Método y ruta | Qué hace |
@@ -91,14 +107,9 @@ Cada foto es un `<picture>`:
 
 ## Pendientes (TODO)
 
-1. **Botones de turnos** (`index.html`, sección `#agendar`): "Agendar sesión presencial" y "Agendar sesión virtual" son `<button type="button">` con `data-booking="presencial"` / `data-booking="virtual"`, sin acción. Se ven igual que en el original, incluido el hover. Hay que conectarlos al sistema de turnos por WhatsApp. Se eliminó todo lo de Google Calendar.
-   ```js
-   document.querySelectorAll('[data-booking]').forEach((btn) => {
-     btn.addEventListener('click', () => { /* btn.dataset.booking → 'presencial' | 'virtual' */ });
-   });
-   ```
-2. **Backend del formulario** (`escribime/index.html` y `js/main.js`, búsqueda `TODO`): hoy valida en el navegador los campos obligatorios y el formato del mail, con los mismos mensajes que el original, pero **no envía nada**. Antes lo procesaba Hostinger.
-3. Los textos de la sección `#agendar` todavía mencionan "el calendario" y "Reservar" (flujo de Google Calendar). Se dejaron igual a propósito y hay que actualizarlos junto con el nuevo sistema de turnos.
+1. **Backend del formulario** (`public/escribime/index.html` y `public/js/main.js`, búsqueda `TODO`): hoy valida en el navegador los campos obligatorios y el formato del mail, con los mismos mensajes que el original, pero **no envía nada**. Antes lo procesaba Hostinger.
+2. **Política de privacidad** (`/privacidad`): es un **borrador** marcado como tal y con `noindex`. Cuando la profesional (o su abogado/a) lo apruebe, sacar el aviso de borrador y el `<meta name="robots" content="noindex">`.
+3. Los textos de `#agendar` mencionan "24 horas" de anticipación y "12 horas" de plazo para pagar: si se cambian esos valores en el panel, actualizar también el texto.
 
 ## Verificación (opcional)
 

@@ -1,0 +1,13 @@
+{
+  "name": "yamila-psicologa-dev",
+  "private": true,
+  "description": "Solo desarrollo: tests e2e con Playwright. No se despliega.",
+  "scripts": {
+    "e2e": "playwright test",
+    "e2e:desktop": "playwright test --project=desktop",
+    "e2e:mobile": "playwright test --project=mobile"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

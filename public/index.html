@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,12 +22,13 @@
   <meta name="twitter:image:alt" content="">
   <!-- Igual que el original: el sitio no tiene favicon (PNG vacío). Evita el pedido a /favicon.ico -->
   <link rel="icon" href="data:;base64,iVBORw0KGgo=">
-  <script type="application/ld+json">{"@context":"https://schema.org/","name":"Psicóloga Yamila Volpe","url":"https://yamilavolpepsico.com","description":"Psicoterapia con enfoque de terapia cognitivo conductual y basada en evidencia para cuidar la salud emocional, manejar el estrés y fortalecer los vínculos. Acompañamiento especializado en psicología de la nutrición y en tu relación con la comida y el cuerpo.","inLanguage":"en","keywords":["terapia cognitivo conductual","relación con la comida","psicólogo"],"@type":"WebSite"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org/","name":"Psicóloga Yamila Volpe","url":"https://yamilavolpepsico.com","description":"Psicoterapia con enfoque de terapia cognitivo conductual y basada en evidencia para cuidar la salud emocional, manejar el estrés y fortalecer los vínculos. Acompañamiento especializado en psicología de la nutrición y en tu relación con la comida y el cuerpo.","inLanguage":"es","keywords":["terapia cognitivo conductual","relación con la comida","psicólogo"],"@type":"WebSite"}</script>
   <link rel="preload" href="/assets/fonts/crimson-pro-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/crimson-pro-bold-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="/js/main.js" defer></script>
+  <script src="/js/reserva.js" defer></script>
 </head>
 <body>
 <div class="page">
@@ -137,22 +138,20 @@
             <details class="acc__item acc__item--presencial" name="sesion">
               <summary><span class="acc__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>Sesión Presencial</summary>
               <div class="acc__body">
-                <p>Reserva tu sesión haciendo clic en “Agendar sesión presencial” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Para cancelar o reprogramar sin cargo, avisame con al menos 24 horas de anticipación; con menos tiempo, se abona el valor de la sesión.</p>
-                <p><strong>Importante:</strong> Recibirás por correo electrónico la dirección del consultorio donde se realizará la sesión (Centro de la Ciudad de Posadas Misiones).</p>
+                <p>Reservá tu sesión haciendo clic en “Agendar sesión presencial”: vas a ver los días y horarios libres para elegir el que mejor se adapte a tu disponibilidad. Las reservas se hacen con al menos 24 horas de anticipación. Después completás tus datos (nombre y apellido, WhatsApp y email) y tu turno queda confirmado. Para cancelar o reprogramar sin cargo, avisame con al menos 24 horas de anticipación; con menos tiempo, se abona el valor de la sesión.</p>
+                <p><strong>Importante:</strong> Al reservar vas a ver la dirección del consultorio (centro de la ciudad de Posadas, Misiones).</p>
                 <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>
-                <p><strong>Medios de pago:</strong> Podés abonar en efectivo o por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>
-                <!-- TODO: conectar al sistema de turnos por WhatsApp -->
+                <p><strong>Medios de pago:</strong> Podés abonar en efectivo o por transferencia a Mercado Pago.</p>
                 <button type="button" class="acc__btn" data-booking="presencial">Agendar sesión presencial</button>
               </div>
             </details>
             <details class="acc__item acc__item--virtual" name="sesion">
               <summary><span class="acc__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>Sesión Virtual</summary>
               <div class="acc__body">
-                <p>Hacé click en “Agendar sesión virtual” para acceder al calendario, donde podrás elegir el día y horario que mejor se adapte a tu disponibilidad. Las reservas deben realizarse con al menos 24 horas de anticipación, según los turnos disponibles. Una vez seleccionado el horario, completá tus datos (nombre, apellido y correo electrónico) y hacé clic en “Reservar” para registrar tu turno. Un correo será enviado a tu dirección con el enlace a la videollamada. Una vez abonada, la sesión virtual no tiene devolución.</p>
-                <p><strong>Importante:</strong> Para confirmar el turno, transferí el valor de la sesión al menos 24 horas antes.</p>
+                <p>Hacé clic en “Agendar sesión virtual”: vas a ver los días y horarios libres para elegir el que mejor se adapte a tu disponibilidad. Las reservas se hacen con al menos 24 horas de anticipación. Después completás tus datos (nombre y apellido, WhatsApp y email) y vas a ver los datos para transferir. Cuando verifico el pago, te escribo por WhatsApp con el enlace a la videollamada. Una vez abonada, la sesión virtual no tiene devolución.</p>
+                <p><strong>Importante:</strong> El horario queda reservado durante 12 horas para que hagas la transferencia; si no se abona en ese plazo, se libera.</p>
                 <p><strong>Consulta inicial:</strong> 50 minutos $50.000 ARS. Un primer encuentro para conversar sobre lo que te trae, conocer tu situación y pensar juntos cómo continuar. Este valor es por la consulta inicial; allí conversaremos sobre cómo seguir y el valor de las próximas sesiones.</p>
-                <p><strong>Medios de pago:</strong> Podés abonar por transferencia a Mercado Pago (titular: Yamila Volpe; alias: licyamilamicaela; CVU: 0000003100051994416612).</p>
-                <!-- TODO: conectar al sistema de turnos por WhatsApp -->
+                <p><strong>Medios de pago:</strong> Transferencia a Mercado Pago (los datos aparecen al reservar).</p>
                 <button type="button" class="acc__btn" data-booking="virtual">Agendar sesión virtual</button>
               </div>
             </details>

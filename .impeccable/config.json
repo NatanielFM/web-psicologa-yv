@@ -25,7 +25,7 @@
         "rule": "low-contrast",
         "value": "*",
         "files": [
-          "D:\\Web\\yamila-psicologa\\escribime\\index.html"
+          "D:\\Web\\yamila-psicologa\\public\\escribime\\index.html"
         ],
         "createdAt": "2026-12-02T19:57:26.989Z",
         "reason": "User instructed a pixel-exact clone without changing colors; form colors are the original site's. Logged as an improvement in INFORME-CLONADO.md"
@@ -55,10 +55,28 @@
         "rule": "layout-transition",
         "value": "*",
         "files": [
-          "D:\\Web\\yamila-psicologa\\css\\styles.css"
+          "D:\\Web\\yamila-psicologa\\public\\css\\styles.css"
         ],
         "createdAt": "2026-12-02T21:07:36.928Z",
         "reason": "User asked for an exact clone of yamilavolpepsico.com with no design changes; value copied from the original site, improvement deferred to stage 2"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-07T01:17:02.304Z",
+        "reason": "Claude: #572d69 is the original yamilavolpepsico.com heading violet, kept by the clone brief (same basis as the existing inter/bounce-easing ignores); not added in this session"
+      },
+      {
+        "rule": "layout-transition",
+        "value": "*",
+        "files": [
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-07T01:17:02.490Z",
+        "reason": "Claude: max-height/padding transition is the original site's mobile menu, already ignored in styles.css; not added in this session"
       }
     ]
   }
