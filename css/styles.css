@@ -330,13 +330,20 @@ button { font: inherit; border: 0; background: none; cursor: pointer; }
   --rows: minmax(91px, auto) minmax(130.44px, auto) minmax(12.56px, auto) minmax(9px, auto) minmax(4px, auto) minmax(381px, auto) minmax(14.66px, auto) minmax(7.34px, auto) 1fr;
   --rows-sd: minmax(7.43vw, auto) minmax(10.66vw, auto) minmax(1.03vw, auto) minmax(0.74vw, auto) minmax(0.33vw, auto) minmax(31.13vw, auto) minmax(1.20vw, auto) minmax(0.60vw, auto) 13.64vw;
   --rows-t: minmax(64px, auto) minmax(146px, auto) minmax(18.88px, auto) minmax(251.12px, auto) minmax(64px, auto) minmax(242.65px, auto) minmax(55.42px, auto) minmax(317.92px, auto) 1fr;
-  --rows-m: 17.78vw auto 5.24vw 69.76vw auto 67.40vw 15.40vw auto 163px;
+  --rows-m: 17.78vw auto 5.24vw 69.76vw auto 67.40vw 15.40vw auto calc(163px + 52.78vw); /* v0.1: +190px a 360px por las notas más grandes */
   --minh: 817px;
-  --minh-t: 1323px;
+  --minh-t: 1513px; /* v0.1: era 1323px */
 }
 .porque__title { --r: 2/5; --c: 3/8; --r-m: 2/3; --c-m: 1/6; --z: 1; --ta: center; }
 .porque__nota--1 { --r: 3/9; --c: 2/5; --r-m: 4/6; --c-m: 1/4; --z: 2; --fl: 7.12%; --ft: 5.55%; --fw: 85.75%; --fh: 88.90%; --rot: 9deg; --fl-m: 5.01%; --ft-m: 5.25%; --fw-m: 89.97%; --fh-m: 89.49%; --rot-m: 7deg; --h: 381px; --h-m: 282px; --w-sd: 27.29vw; --h-sd: 31.13vw; --w-xs: 80.28vw; --h-xs: 78.33vw; }
 .porque__nota--2 { --r: 6/7; --c: 4/7; --r-m: 5/8; --c-m: 3/5; --z: 3; --fl-m: 4.44%; --ft-m: 3.32%; --fw-m: 91.12%; --fh-m: 93.35%; --rot-m: 355deg; --h: 381px; --h-m: 338px; --w-sd: 27.29vw; --h-sd: 31.13vw; --w-xs: 80.83vw; --h-xs: 93.89vw; }
+/* v0.1: notas 22 % más grandes. El escalado no mueve la grilla, así que se compensa con translate
+   (y en mobile, con más alto de sección) para conservar la separación proporcional. */
+.porque { overflow-x: clip; } /* el PNG tiene márgenes transparentes que al escalar pasan el borde */
+.porque .frame { scale: 1.22; translate: 0 min(30px, 2.45vw); }
+.porque__nota--1 { --dy-m: 20px; }
+.porque__nota--2 { --dy-m: 80px; }
+.porque__nota--3 { --dy-m: 149px; }
 .porque__nota--3 { --r: 4/8; --c: 6/9; --r-m: 7/9; --c-m: 2/6; --z: 4; --fl: 4.36%; --ft: 3.38%; --fw: 91.27%; --fh: 93.23%; --rot: 5deg; --fl-m: 3.64%; --ft-m: 2.72%; --fw-m: 92.72%; --fh-m: 94.55%; --rot-m: 4deg; --h: 381px; --h-m: 353px; --w-sd: 27.29vw; --h-sd: 31.13vw; --w-xs: 84.44vw; --h-xs: 98.06vw; }
 
 /* .sobre (original #sobre-mi) */
@@ -865,6 +872,7 @@ textarea.form__input { height: auto; min-height: 96px; resize: none; overflow: a
   .sobre__burbuja--plato img { aspect-ratio: 375 / 309; }
   .frame { left: var(--fl-m, 0); top: var(--ft-m, 0); width: var(--fw-m, 100%); height: var(--fh-m, 100%); rotate: var(--rot-m, 0deg); }
   .sobre__burbuja--sillon .img img { top: 0; left: -10.5px; width: auto; height: 100%; }
+  .porque .frame { translate: 0 var(--dy-m); }
 
   /* Header mobile: logo + hamburguesa; menú desplegable */
   .site-header { height: var(--header-h-m); padding: 0 16px; background: var(--c-blanco); }
@@ -942,6 +950,9 @@ textarea.form__input { height: auto; min-height: 96px; resize: none; overflow: a
 @media screen and (max-width: 360px) {
   .img { width: var(--w-xs); max-width: 100%; height: var(--h-xs); }
   .sobre__btn .btn { min-width: 65vw; min-height: 13.88888888888889vw; padding: 0 14px; }
+  .porque__nota--1 { --dy-m: 5.56vw; }
+  .porque__nota--2 { --dy-m: 22.22vw; }
+  .porque__nota--3 { --dy-m: 41.39vw; }
 }
 
 @media (prefers-reduced-motion: reduce) {
